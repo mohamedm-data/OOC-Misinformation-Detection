@@ -7231,5 +7231,217 @@
       "Swap-aware final": "Ensemble (MLP + LightGBM)"
     },
     "seconds": 4059.83060503006
+  },
+  "final_model_lock": {
+    "model": "swap-aware LightGBM (step 9)",
+    "files": [
+      "outputs/models/lgbm_swapaware.txt",
+      "outputs/models/swap_adapters.pt",
+      "outputs/models/swap_feature_banks.npz"
+    ],
+    "inputs": "CLIP ViT-B/32 image and caption embeddings -> 2,049 pair features + 15 swap-aware features",
+    "selected_on": "stability across seeds and grouped CV folds, and train-vs-validation gap (not test AUC)",
+    "alternatives": {
+      "ensemble_mlp_lightgbm_test_auc_single_run": 0.8252194444444445,
+      "train_minus_val_gap": {
+        "mlp_step8": 0.14222787054049052,
+        "mlp_swapaware": 0.11886888011850197,
+        "lightgbm": 0.20356099070695827,
+        "lightgbm_swapaware": 0.08905548669950222,
+        "random_forest": -0.0421829709863553
+      }
+    },
+    "test": {
+      "all": {
+        "roc_auc": 0.8187187499999999,
+        "roc_auc_ci95": [
+          0.803002943603001,
+          0.8334533363334082
+        ],
+        "accuracy": 0.7295833333333334,
+        "f1": 0.7405037984806078
+      },
+      "person_sbert_text_text": {
+        "roc_auc": 0.7752222222222223,
+        "roc_auc_ci95": [
+          0.7388884084223234,
+          0.8116866974123448
+        ],
+        "accuracy": 0.69,
+        "f1": 0.69
+      },
+      "scene_resnet_place": {
+        "roc_auc": 0.8092444444444444,
+        "roc_auc_ci95": [
+          0.7740366862632885,
+          0.8411365030387156
+        ],
+        "accuracy": 0.7083333333333334,
+        "f1": 0.7208931419457735
+      },
+      "semantics_clip_text_image": {
+        "roc_auc": 0.7252777777777778,
+        "roc_auc_ci95": [
+          0.6843500831603891,
+          0.7640959318693694
+        ],
+        "accuracy": 0.675,
+        "f1": 0.7022900763358778
+      },
+      "semantics_clip_text_text": {
+        "roc_auc": 0.9301,
+        "roc_auc_ci95": [
+          0.9116159477163794,
+          0.9491284080405666
+        ],
+        "accuracy": 0.845,
+        "f1": 0.8497576736672051
+      }
+    },
+    "seed_test_auc": {
+      "all": [
+        0.8181870833333333,
+        0.0018943342541879098
+      ],
+      "semantics_clip_text_image": [
+        0.7296666666666666,
+        0.003145798687569822
+      ]
+    },
+    "grouped_cv_auc": {
+      "all": [
+        0.805779028781535,
+        0.0029674348725226263
+      ],
+      "semantics_clip_text_image": [
+        0.6869328645437688,
+        0.004893724454921261
+      ]
+    },
+    "test_auc_recomputed": 0.8187187499999999,
+    "operating_points": {
+      "val_fpr_5pct": {
+        "threshold": 0.7319079472449423,
+        "all": {
+          "fakes_caught": 0.38333333333333336,
+          "fakes_caught_ci95": [
+            0.3575039266486144,
+            0.4104503759028436
+          ],
+          "false_alarms": 0.04416666666666667,
+          "precision": 0.8966861598440545
+        },
+        "person_sbert_text_text": {
+          "fakes_caught": 0.36333333333333334,
+          "fakes_caught_ci95": [
+            0.3060923385747742,
+            0.4198003412969283
+          ],
+          "false_alarms": 0.056666666666666664,
+          "precision": 0.8650793650793651
+        },
+        "scene_resnet_place": {
+          "fakes_caught": 0.39,
+          "fakes_caught_ci95": [
+            0.3366650326797386,
+            0.44373862963276356
+          ],
+          "false_alarms": 0.03666666666666667,
+          "precision": 0.9140625
+        },
+        "semantics_clip_text_image": {
+          "fakes_caught": 0.2,
+          "fakes_caught_ci95": [
+            0.1545928713049748,
+            0.2439902768679102
+          ],
+          "false_alarms": 0.05,
+          "precision": 0.8
+        },
+        "semantics_clip_text_text": {
+          "fakes_caught": 0.58,
+          "fakes_caught_ci95": [
+            0.5237947810703228,
+            0.6332238421849795
+          ],
+          "false_alarms": 0.03333333333333333,
+          "precision": 0.9456521739130435
+        }
+      },
+      "val_fpr_10pct": {
+        "threshold": 0.6503297375494236,
+        "all": {
+          "fakes_caught": 0.52,
+          "fakes_caught_ci95": [
+            0.4895019127962163,
+            0.5470944786982522
+          ],
+          "false_alarms": 0.1,
+          "precision": 0.8387096774193549
+        },
+        "person_sbert_text_text": {
+          "fakes_caught": 0.4866666666666667,
+          "fakes_caught_ci95": [
+            0.4316406945115286,
+            0.5418160643704122
+          ],
+          "false_alarms": 0.11333333333333333,
+          "precision": 0.8111111111111111
+        },
+        "scene_resnet_place": {
+          "fakes_caught": 0.51,
+          "fakes_caught_ci95": [
+            0.4574088390337041,
+            0.5672196380963186
+          ],
+          "false_alarms": 0.10333333333333333,
+          "precision": 0.8315217391304348
+        },
+        "semantics_clip_text_image": {
+          "fakes_caught": 0.39,
+          "fakes_caught_ci95": [
+            0.3353991040413454,
+            0.44517087192590227
+          ],
+          "false_alarms": 0.13333333333333333,
+          "precision": 0.7452229299363057
+        },
+        "semantics_clip_text_text": {
+          "fakes_caught": 0.6933333333333334,
+          "fakes_caught_ci95": [
+            0.6437844065070824,
+            0.7466420879070196
+          ],
+          "false_alarms": 0.05,
+          "precision": 0.9327354260089686
+        }
+      }
+    }
+  },
+  "progression": {
+    "Cosine baseline": {
+      "all": 0.7156111111111112,
+      "semantics_clip_text_image": 0.45805555555555566
+    },
+    "LogReg 19k subset": {
+      "all": 0.7513,
+      "semantics_clip_text_image": 0.5673
+    },
+    "MLP 19k subset": {
+      "all": 0.7565,
+      "semantics_clip_text_image": 0.5886
+    },
+    "LogReg full 71k": {
+      "all": 0.7626256944444445,
+      "semantics_clip_text_image": 0.5673111111111111
+    },
+    "MLP full 71k": {
+      "all": 0.7909284722222223,
+      "semantics_clip_text_image": 0.6533666666666667
+    },
+    "Swap-aware LightGBM": {
+      "all": 0.8187187499999999,
+      "semantics_clip_text_image": 0.7252777777777778
+    }
   }
 }

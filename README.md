@@ -4,7 +4,9 @@ DATA5500 Senior Design, Fall 2026. Author: **Mohamed Mohamed**. Instructor: **We
 
 Out-of-context (OOC) misinformation pairs a **real, unedited photo** with a caption that misrepresents it. Pixel forensics finds nothing wrong with these images. This project instead measures whether the image and the caption *mean* the same thing. It uses frozen [CLIP](https://github.com/openai/CLIP) ViT-B/32 embeddings and classifiers trained on [NewsCLIPpings](https://github.com/g-luo/news_clippings), and it scores each pair as a likely genuine match or a likely out-of-context mismatch. The output is a **consistency score that supports a human decision; it is not a verdict**. Every result is reported per mismatch-generation method, because one aggregate number hides very different behaviour.
 
-**Status (Week 8 of 14):** data preparation, the embedding-reproduction experiment, the similarity baseline, logistic regression, the MLP, and training on the full 71,072-pair split (step 8) are complete. Midterm presented. Best model: MLP trained on the full split, test ROC-AUC **0.791** [0.772, 0.808]. Next: final MLP tuning with several seeds, then the Streamlit app.
+**Status (Week 11 of 14):** all modelling is complete and the final model is locked. Data preparation, the embedding-reproduction experiment, the similarity baseline, logistic regression, the MLP, the full 71,072-pair training split (step 8), nonlinear classical models and swap-aware features (step 9), and stability checks with ROC curves (step 10) are done. **Final model: swap-aware LightGBM** (step 11), test ROC-AUC **0.819** [0.803, 0.833] (0.818 ± 0.002 over 5 seeds), and **0.725** on the adversarial CLIP text-image swaps, above the 0.7 level the instructor set as sufficient. Next: the Streamlit app for the final presentation (Nov 30).
+
+![Modelling progression](outputs/figures/fig_progression.png)
 
 ## Motivation
 - Out-of-context reuse is one of the cheapest and most common forms of visual misinformation. Because the image is authentic, reverse image search and manipulation detectors often fail to flag it.
@@ -79,6 +81,36 @@ Same 2,400 curated test pairs. ROC-AUC [95% bootstrap CI]; paired deltas on iden
 ![Learning curve](outputs/figures/fig_learning_curve.png)
 ![Calibration](outputs/figures/fig_calibration.png)
 
+### Nonlinear models and swap-aware features (steps 9 to 11)
+Same 2,400 curated test pairs. ROC-AUC overall / on the CLIP text-image swaps.
+
+| Model | All methods | CLIP text-image swaps |
+|---|---|---|
+| Random Forest | 0.741 | 0.541 |
+| RBF SVM (15k subsample) | 0.749 | 0.591 |
+| LightGBM | 0.781 | 0.631 |
+| MLP, full split (step 8) | 0.791 | 0.653 |
+| LogReg + swap features | 0.787 | 0.612 |
+| MLP + swap features | 0.812 | 0.688 |
+| **LightGBM + swap features (final)** | **0.819** [0.803, 0.833] | **0.725** [0.684, 0.764] |
+| Ensemble MLP + LightGBM (one run) | 0.825 | 0.718 |
+
+- **Nonlinear classical models** (step 9A) on the same 2,049 features do not beat the MLP, so its gain is not only from being nonlinear.
+- **Swap-aware features** (step 9B): 15 features that score how unusual a pair's similarity is against a reference bank of other images and captions (hubness, CSLS, rank, neighbour similarity) plus a small contrastive adapter. They are cross-fitted on two halves of the training data that share no image or caption, so no pair is scored against itself.
+- **Stability** (step 10): swap-aware LightGBM is the most stable model, 0.818 ± 0.002 on test over 5 seeds (swaps 0.730 ± 0.003), and 0.806 ± 0.003 in grouped 5-fold cross-validation (swaps 0.687 ± 0.005). It has the smallest train-vs-validation gap (0.089, vs. 0.142 for the MLP and 0.204 for plain LightGBM).
+- **Final model lock** (step 11): swap-aware LightGBM is chosen on stability, not on the single best test AUC. The ensemble scores 0.006 higher in one run but needs two models. Accuracy 0.730, F1 0.741. Per method: person 0.775, scene 0.809, CLIP text-image 0.725, CLIP text-text 0.930.
+- **Operating points** (thresholds fixed on validation genuine pairs, used by the app):
+
+| False alarms (target) | Threshold | Fakes caught [95% CI] | False alarms on test | Precision | Swaps caught |
+|---|---|---|---|---|---|
+| 5% | 0.732 | 38.3% [35.8, 41.0] | 4.4% | 89.7% | 20.0% |
+| 10% | 0.650 | 52.0% [49.0, 54.7] | 10.0% | 83.9% | 39.0% |
+
+- **Published work** ([docs/literature_comparison.md](docs/literature_comparison.md), figures re-checked against the papers): on the full official test split, the step 8 MLP's accuracy (0.714) is above the original paper's CLIP ViT-B/32 classifier (0.602) and above the human annotators (0.656).
+
+![ROC curves, all models](outputs/figures/fig_roc_all_models.png)
+![Stability over seeds and folds](outputs/figures/fig_stability.png)
+
 ### Known caveat: `semantics_clip_text_image` is adversarial by construction
 This subset pairs captions with images that **CLIP itself** rated as similar. A CLIP-similarity threshold therefore scores *below chance* there (AUC 0.458): falsified pairs have a slightly *higher* mean cosine (0.300 vs. 0.295). Trained classifiers recover part of the gap (0.57 to 0.59 on the subset, 0.65 for the full-split MLP), but this subset remains the hardest. It is reported as a per-method finding, not a bug.
 
@@ -98,6 +130,13 @@ I computed my own CLIP ViT-B/32 embeddings (`openai/clip-vit-base-patch32`, Hugg
 ### Embedding-space projections
 PCA and t-SNE of 2,000 test pairs show **no** genuine/falsified separation in 2-D (logistic regression on the 2-D coordinates gives AUC 0.46 to 0.51), but they show clear clustering by mismatch method.
 
+## Limitations and responsible use
+- **A signal, not a verdict.** The score says how consistent a photo and caption look to CLIP. At the 10% false-alarm threshold the model still misses about half of the fakes, and 1 in 6 of its flags is a genuine pair. A human should check the source before calling anything misinformation.
+- **Adversarial swaps stay hardest.** Captions paired with images that CLIP itself rates as a match reach about 0.7 AUC, the level the instructor set as sufficient, but they remain the weakest type.
+- **Names and places.** Global CLIP features capture the kind of scene, not who is in it, so a caption naming the wrong public figure in a plausible setting is often missed.
+- **Domain.** Trained on English-language news photos and captions from four outlets (BBC, The Guardian, USA Today, The Washington Post). Other languages, social-media images, memes and screenshots are out of scope.
+- **No external evidence.** The model sees only the image and caption. Published methods that retrieve web evidence score higher (about 0.85 to 0.93 accuracy) but answer a different question.
+
 ## Repository structure
 ```
 .
@@ -112,14 +151,18 @@ PCA and t-SNE of 2,000 test pairs show **no** genuine/falsified separation in 2-
 │   ├── 06_embedding_preprocessing.py  preprocessing/device/precision variants vs. provided embeddings
 │   ├── 07_mlp.py                      first-draft MLP + bootstrap CIs
 │   ├── 08_full_split.py               full 71k training split: learning curve, regularized MLP, calibration, error analysis
+│   ├── 09_nonlinear_and_swaps.py      nonlinear classical models, swap-aware features, swap-aware models
+│   ├── 10_stability_roc.py            5 seeds, grouped 5-fold CV, ROC curves, operating points
+│   ├── 11_final_model.py              final model lock, operating thresholds, progression figure (seconds, no data needed)
 │   └── common.py                      shared loading, features, bootstrap evaluation, plots
 ├── outputs/
 │   ├── figures/                       all charts
 │   ├── metrics/                       results.json (every reported number), data_summary.json
-│   └── models/                        logreg.joblib, mlp.pt, logreg_full.joblib, mlp_full.pt
+│   └── models/                        step 5 to 9 models; final: lgbm_swapaware.txt + swap_adapters.pt + swap_feature_banks.npz
 ├── docs/
 │   ├── RUNLOG.md                      commands, run times, library versions
 │   ├── BLOCKERS.md                    blockers and how they were solved
+│   ├── literature_comparison.md       our results vs. published NewsCLIPpings work
 │   └── reports/                       proposal, project plan, design documents, progress reports (PDF)
 └── data/                              (not committed) downloaded and curated data
 ```
@@ -141,6 +184,9 @@ python src/03_baseline_similarity.py           # baseline + figures
 python src/05_logistic_regression.py           # logistic regression (~25 s)
 python src/07_mlp.py                           # MLP draft (~40 s, CPU); needs step 5's model for the comparison
 python src/08_full_split.py                     # full training split (~6 min, CPU); first run exports data/full_export/
+python src/09_nonlinear_and_swaps.py           # ~62 min on 4 CPU cores; needs: pip install lightgbm
+python src/10_stability_roc.py                 # ~68 min on 4 CPU cores
+python src/11_final_model.py                   # a few seconds; uses committed outputs only
 
 # Embedding experiments (need part of the VisualNews archive, ~1.5 GiB)
 mkdir -p data/visualnews_partial
@@ -159,16 +205,19 @@ All numbers are written to `outputs/metrics/results.json`. Run times and version
 | 5 | Similarity-threshold baseline | Done |
 | 6 | Per-method visualizations | Done |
 | 7 | Midterm presentation; logistic regression; embedding-gap diagnosis | Done |
-| 8 to 9 | Neural network on the full split, per-method gap analysis, calibration, error analysis | Mostly done (final seed check left) |
-| 10 | Optional: COSMOS generalization check | |
-| 11 | Streamlit app (image upload + caption, preset examples, score with explanation) | |
+| 8 to 9 | Neural network on the full split, per-method gap analysis, calibration, error analysis | Done |
+| 9 to 10 | Nonlinear classical models, swap-aware features, stability checks, ROC curves | Done |
+| 11 | Final model lock, operating thresholds, README results, literature re-check | Done |
+| 12 | Streamlit app draft (image upload + caption, preset examples, score with explanation) | Next |
+| 12 to 14 | Poster, final report, slides, final presentation (Nov 30) | |
+| Dropped | Optional COSMOS generalization check (replaced by real examples tried in the app) | |
 | 12 to 14 | Report, slides, poster, final presentation | |
 
 ## Documents
 - [Project proposal](docs/reports/DATA5500_Proposal_Mohamed.pdf)
 - [Project plan](docs/reports/DATA5500_ProjectPlan_Mohamed.pdf)
 - Design document: [v1](docs/reports/DATA5500_DesignDocument_Mohamed_v1.pdf), [v2](docs/reports/DATA5500_DesignDocument_Mohamed_v2.pdf)
-- Progress reports: [2](docs/reports/DATA5500_ProgressReport2_Mohamed.pdf), [3](docs/reports/DATA5500_ProgressReport3_Mohamed.pdf), [4](docs/reports/DATA5500_ProgressReport4_Mohamed.pdf)
+- Progress reports: [2](docs/reports/DATA5500_ProgressReport2_Mohamed.pdf), [3](docs/reports/DATA5500_ProgressReport3_Mohamed.pdf), [4](docs/reports/DATA5500_ProgressReport4_Mohamed.pdf), [5](docs/reports/DATA5500_ProgressReport5_Mohamed.pdf), [6](docs/reports/DATA5500_ProgressReport6_Mohamed.pdf)
 - [Run log](docs/RUNLOG.md), [blocker log](docs/BLOCKERS.md)
 
 ## References
@@ -176,6 +225,8 @@ All numbers are written to `outputs/metrics/results.json`. Run times and version
 2. Luo, Darrell, and Rohrbach (2021). NewsCLIPpings: Automatic Generation of Out-of-Context Multimodal Media. EMNLP. https://arxiv.org/abs/2104.05893
 3. Liu, Wang, Wang, and Ordonez (2021). Visual News: Benchmark and Challenges in News Image Captioning. EMNLP. https://arxiv.org/abs/2010.03743
 4. Aneja, Bregler, and Niessner (2021). COSMOS: Catching Out-of-Context Misinformation with Self-Supervised Learning. https://arxiv.org/abs/2101.06278
+5. Papadopoulos et al. (2024). Similarity over Factuality: Are we making progress on multimodal out-of-context misinformation detection? https://arxiv.org/abs/2407.13488
+6. Ke et al. (2017). LightGBM: A Highly Efficient Gradient Boosting Decision Tree. NeurIPS.
 
 ## License
 No license has been chosen yet, so the code is all rights reserved until a `LICENSE` file is added (MIT is the intended choice). Data is not redistributed here. NewsCLIPpings and VisualNews keep their own licenses and terms of use, and the images belong to their original news publishers. Download them from the original sources.

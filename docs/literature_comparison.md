@@ -12,7 +12,7 @@ Published papers report **accuracy**, not ROC-AUC, on the official **Merged/Bala
 | Human annotators, 200-pair sample (Luo et al., Table 6) | n/a | 0.656 |
 | **This project: logistic regression, full split** | frozen CLIP ViT-B/32 | **0.685** [0.674, 0.696] |
 | **This project: MLP, full split (step 8)** | frozen CLIP ViT-B/32 | **0.714** [0.702, 0.724] |
-| Papadopoulos et al. 2024, MUSE-MLP with image-text similarity only (Table 4) | CLIP | 0.807 |
+| Papadopoulos et al. 2024, MUSE-MLP with image-text similarity only (Table 4) | CLIP (paper default ViT-L/14) | 0.807 |
 
 These are per-subset accuracies for the same CLIP ViT-B/32 backbone (Luo et al. Table 4 vs. our step 8 MLP on the full test split):
 
@@ -26,7 +26,7 @@ These are per-subset accuracies for the same CLIP ViT-B/32 backbone (Luo et al. 
 **Reading:**
 - With the same CLIP ViT-B/32 features, our frozen-embedding models beat the original paper's CLIP classifiers (0.714 vs. 0.602), and they also beat the human annotators' 0.656.
 - The exception is the CLIP text-image swaps. There the original paper's model does better (0.670 vs. 0.613), which is why step 9 targets that subset.
-- The no-evidence MUSE-MLP result (0.807) shows there is still room above our number using similarity features alone. Its exact setup is not given for every row, and it may use a larger CLIP model.
+- The no-evidence MUSE-MLP result (0.807) shows there is still room above our number using similarity features alone. Table 4 does not name the backbone for that row; the paper says it uses CLIP ViT-L/14 unless stated otherwise, a larger model than our ViT-B/32.
 
 ## Different setting: methods that retrieve external evidence
 
@@ -39,10 +39,10 @@ These methods search the web for related images and articles, then compare the p
 | RED-DOT (B/32 / L/14) | 0.878 / 0.903 |
 | AITR (B/32 / L/14) | 0.898 / 0.933 |
 
-They are not directly comparable to this project, which uses only the image and caption. Papadopoulos et al. also argue that much of their advantage comes from a shortcut: retrieval often returns the original article, so genuine pairs look very similar to their evidence. On a harder benchmark (VERITE, true vs. miscaptioned), the same kind of model drops to about 0.51.
+They are not directly comparable to this project, which uses only the image and caption. Papadopoulos et al. also argue that much of their advantage comes from a shortcut: retrieval often returns the original article, so genuine pairs look very similar to their evidence. On a harder benchmark (VERITE, true vs. miscaptioned, Table 5), the full MUSE-MLP and AITR models drop to about 0.51 (51.2% and 51.8%).
 
 ## Sources
 - Luo, Darrell, Rohrbach. *NewsCLIPpings: Automatic Generation of Out-of-Context Multimodal Media.* EMNLP 2021. https://arxiv.org/abs/2104.05893
 - Papadopoulos et al. *Similarity over Factuality: Are we making progress on multimodal out-of-context misinformation detection?* 2024. https://arxiv.org/abs/2407.13488
 
-The figures were taken from the papers' tables. Re-check them against the PDFs before quoting them in the final report.
+All figures above were re-checked against the arXiv PDFs on 2026-11-16 and match (Luo et al. Tables 4, 6 and 8; Papadopoulos et al. Tables 2, 4 and 5). The Table 8 value (0.673) was read from a text extraction of the PDF; confirm it on the page before quoting it in the final report.
