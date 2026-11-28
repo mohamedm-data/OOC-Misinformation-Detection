@@ -1,0 +1,92 @@
+[
+ {
+  "group": "Poster example: police chief photo",
+  "photo": "Kabul's police chief holding up a document (the photo's true caption: \u201cKabul police chief shows the education certificate of Farkhunda\u201d)",
+  "label": "reused caption from another story",
+  "y": 1,
+  "method": "semantics_clip_text_text",
+  "caption": "US military spokesman Brig Gen Kevin J Bergner speaks during a press conference in Baghdad Iraq near a poster of a senior Lebanese Hezbollah operative Ali Mussa Daqduq",
+  "newsclippings_id": 212152,
+  "image_id": 1515629
+ },
+ {
+  "group": "Politician photo",
+  "photo": "UK Prime Minister David Cameron at the European Parliament",
+  "label": "genuine caption",
+  "y": 0,
+  "method": "person_sbert_text_text",
+  "caption": "UK Prime Minister David Cameron met with the leaders of political groups at the European Parliament in Brussels this week",
+  "newsclippings_id": 1632026,
+  "image_id": 1632026
+ },
+ {
+  "group": "Politician photo",
+  "photo": "UK Prime Minister David Cameron at the European Parliament",
+  "label": "out-of-context caption",
+  "y": 1,
+  "method": "person_sbert_text_text",
+  "caption": "David Cameron on the Andrew Marr Show",
+  "newsclippings_id": 1252282,
+  "image_id": 1632026
+ },
+ {
+  "group": "Tech CEO photo",
+  "photo": "Jeff Bezos at a press event",
+  "label": "genuine caption",
+  "y": 0,
+  "method": "person_sbert_text_text",
+  "caption": "Mr Bezos discusses his plans for launching rockets from Florida",
+  "newsclippings_id": 1461795,
+  "image_id": 1461795
+ },
+ {
+  "group": "Tech CEO photo",
+  "photo": "Jeff Bezos at a press event",
+  "label": "out-of-context caption",
+  "y": 1,
+  "method": "person_sbert_text_text",
+  "caption": "Jeff Bezos CEO of Amazon in a file photo Sept 6 2012 made an announcement Wednesday with Boeing",
+  "newsclippings_id": 283025,
+  "image_id": 1461795
+ },
+ {
+  "group": "Film premiere photo",
+  "photo": "Julia Stiles, Paul Greengrass and Matt Damon at a premiere",
+  "label": "genuine caption",
+  "y": 0,
+  "method": "person_sbert_text_text",
+  "caption": "Julia Stiles director Paul Greengrass and Matt Damon at the premiere of The Bourne Ultimatum in July 2007",
+  "newsclippings_id": 1485796,
+  "image_id": 1485796
+ },
+ {
+  "group": "Film premiere photo",
+  "photo": "Julia Stiles, Paul Greengrass and Matt Damon at a premiere",
+  "label": "out-of-context caption",
+  "y": 1,
+  "method": "person_sbert_text_text",
+  "caption": "Bourne again Apparently not Paul Greengrass",
+  "newsclippings_id": 864213,
+  "image_id": 1485796
+ },
+ {
+  "group": "TV presenter photo",
+  "photo": "Jeremy Clarkson on a filming trip",
+  "label": "genuine caption",
+  "y": 0,
+  "method": "person_sbert_text_text",
+  "caption": "Jeremy Clarkson filming in Moscow",
+  "newsclippings_id": 1686515,
+  "image_id": 1686515
+ },
+ {
+  "group": "TV presenter photo",
+  "photo": "Jeremy Clarkson on a filming trip",
+  "label": "out-of-context caption",
+  "y": 1,
+  "method": "person_sbert_text_text",
+  "caption": "Jeremy Clarkson in an Aston Martin during a Top Gear shoot in Romania",
+  "newsclippings_id": 1062958,
+  "image_id": 1686515
+ }
+]
