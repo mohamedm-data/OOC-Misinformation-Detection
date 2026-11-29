@@ -13,7 +13,9 @@ Files:
   scores to 7e-6 (test ROC-AUC 0.8197 on the full test split).
 - `assets/bank_{0,1}.npz`: the two reference banks (training-split CLIP embeddings at the rows saved in
   `outputs/models/swap_feature_banks.npz`, float16, about 44 MB each).
-- `assets/presets.{json,npz}`: example pairs from the NewsCLIPpings test split (captions and stored embeddings).
-  The VisualNews photos are not redistributed.
+- `assets/lab.{json,npz}`: the caption-swap examples (photos from the NewsCLIPpings test split with their real and
+  reused captions, stored CLIP embeddings). The VisualNews photos are not redistributed.
+- `assets/test_scores.npz`: the final model's scores on the 7,264 full test pairs, for the flag-line explorer.
+- `../.streamlit/config.toml`: light theme in the poster's colours.
 
 CLIP ViT-B/32 weights (`openai/clip-vit-base-patch32`) download from Hugging Face on first start.
