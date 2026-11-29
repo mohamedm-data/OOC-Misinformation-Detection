@@ -2,8 +2,8 @@
 import streamlit as st
 
 ACCENT = "#2a6fd6"
-TEXT = "#1c2333"
-MUTED = "#5b6478"
+TEXT = "#e6e9f0"
+MUTED = "#9aa4b8"
 
 CSS = f"""
 <style>
@@ -11,10 +11,10 @@ CSS = f"""
   --cc-accent: {ACCENT};
   --cc-text: {TEXT};
   --cc-muted: {MUTED};
-  --cc-line: #e3e7ef;
-  --cc-card: #ffffff;
+  --cc-line: #2a3242;
+  --cc-card: #161b26;
   --cc-radius: 18px;
-  --cc-shadow: 0 1px 2px rgba(28,35,51,.05), 0 8px 24px rgba(28,35,51,.06);
+  --cc-shadow: 0 1px 2px rgba(0,0,0,.20), 0 8px 24px rgba(0,0,0,.24);
 }}
 
 /* Streamlit chrome: keep it out of the way */
@@ -40,7 +40,7 @@ header[data-testid="stHeader"] {{ background: transparent; height: 2.5rem; }}
 .cc-logo svg {{ width: 22px; height: 22px; }}
 .cc-name {{ font-size: 1.05rem; font-weight: 700; letter-spacing: -.01em; color: var(--cc-text); }}
 .cc-tag {{
-  font-size: .8rem; font-weight: 650; color: #1d4f9e; background: rgba(42,111,214,.14);
+  font-size: .8rem; font-weight: 650; color: #9cc0ff; background: rgba(42,111,214,.14);
   padding: .18rem .55rem; border-radius: 999px; letter-spacing: .02em;
 }}
 .cc-title {{
@@ -69,24 +69,24 @@ div[class*="st-key-cc_card"] {{
 .cc-caplabel {{ font-size: .84rem; font-weight: 600; color: var(--cc-muted); margin: 0; line-height: 2rem; }}
 div[class*="st-key-cc_card"] [data-testid="stMarkdownContainer"]:has(.cc-caplabel) {{ margin-bottom: 0; }}
 div[class*="st-key-cc_card"] [data-testid="stElementContainer"]:has(.cc-caplabel) p {{ margin: 0; }}
-.cc-warn {{ font-size: .82rem; color: #8a5a12; margin: -.35rem 0 .35rem .1rem; }}
+.cc-warn {{ font-size: .82rem; color: #f0b45a; margin: -.35rem 0 .35rem .1rem; }}
 .cc-err {{
-  font-size: .88rem; color: #a3341a; background: #fdf0eb; border: 1px solid #f6d4c7;
+  font-size: .88rem; color: #ff9b7a; background: #2a1a16; border: 1px solid #5a2a1e;
   border-radius: 10px; padding: .5rem .75rem; margin: .1rem 0 .5rem 0;
 }}
 .cc-stale {{
-  font-size: .86rem; color: var(--cc-muted); background: #eef3fc; border-radius: 10px;
+  font-size: .86rem; color: var(--cc-muted); background: #1c2740; border-radius: 10px;
   padding: .5rem .8rem; margin: .2rem 0 .6rem 0;
 }}
 
 /* Photo preview inside the input card */
 div[class*="st-key-cc_preview"] img {{
-  max-height: 260px; width: 100%; object-fit: contain; border-radius: 12px; background: #f1f3f8;
+  max-height: 260px; width: 100%; object-fit: contain; border-radius: 12px; background: #1f2533;
 }}
 
 /* Inputs */
 [data-testid="stFileUploaderDropzone"] {{
-  border-radius: 14px; background: #f8faff; border: 1.5px dashed #c7d3ea;
+  border-radius: 14px; background: #1a2030; border: 1.5px dashed #3a4560;
 }}
 [data-testid="stTextArea"] textarea {{ font-size: 1rem; line-height: 1.45; }}
 [data-testid="stTextArea"] > div > div, [data-testid="stTextArea"] [data-baseweb="textarea"] {{ border-radius: 12px; }}
@@ -117,7 +117,7 @@ div[class*="st-key-cc_rm"] button {{ color: var(--cc-muted); font-size: .85rem; 
   font-size: .78rem; font-weight: 700; display: flex; align-items: center; justify-content: center;
 }}
 .cc-stats {{ display: flex; flex-wrap: wrap; gap: .5rem; margin: .3rem 0 .1rem 0; }}
-.cc-stat {{ background: #f3f6fb; border-radius: 10px; padding: .45rem .7rem; font-size: .85rem; color: var(--cc-muted); }}
+.cc-stat {{ background: #1f2533; border-radius: 10px; padding: .45rem .7rem; font-size: .85rem; color: var(--cc-muted); }}
 .cc-stat b {{ color: var(--cc-text); font-weight: 700; }}
 .cc-limits {{ padding-left: 1.1rem; margin: .2rem 0; }}
 .cc-limits li {{ margin-bottom: .45rem; line-height: 1.5; }}

@@ -526,3 +526,12 @@ def test_parity_curated_step9(full_scores):
     assert len(ref) == 2400 and d.max() < 1e-5, d.max()
     roc_auc_score = pytest.importorskip("sklearn.metrics").roc_auc_score
     assert roc_auc_score(meta["y"], p) == pytest.approx(0.8197, abs=2e-3)
+
+
+def test_clip_vs_model_block():
+    from ui.results import _versus_html
+    fooled = _versus_html({"cos": 0.35, "p": 0.85}, "strong_flag")
+    assert "CLIP similarity alone" in fooled and "Plain CLIP is fooled" in fooled
+    agree = _versus_html({"cos": 0.35, "p": 0.2}, "consistent")
+    assert "Both agree" in agree
+    assert _versus_html({"p": 0.5}, "consistent") == ""

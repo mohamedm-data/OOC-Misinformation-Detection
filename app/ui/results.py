@@ -34,8 +34,8 @@ COLORS = {
     "strong_flag": "#e0622d",
 }
 ACCENT = "#2a6fd6"
-TEXT = "#1c2333"
-MUTED = "#5b6476"
+TEXT = "#e6e9f0"
+MUTED = "#9aa4b8"
 
 VERDICT = {
     "consistent": "Looks consistent",
@@ -58,21 +58,21 @@ _CSS = f"""
 <style>
 .oocr {{ color:{TEXT}; font-family:inherit; line-height:1.45; }}
 .oocr * {{ box-sizing:border-box; }}
-.oocr-card {{ background:#fff; border:1px solid #e4e8ef; border-radius:18px;
-  box-shadow:0 1px 2px rgba(28,35,51,.04),0 8px 24px rgba(28,35,51,.06); overflow:hidden; }}
+.oocr-card {{ background:#161b26; border:1px solid #2a3242; border-radius:18px;
+  box-shadow:0 1px 2px rgba(0,0,0,.16),0 8px 24px rgba(0,0,0,.24); overflow:hidden; }}
 .oocr-hero {{ display:flex; gap:22px; padding:22px; position:relative; }}
 .oocr-hero::before {{ content:""; position:absolute; left:0; top:0; right:0; height:4px; background:var(--lvl); }}
 .oocr-photo {{ flex:0 0 230px; max-width:230px; }}
 .oocr-photo img {{ width:100%; max-height:260px; object-fit:cover; border-radius:12px; display:block;
-  border:1px solid #eef0f4; }}
+  border:1px solid #2a3242; }}
 .oocr-body {{ flex:1 1 auto; min-width:0; }}
 .oocr-pill {{ display:inline-flex; align-items:center; gap:6px; font-size:.74rem; font-weight:700;
   letter-spacing:.04em; text-transform:uppercase; padding:3px 10px; border-radius:999px;
-  color:var(--lvl); background:color-mix(in srgb, var(--lvl) 13%, white); white-space:nowrap; }}
+  color:var(--lvl); background:color-mix(in srgb, var(--lvl) 20%, #161b26); white-space:nowrap; }}
 .oocr-pill::before {{ content:""; width:7px; height:7px; border-radius:50%; background:var(--lvl); }}
 .oocr-verdict {{ font-size:1.75rem; font-weight:750; letter-spacing:-.01em; margin:8px 0 2px; line-height:1.15; }}
 .oocr-sub {{ color:{MUTED}; font-size:.95rem; margin:0 0 12px; }}
-.oocr-cap {{ font-size:.93rem; color:#39414f; background:#f6f7fa; border-radius:10px; padding:8px 12px;
+.oocr-cap {{ font-size:.93rem; color:#c9cfdb; background:#1f2533; border-radius:10px; padding:8px 12px;
   margin:0 0 16px; }}
 .oocr-cap span {{ display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;
   overflow-wrap:anywhere; }}
@@ -83,18 +83,18 @@ _CSS = f"""
 .oocr-gauge {{ margin-top:4px; }}
 .oocr-track {{ position:relative; height:12px; border-radius:999px;
   background:linear-gradient(90deg,
-    color-mix(in srgb,{COLORS['consistent']} 18%, white) 0%,
-    color-mix(in srgb,{COLORS['consistent']} 18%, white) {THR_REVIEW*100:.2f}%,
-    color-mix(in srgb,{COLORS['flag']} 26%, white) {THR_REVIEW*100:.2f}%,
-    color-mix(in srgb,{COLORS['flag']} 26%, white) {THR_FLAG*100:.2f}%,
-    color-mix(in srgb,{COLORS['strong_flag']} 22%, white) {THR_FLAG*100:.2f}%,
-    color-mix(in srgb,{COLORS['strong_flag']} 22%, white) 100%); }}
+    color-mix(in srgb,{COLORS['consistent']} 18%, #161b26) 0%,
+    color-mix(in srgb,{COLORS['consistent']} 18%, #161b26) {THR_REVIEW*100:.2f}%,
+    color-mix(in srgb,{COLORS['flag']} 26%, #161b26) {THR_REVIEW*100:.2f}%,
+    color-mix(in srgb,{COLORS['flag']} 26%, #161b26) {THR_FLAG*100:.2f}%,
+    color-mix(in srgb,{COLORS['strong_flag']} 22%, #161b26) {THR_FLAG*100:.2f}%,
+    color-mix(in srgb,{COLORS['strong_flag']} 22%, #161b26) 100%); }}
 .oocr-fill {{ position:absolute; left:0; top:0; bottom:0; border-radius:999px; background:var(--lvl);
   animation:oocr-grow 1.1s cubic-bezier(.2,.8,.2,1) both; }}
 .oocr-tick {{ position:absolute; top:-4px; bottom:-4px; width:2px; margin-left:-1px; background:{TEXT};
   opacity:.35; border-radius:1px; }}
 .oocr-marker {{ position:absolute; top:50%; width:22px; height:22px; margin:-11px 0 0 -11px; border-radius:50%;
-  background:#fff; border:4px solid var(--lvl); box-shadow:0 2px 6px rgba(28,35,51,.25);
+  background:#161b26; border:4px solid var(--lvl); box-shadow:0 2px 6px rgba(0,0,0,.99);
   animation:oocr-slide 1.1s cubic-bezier(.2,.8,.2,1) both; }}
 @keyframes oocr-grow {{ from {{ width:0; }} }}
 @keyframes oocr-slide {{ from {{ left:0; }} }}
@@ -105,19 +105,25 @@ _CSS = f"""
 .oocr-why {{ padding:18px 22px 8px; margin-top:14px; }}
 .oocr-h {{ font-size:.8rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:{MUTED};
   margin:0 0 6px; }}
-.oocr-row {{ display:flex; gap:12px; padding:10px 0; border-top:1px solid #eef0f4; font-size:.95rem; }}
+.oocr-row {{ display:flex; gap:12px; padding:10px 0; border-top:1px solid #2a3242; font-size:.95rem; }}
 .oocr-row:first-of-type {{ border-top:0; }}
-.oocr-note {{ font-size:.82rem; color:#6b7385; margin:0 0 8px 0; }}
+.oocr-vs {{ display:grid; grid-template-columns:1fr 1fr; gap:10px 16px; margin-top:16px; padding-top:14px;
+  border-top:1px solid #2a3242; }}
+.oocr-vs-v {{ font-weight:700; font-size:1.02rem; margin:2px 0; }}
+.oocr-vs-note {{ grid-column:1 / -1; font-size:.86rem; color:#9aa4b8; }}
+.oocr-vs-note.hl {{ color:#e6e9f0; background:rgba(42,111,214,.16); border-left:3px solid {ACCENT}; padding:8px 10px;
+  border-radius:6px; }}
+.oocr-note {{ font-size:.82rem; color:#9aa4b8; margin:0 0 8px 0; }}
 .oocr-dot {{ flex:0 0 10px; height:10px; border-radius:50%; margin-top:7px; }}
 .oocr-row b {{ font-variant-numeric:tabular-nums; }}
-.oocr-foot {{ text-align:center; color:#8a92a3; font-size:.8rem; margin:14px 0 4px; }}
+.oocr-foot {{ text-align:center; color:#7d879b; font-size:.8rem; margin:14px 0 4px; }}
 .oocr-list {{ padding:6px 8px; }}
 .oocr-item {{ display:grid; grid-template-columns:34px minmax(0,1fr) 210px; gap:14px; align-items:center;
   padding:12px 12px; border-radius:12px; }}
-.oocr-item + .oocr-item {{ border-top:1px solid #eef0f4; border-radius:0; }}
-.oocr-item.best {{ background:color-mix(in srgb,{ACCENT} 5%, white); border-radius:12px; }}
+.oocr-item + .oocr-item {{ border-top:1px solid #2a3242; border-radius:0; }}
+.oocr-item.best {{ background:color-mix(in srgb,{ACCENT} 5%, #161b26); border-radius:12px; }}
 .oocr-rank {{ width:30px; height:30px; border-radius:50%; display:flex; align-items:center; justify-content:center;
-  font-weight:700; font-size:.9rem; background:#eef1f6; color:{TEXT}; }}
+  font-weight:700; font-size:.9rem; background:#222a3a; color:{TEXT}; }}
 .oocr-item.best .oocr-rank {{ background:{ACCENT}; color:#fff; }}
 .oocr-best {{ font-size:.72rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:{ACCENT};
   margin-bottom:2px; }}
@@ -125,7 +131,7 @@ _CSS = f"""
   overflow:hidden; overflow-wrap:anywhere; }}
 .oocr-meter {{ display:flex; flex-direction:column; gap:6px; align-items:flex-end; }}
 .oocr-mini {{ display:flex; align-items:center; gap:10px; width:100%; }}
-.oocr-mtrack {{ position:relative; flex:1; height:8px; border-radius:999px; background:#edf0f5; }}
+.oocr-mtrack {{ position:relative; flex:1; height:8px; border-radius:999px; background:#2a3242; }}
 .oocr-mtrack .oocr-fill {{ animation-duration:.9s; }}
 .oocr-mtrack .oocr-tick {{ top:-3px; bottom:-3px; opacity:.28; }}
 .oocr-mval {{ font-weight:700; font-size:.92rem; font-variant-numeric:tabular-nums; min-width:34px; text-align:right; }}
@@ -198,7 +204,7 @@ def _thumb_uri(img) -> str | None:
 
 # ----------------------------------------------------- evidence -> sentences
 
-_GOOD, _MID, _BAD = COLORS["consistent"], "#9aa3b2", COLORS["strong_flag"]
+_GOOD, _MID, _BAD = COLORS["consistent"], "#7d879b", COLORS["strong_flag"]
 
 
 def _rank_sentence(share: float, kind: str) -> tuple[str, str]:
@@ -278,6 +284,40 @@ def _gauge(p: float) -> str:
     )
 
 
+CLIP_BASELINE_THR = 0.2811  # step 3: plain CLIP similarity at or below this -> "out of context" (chosen on validation)
+
+
+def _versus_html(r: dict, lvl: str) -> str:
+    """Plain CLIP similarity vs this model, side by side."""
+    try:
+        cos = float(r["cos"])
+    except (KeyError, TypeError, ValueError):
+        return ""
+    clip_flags = cos <= CLIP_BASELINE_THR
+    model_flags = lvl != "consistent"
+    clip_txt, clip_col = (("Out of context", COLORS["strong_flag"]) if clip_flags
+                          else ("Looks consistent", COLORS["consistent"]))
+    if clip_flags == model_flags:
+        note = "Both agree on this one."
+    elif model_flags:
+        note = ("Plain CLIP is fooled here, but this model is not: the caption fits the photo's topic, yet the "
+                "swap-aware checks see the pattern of a caption reused from another story.")
+    else:
+        note = ("Plain CLIP would flag this pair, but this model looks past the low similarity and finds the "
+                "caption consistent.")
+    return (
+        '<div class="oocr-vs">'
+        '<div class="oocr-vs-col"><div class="oocr-lab">CLIP similarity alone</div>'
+        f'<div class="oocr-vs-v" style="color:{clip_col}">{clip_txt}</div>'
+        f'<div class="oocr-lab">similarity {cos:.2f}, cut-off {CLIP_BASELINE_THR:.2f}</div></div>'
+        '<div class="oocr-vs-col"><div class="oocr-lab">This model</div>'
+        f'<div class="oocr-vs-v" style="color:{COLORS[lvl]}">{VERDICT[lvl]}</div>'
+        f'<div class="oocr-lab">score {_clamp01(r.get("p", 0.0)):.2f}, flag at {THR_REVIEW:.2f}</div></div>'
+        f'<div class="oocr-vs-note{" hl" if clip_flags != model_flags else ""}">{note}</div>'
+        "</div>"
+    )
+
+
 def _detail_html(img_uri: str | None, r: dict) -> str:
     lvl = _level(r)
     p = _clamp01(r.get("p", 0.0))
@@ -300,6 +340,7 @@ def _detail_html(img_uri: str | None, r: dict) -> str:
         f'<div><div class="oocr-mid">{cons * 100:.0f}%</div><div class="oocr-lab">Consistency</div></div>'
         "</div>"
         f"{_gauge(p)}"
+        f"{_versus_html(r, lvl)}"
         "</div></div>"
     )
     rows = "".join(
