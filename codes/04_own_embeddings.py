@@ -1,7 +1,7 @@
 """Step 4: compute our own CLIP ViT-B/32 embeddings for VisualNews images from a partial origin.tar
 and compare them to the NewsCLIPpings-provided embeddings.
 
-Usage: python -I src/04_own_embeddings.py data/visualnews_partial/origin_head.tar
+Usage: python -I codes/04_own_embeddings.py data/visualnews_partial/origin_head.tar
 """
 import json
 import pickle

@@ -31,7 +31,7 @@ similarity is relative to a reference bank of other images and captions:
 Primary test set: the same curated 2,400 pairs as every earlier step; per-method results with 95% bootstrap CIs
 and paired deltas against the step 8 MLP. Outputs: results.json key "nonlinear_and_swaps",
 outputs/models/{lgbm_swapaware.txt, mlp_swapaware.pt, swap_adapters.pt, swap_feature_banks.npz},
-outputs/figures/{fig_auc_classical_nonlinear.png, fig_auc_swapaware.png, fig_swap_feature_ablation.png}
+picture/{fig_auc_classical_nonlinear.png, fig_auc_swapaware.png, fig_swap_feature_ablation.png}
 """
 import importlib
 import os

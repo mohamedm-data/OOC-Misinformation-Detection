@@ -1,7 +1,7 @@
 """Inference for the demo app: one photo + up to three captions -> P(out of context) from the locked
 swap-aware LightGBM (step 11).
 
-Mirrors src/common.py pair_features and src/09_nonlinear_and_swaps.py swap_features exactly; the reference
+Mirrors codes/common.py pair_features and codes/09_nonlinear_and_swaps.py swap_features exactly; the reference
 banks are the training-split embeddings at the rows saved in outputs/models/swap_feature_banks.npz
 (exported to app/assets/bank_{0,1}.npz, float16). This module does not import streamlit.
 
