@@ -5,7 +5,7 @@ Mirrors src/common.py pair_features and src/09_nonlinear_and_swaps.py swap_featu
 banks are the training-split embeddings at the rows saved in outputs/models/swap_feature_banks.npz
 (exported to app/assets/bank_{0,1}.npz, float16). This module does not import streamlit.
 
-Public API (see /tmp/rebuild/CONTRACT.md): THR_FLAG, THR_REVIEW, MAX_CAPTIONS, load_image, check_caption,
+Public API: THR_FLAG, THR_REVIEW, MAX_CAPTIONS, load_image, check_caption,
 make_clip, StubClip, ClipEncoder, Detector, SwapScorer.
 """
 from __future__ import annotations
@@ -368,7 +368,12 @@ class Detector:
             return emb
 
     def analyze(self, img, captions):
-        """One result dict per caption (same order); see CONTRACT.md for the keys."""
+        """One result dict per caption (same order).
+
+        Keys: caption, p (P(out of context)), consistency (1 - p), level, cos (raw CLIP cosine),
+        truncated (caption longer than 77 CLIP tokens), evidence (caption_rank, photo_rank, csls,
+        adapter_cos) and elapsed_ms.
+        """
         if isinstance(captions, str):
             captions = [captions]
         captions = list(captions)

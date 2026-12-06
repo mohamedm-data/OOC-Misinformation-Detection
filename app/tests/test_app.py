@@ -1,4 +1,4 @@
-"""Tests for the demo app (contract: /tmp/rebuild/CONTRACT.md).
+"""Tests for the Caption Check demo app.
 
 Run: cd <repo> && python -m pytest app/tests -q
 CLIP is stubbed (OOC_STUB_CLIP=1, set in conftest.py) because the weights download from Hugging Face.

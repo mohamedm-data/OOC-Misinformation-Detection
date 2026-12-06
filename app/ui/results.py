@@ -1,6 +1,6 @@
 """Results view for the out-of-context caption demo.
 
-Public API (see the shared contract):
+Public API:
 
     render_results(img, results) -> None
 

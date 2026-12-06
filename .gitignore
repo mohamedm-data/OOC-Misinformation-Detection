@@ -33,3 +33,9 @@ __pycache__/
 # Our own small trained classifiers are kept (a few MB)
 !outputs/models/
 !outputs/models/*
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+app/tests/shots/

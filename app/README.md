@@ -34,7 +34,7 @@ deterministic stand-in encoder (no download; the scores are then meaningless, us
 - `assets/bank_{0,1}.npz`: the two reference banks (training-split CLIP embeddings, float16, about 44 MB each).
 - `assets/test_scores.npz`: the final model's scores on the 7,264 full test pairs (used by the parity test).
 - `../outputs/models/`: `lgbm_swapaware.txt` (LightGBM) and `swap_adapters.pt` (the two small adapters).
-- `../.streamlit/config.toml`: light theme.
+- `../.streamlit/config.toml`: dark theme and upload limit.
 - `requirements.txt`: what Streamlit Community Cloud installs (CPU-only PyTorch).
 
 ## Tests
