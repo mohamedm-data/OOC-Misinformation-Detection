@@ -45,4 +45,4 @@ They are not directly comparable to this project, which uses only the image and 
 - Luo, Darrell, Rohrbach. *NewsCLIPpings: Automatic Generation of Out-of-Context Multimodal Media.* EMNLP 2021. https://arxiv.org/abs/2104.05893
 - Papadopoulos et al. *Similarity over Factuality: Are we making progress on multimodal out-of-context misinformation detection?* 2024. https://arxiv.org/abs/2407.13488
 
-All figures above were re-checked against the arXiv PDFs on 2026-11-16 and match (Luo et al. Tables 4, 6 and 8; Papadopoulos et al. Tables 2, 4 and 5). The Table 8 value (0.673) was read from a text extraction of the PDF; confirm it on the page before quoting it in the final report.
+All figures above were re-checked against the arXiv PDFs on 2026-11-16 and match (Luo et al. Tables 4, 6 and 8; Papadopoulos et al. Tables 2, 4 and 5).
