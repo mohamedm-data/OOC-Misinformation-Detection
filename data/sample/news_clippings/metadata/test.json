@@ -1,0 +1,7707 @@
+{
+ "223946": {
+  "id": 223946,
+  "caption": "Fish Kill in Sykes Creek near the Beach line",
+  "image_path": "visual_news/origin/usa_today/images/0308/342.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/223946.txt",
+  "full_article_path": "visual_news/articles/usa_today/82057142.json",
+  "caption_entities_spacy": [
+   [
+    "Beach",
+    "GPE"
+   ],
+   [
+    "Sykes Creek",
+    "LOC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Beach",
+    "LOC",
+    "Beach",
+    0.8877
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "science_technology",
+  "source": "usa_today",
+  "timestamp": "2016-03-20T23:33:45Z",
+  "title": "Fla. biologist to investigate major fish kill",
+  "title_entities_spacy": [
+   [
+    "Fla.",
+    "GPE"
+   ]
+  ]
+ },
+ "246613": {
+  "id": 246613,
+  "caption": "Denver Broncos quarterback Peyton Manning throws a pass during the opening drive of the first quarter in the AFC Championship football game at Sports Authority Field at Mile High",
+  "image_path": "visual_news/origin/usa_today/images/0387/448.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/246613.txt",
+  "full_article_path": "visual_news/articles/usa_today/79285668.json",
+  "caption_entities_spacy": [
+   [
+    "Sports Authority Field",
+    "FAC"
+   ],
+   [
+    "Peyton Manning",
+    "PERSON"
+   ],
+   [
+    "AFC Championship",
+    "ORG"
+   ],
+   [
+    "Denver Broncos",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Denver_Broncos",
+    "ORG",
+    "Denver Broncos",
+    0.9411
+   ],
+   [
+    "Peyton_Manning",
+    "PER",
+    "Peyton Manning",
+    0.997
+   ],
+   [
+    "AFC_Championship_Game",
+    "MISC",
+    "AFC Championship",
+    0.7951
+   ],
+   [
+    "Broncos_Stadium_at_Mile_High",
+    "ORG",
+    "Sports Authority Field",
+    0.7311
+   ],
+   [
+    "Mile_High_Stadium",
+    "LOC",
+    "Mile High",
+    0.7425
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2016-01-25T04:15:29Z",
+  "title": "Armour: Peyton Manning vs. Cam Newton makes for historic Super Bowl",
+  "title_entities_spacy": [
+   [
+    "Cam Newton",
+    "PERSON"
+   ],
+   [
+    "Super Bowl",
+    "FAC"
+   ],
+   [
+    "Peyton Manning",
+    "PERSON"
+   ]
+  ]
+ },
+ "159966": {
+  "id": 159966,
+  "caption": "Lady Gaga left accepts the award for video of the year from Cher at the MTV Video Music Awards",
+  "image_path": "visual_news/origin/washington_post/images/0597/383.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/159966.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:blogs:she-the-people:post:dear-lady-gaga-burqa-sends-the-wrong-message:2013:08:19:7388a8e4-0906-11e3-89fe-abb4a5067014_blog.html?wprss=rss_she-the-people.json",
+  "caption_entities_spacy": [
+   [
+    "Lady Gaga",
+    "PERSON"
+   ],
+   [
+    "Cher",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Lady_Gaga",
+    "PER",
+    "Lady Gaga",
+    0.7856
+   ],
+   [
+    "Cher",
+    "PER",
+    "Cher",
+    0.3042
+   ],
+   [
+    "MTV_Video_Music_Award",
+    "MISC",
+    "MTV Video Music Awards",
+    0.8767
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "disaster_accident",
+  "source": "washington_post",
+  "timestamp": "2013-08-19T19:34:55Z",
+  "title": "Dear Lady Gaga, \u2018Burqa\u2019 sends the wrong message",
+  "title_entities_spacy": [
+   [
+    "Burqa",
+    "WORK_OF_ART"
+   ],
+   [
+    "Dear Lady Gaga",
+    "PERSON"
+   ]
+  ]
+ },
+ "156562": {
+  "id": 156562,
+  "caption": "Spencer PlattGetty Images Former New York Mayor Michael Bloomberg",
+  "image_path": "visual_news/origin/washington_post/images/0222/305.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/156562.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:wonk:wp:2015:04:19:cities-arent-great-with-data-could-mike-bloomberg-change-that:.json",
+  "caption_entities_spacy": [
+   [
+    "Michael Bloomberg",
+    "PERSON"
+   ],
+   [
+    "New York",
+    "GPE"
+   ],
+   [
+    "Spencer PlattGetty",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "New_York_City",
+    "LOC",
+    "New York",
+    0.7455
+   ],
+   [
+    "Michael_Bloomberg",
+    "PER",
+    "Michael Bloomberg",
+    0.993
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "education",
+  "source": "washington_post",
+  "timestamp": "2015-04-19T21:00:07Z",
+  "title": "Bloomberg to give $42 million to help cities do more with data",
+  "title_entities_spacy": [
+   [
+    "Bloomberg",
+    "ORG"
+   ]
+  ]
+ },
+ "959907": {
+  "id": 959907,
+  "caption": "Marouane Fellaini joined Manchester United from Everton for 275m in September 2013",
+  "image_path": "visual_news/origin/guardian/images/0167/666.jpg",
+  "article_path": "visual_news/origin/guardian/articles/959907.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:football:2014:jul:28:manchester-united-talks-napoli-marouane-fellaini-shinji-kagawa-200.json",
+  "caption_entities_spacy": [
+   [
+    "Everton",
+    "ORG"
+   ],
+   [
+    "Manchester United",
+    "ORG"
+   ],
+   [
+    "Marouane Fellaini",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Marouane_Fellaini",
+    "PER",
+    "Marouane Fellaini",
+    0.9931
+   ],
+   [
+    "Manchester_Giants",
+    "ORG",
+    "Manchester United",
+    0.9797
+   ],
+   [
+    "Everton_F.C.",
+    "ORG",
+    "Everton",
+    0.9348
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "football",
+  "source": "guardian",
+  "timestamp": "2014-07-28T22:06:00Z",
+  "title": "Manchester United hold talks with Napoli over Marouane Fellaini exit",
+  "title_entities_spacy": [
+   [
+    "Manchester United",
+    "GPE"
+   ],
+   [
+    "Marouane Fellaini",
+    "PERSON"
+   ],
+   [
+    "Napoli",
+    "GPE"
+   ]
+  ]
+ },
+ "136253": {
+  "id": 136253,
+  "caption": "Bernie Sanders appeals to students on big issues at George Mason University",
+  "image_path": "visual_news/origin/washington_post/images/0235/241.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/136253.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:the-fix:wp:2015:10:29:why-bernie-sanderss-marijuana-announcement-is-a-big-political-moment-for-pot:?wprss=rss_the-fix&tid=sm_tw_pp.json",
+  "caption_entities_spacy": [
+   [
+    "Bernie Sanders",
+    "PERSON"
+   ],
+   [
+    "George Mason University",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Bernie_Sanders",
+    "PER",
+    "Bernie Sanders",
+    0.9693
+   ],
+   [
+    "George_Mason_University",
+    "ORG",
+    "George Mason University",
+    0.7468
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "international_relations",
+  "source": "washington_post",
+  "timestamp": "2015-10-29T15:10:01Z",
+  "title": "Why Bernie Sanders\u2019s marijuana announcement is a big political moment for pot",
+  "title_entities_spacy": [
+   [
+    "Bernie Sanders",
+    "PERSON"
+   ]
+  ]
+ },
+ "201726": {
+  "id": 201726,
+  "caption": "Astronauts Thomas D Jones and Mark L Polansky during their sleep shift in the Destiny laboratory on the International Space Station in 2001",
+  "image_path": "visual_news/origin/washington_post/images/0022/723.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/201726.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:speaking-of-science:wp:2016:10:03:why-scheduling-naps-is-one-of-nasas-most-important-jobs:.json",
+  "caption_entities_spacy": [
+   [
+    "Mark L Polansky",
+    "PERSON"
+   ],
+   [
+    "the International Space Station",
+    "ORG"
+   ],
+   [
+    "Thomas D Jones",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "International_Space_Station",
+    "ORG",
+    "International Space Station",
+    0.7789
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "science_technology",
+  "source": "washington_post",
+  "timestamp": "2016-10-03T16:00:23Z",
+  "title": "Why scheduling naps is one of NASA\u2019s most important jobs",
+  "title_entities_spacy": [
+   [
+    "NASA",
+    "ORG"
+   ]
+  ]
+ },
+ "1590452": {
+  "id": 1590452,
+  "caption": "The email system was set up initially for former President Bill Clinton Mrs Clinton said",
+  "image_path": "visual_news/origin/bbc/images/0275/952.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1590452.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:world-us-canada-31806907-200.json",
+  "caption_entities_spacy": [
+   [
+    "Bill Clinton",
+    "PERSON"
+   ],
+   [
+    "Clinton",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Bill_Clinton",
+    "PER",
+    "Bill Clinton",
+    0.984
+   ],
+   [
+    "Bill_Clinton",
+    "PER",
+    "Clinton",
+    0.9772
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "international_relations",
+  "source": "bbc",
+  "timestamp": "2015-08-12T17:08:51Z",
+  "title": "Hillary Clinton's 'emailgate' diced and sliced",
+  "title_entities_spacy": [
+   [
+    "Hillary Clinton's",
+    "PERSON"
+   ]
+  ]
+ },
+ "1532723": {
+  "id": 1532723,
+  "caption": "A BMW became submerged in the Staffordshire and Worcestershire Canal",
+  "image_path": "visual_news/origin/bbc/images/0158/879.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1532723.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:uk-england-hereford-worcester-34460108-200.json",
+  "caption_entities_spacy": [
+   [
+    "Staffordshire",
+    "GPE"
+   ],
+   [
+    "BMW",
+    "ORG"
+   ],
+   [
+    "Worcestershire Canal",
+    "FAC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "BMW",
+    "ORG",
+    "BMW",
+    0.9457
+   ],
+   [
+    "Staffordshire",
+    "LOC",
+    "Staffordshire",
+    0.8601
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "law_crime",
+  "source": "bbc",
+  "timestamp": "2015-10-06T17:14:53Z",
+  "title": "Cookley crashed car submerged in canal",
+  "title_entities_spacy": [
+   [
+    "Cookley",
+    "ORG"
+   ]
+  ]
+ },
+ "568083": {
+  "id": 568083,
+  "caption": "Those are not piranhas they appear to be some sort of cichlid possibly Malawian said one Shropshire Star reader",
+  "image_path": "visual_news/origin/guardian/images/0287/705.jpg",
+  "article_path": "visual_news/origin/guardian/articles/568083.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:uk-news:2014:apr:08:killer-piranhas-telford-sewer-tilapia-200.json",
+  "caption_entities_spacy": [
+   [
+    "Shropshire Star",
+    "ORG"
+   ],
+   [
+    "Malawian",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Malawi",
+    "MISC",
+    "Malawian",
+    0.9548
+   ],
+   [
+    "Shropshire_Star",
+    "ORG",
+    "Shropshire Star",
+    0.8671
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "uk-news",
+  "source": "guardian",
+  "timestamp": "2014-04-08T17:39:41Z",
+  "title": "Killer piranhas blocking Telford sewer turn out to be red herrings",
+  "title_entities_spacy": [
+   [
+    "Telford",
+    "GPE"
+   ]
+  ]
+ },
+ "414109": {
+  "id": 414109,
+  "caption": "Hillary Clinton speaks during her primary night event on June 7 2016 in Brooklyn",
+  "image_path": "visual_news/origin/usa_today/images/0622/402.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/414109.txt",
+  "full_article_path": "visual_news/articles/usa_today/85569034.json",
+  "caption_entities_spacy": [
+   [
+    "Brooklyn",
+    "GPE"
+   ],
+   [
+    "Hillary Clinton",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Hillary_Clinton",
+    "PER",
+    "Hillary Clinton",
+    0.9831
+   ],
+   [
+    "Brooklyn",
+    "LOC",
+    "Brooklyn",
+    0.9988
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "politics_elections",
+  "source": "usa_today",
+  "timestamp": "2016-06-08T06:18:19Z",
+  "title": "Primary takeaways: In the end, California was not the news",
+  "title_entities_spacy": [
+   [
+    "California",
+    "GPE"
+   ]
+  ]
+ },
+ "1262204": {
+  "id": 1262204,
+  "caption": "Visa says 12bn could be spent by UK shoppers today",
+  "image_path": "visual_news/origin/guardian/images/0081/383.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1262204.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:money:2010:dec:23:busiest-shopping-day-of-year-200.json",
+  "caption_entities_spacy": [
+   [
+    "UK",
+    "GPE"
+   ],
+   [
+    "Visa",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Travel_visa",
+    "ORG",
+    "Visa",
+    0.5684
+   ],
+   [
+    "United_Kingdom",
+    "LOC",
+    "UK",
+    0.9959
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "money",
+  "source": "guardian",
+  "timestamp": "2010-12-23T11:43:01Z",
+  "title": "Busiest shopping day of the year expected",
+  "title_entities_spacy": []
+ },
+ "997455": {
+  "id": 997455,
+  "caption": "Tyrannosaurus Rex Steve Peregrine Took and Marc Bolan",
+  "image_path": "visual_news/origin/guardian/images/0608/431.jpg",
+  "article_path": "visual_news/origin/guardian/articles/997455.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:music:2015:feb:09:tony-visconti-marc-bolan-was-raw-talent-i-saw-genius-200.json",
+  "caption_entities_spacy": [
+   [
+    "Marc Bolan",
+    "PERSON"
+   ],
+   [
+    "Tyrannosaurus Rex Steve Peregrine Took",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Steve_Peregrin_Took",
+    "PER",
+    "Steve Peregrine Took",
+    0.7061
+   ],
+   [
+    "Marc_Bolan",
+    "PER",
+    "Marc Bolan",
+    0.9915
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "music",
+  "source": "guardian",
+  "timestamp": "2015-02-09T10:15:21Z",
+  "title": "Tony Visconti: 'What I saw in Marc Bolan was raw talent. I saw genius'",
+  "title_entities_spacy": [
+   [
+    "Tony Visconti",
+    "PERSON"
+   ],
+   [
+    "Marc Bolan",
+    "PERSON"
+   ]
+  ]
+ },
+ "525612": {
+  "id": 525612,
+  "caption": "A policeman disperses internally displaced people gathering to receive food from a Qatari charity in Somalia s capital Mogadishu",
+  "image_path": "visual_news/origin/guardian/images/0227/037.jpg",
+  "article_path": "visual_news/origin/guardian/articles/525612.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:global-development:2015:oct:05:africa-governance-sliding-back-in-a-third-of-nations-warns-ibrahim-index-200.json",
+  "caption_entities_spacy": [
+   [
+    "Somalia",
+    "GPE"
+   ],
+   [
+    "Mogadishu",
+    "GPE"
+   ],
+   [
+    "Qatari",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Qatar",
+    "MISC",
+    "Qatari",
+    0.9825
+   ],
+   [
+    "Somalia",
+    "LOC",
+    "Somalia",
+    0.9978
+   ],
+   [
+    "Mogadishu",
+    "LOC",
+    "Mogadishu",
+    0.9961
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "global-development",
+  "source": "guardian",
+  "timestamp": "2015-10-05T14:27:38Z",
+  "title": "Governance sliding back in a third of African nations, warns Ibrahim index",
+  "title_entities_spacy": [
+   [
+    "African",
+    "NORP"
+   ],
+   [
+    "Ibrahim",
+    "PERSON"
+   ]
+  ]
+ },
+ "939606": {
+  "id": 939606,
+  "caption": "Aston Villa v West Ham United",
+  "image_path": "visual_news/origin/guardian/images/0150/168.jpg",
+  "article_path": "visual_news/origin/guardian/articles/939606.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:football:2015:may:08:aston-villa-west-ham-united-match-preview-200.json",
+  "caption_entities_spacy": [
+   [
+    "Aston Villa",
+    "GPE"
+   ],
+   [
+    "Ham United",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Aston_Villa_F.C.",
+    "ORG",
+    "Aston Villa",
+    0.9964
+   ],
+   [
+    "West_Ham_United_F.C.",
+    "ORG",
+    "West Ham United",
+    0.9453
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "football",
+  "source": "guardian",
+  "timestamp": "2015-05-08T15:40:56Z",
+  "title": "Aston Villa v West Ham United: match preview",
+  "title_entities_spacy": [
+   [
+    "Aston Villa",
+    "GPE"
+   ],
+   [
+    "Ham United",
+    "GPE"
+   ]
+  ]
+ },
+ "230863": {
+  "id": 230863,
+  "caption": "Girls creator and star Lena Dunham looked pretty in a dress by designer Erdem Moralioglu who escorted her down the red carpet",
+  "image_path": "visual_news/origin/usa_today/images/0540/694.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/230863.txt",
+  "full_article_path": "visual_news/articles/usa_today/2138525.json",
+  "caption_entities_spacy": [
+   [
+    "Erdem Moralioglu",
+    "PERSON"
+   ],
+   [
+    "Lena Dunham",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Lena_Dunham",
+    "PER",
+    "Lena Dunham",
+    0.9866
+   ],
+   [
+    "Erdem_Moral\u0131o\u011flu",
+    "PER",
+    "Erdem Moralioglu",
+    0.9896
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2013-05-07T01:34:36Z",
+  "title": "Video: At Met Gala, it's good to be punk",
+  "title_entities_spacy": []
+ },
+ "180188": {
+  "id": 180188,
+  "caption": "People cheer as Democratic presidential candidate Bernie Sanders speaks after winning the Vermont primary on March 1",
+  "image_path": "visual_news/origin/washington_post/images/0044/429.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/180188.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:in-theory:wp:2016:03:24:millennials-like-socialism-until-they-get-jobs:.json",
+  "caption_entities_spacy": [
+   [
+    "Democratic",
+    "NORP"
+   ],
+   [
+    "Vermont",
+    "GPE"
+   ],
+   [
+    "Bernie Sanders",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Democratic_Party_(United_States)",
+    "MISC",
+    "Democratic",
+    0.9986
+   ],
+   [
+    "Bernie_Sanders",
+    "PER",
+    "Bernie Sanders",
+    0.9966
+   ],
+   [
+    "Vermont",
+    "LOC",
+    "Vermont",
+    0.9841
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "international_relations",
+  "source": "washington_post",
+  "timestamp": "2016-03-24T20:18:07Z",
+  "title": "Millennials like socialism \u2014 until they get jobs",
+  "title_entities_spacy": [
+   [
+    "Millennials",
+    "ORG"
+   ]
+  ]
+ },
+ "429465": {
+  "id": 429465,
+  "caption": "Alabama Crimson Tide quarterback Jalen Hurts",
+  "image_path": "visual_news/origin/usa_today/images/0501/717.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/429465.txt",
+  "full_article_path": "visual_news/articles/usa_today/92010858.json",
+  "caption_entities_spacy": [
+   [
+    "Alabama Crimson Tide",
+    "ORG"
+   ],
+   [
+    "Jalen Hurts",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Alabama_Crimson_Tide_football",
+    "ORG",
+    "Alabama Crimson Tide",
+    0.8083
+   ],
+   [
+    "Jalen_Hurts",
+    "PER",
+    "Jalen Hurts",
+    0.9961
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sports",
+  "source": "usa_today",
+  "timestamp": "2016-10-14T12:54:51Z",
+  "title": "Week 7 games that most impact the College Football Playoff",
+  "title_entities_spacy": []
+ },
+ "1656007": {
+  "id": 1656007,
+  "caption": "London Mayor Boris Johnson was at the service",
+  "image_path": "visual_news/origin/bbc/images/0428/487.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1656007.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:uk-england-london-29954997-200.json",
+  "caption_entities_spacy": [
+   [
+    "Boris Johnson",
+    "PERSON"
+   ],
+   [
+    "London",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "London",
+    "LOC",
+    "London",
+    0.9172
+   ],
+   [
+    "Boris_Johnson",
+    "PER",
+    "Boris Johnson",
+    0.996
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "conflict_attack",
+  "source": "bbc",
+  "timestamp": "2014-11-07T14:17:57Z",
+  "title": "Tower of London poppies: Floodlights will be on for longer",
+  "title_entities_spacy": [
+   [
+    "London",
+    "GPE"
+   ]
+  ]
+ },
+ "296352": {
+  "id": 296352,
+  "caption": "Indianapolis Colts running back Trent Richardson spikes the ball after scoring a touchdown against the Houston Texans at Lucas Oil Stadium",
+  "image_path": "visual_news/origin/usa_today/images/0627/490.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/296352.txt",
+  "full_article_path": "visual_news/articles/usa_today/4042989.json",
+  "caption_entities_spacy": [
+   [
+    "Texans",
+    "NORP"
+   ],
+   [
+    "Trent Richardson",
+    "PERSON"
+   ],
+   [
+    "Houston",
+    "GPE"
+   ],
+   [
+    "Indianapolis Colts",
+    "ORG"
+   ],
+   [
+    "Lucas Oil Stadium",
+    "FAC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Indianapolis_Colts",
+    "ORG",
+    "Indianapolis Colts",
+    0.9211
+   ],
+   [
+    "Trent_Richardson",
+    "PER",
+    "Trent Richardson",
+    0.9985
+   ],
+   [
+    "Houston_Texans",
+    "ORG",
+    "Houston Texans",
+    0.9942
+   ],
+   [
+    "Lucas_Oil_Stadium",
+    "LOC",
+    "Lucas Oil Stadium",
+    0.5598
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sports",
+  "source": "usa_today",
+  "timestamp": "2013-12-16T21:05:41Z",
+  "title": "Richie Incognito won't be back with Dolphins in 2013",
+  "title_entities_spacy": [
+   [
+    "Richie Incognito",
+    "PERSON"
+   ]
+  ]
+ },
+ "633243": {
+  "id": 633243,
+  "caption": "Manchester United s Anthony Martial is outnumbered by West Ham defenders",
+  "image_path": "visual_news/origin/guardian/images/0347/835.jpg",
+  "article_path": "visual_news/origin/guardian/articles/633243.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:football:gallery:2015:dec:06:the-dozen-the-weekends-best-premier-league-photos-200.json",
+  "caption_entities_spacy": [
+   [
+    "Anthony Martial",
+    "PERSON"
+   ],
+   [
+    "Manchester United",
+    "GPE"
+   ],
+   [
+    "West Ham",
+    "LOC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Manchester_United_F.C.",
+    "ORG",
+    "Manchester United",
+    0.9915
+   ],
+   [
+    "Anthony_Martial",
+    "PER",
+    "Anthony Martial",
+    0.9332
+   ],
+   [
+    "West_Ham_United_F.C.",
+    "ORG",
+    "West Ham",
+    0.7691
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "football",
+  "source": "guardian",
+  "timestamp": "2015-12-06T19:53:29Z",
+  "title": "The Dozen: the weekend's best Premier League photos",
+  "title_entities_spacy": [
+   [
+    "Premier League",
+    "ORG"
+   ]
+  ]
+ },
+ "1094860": {
+  "id": 1094860,
+  "caption": "Armed proRussian activists guard a barricade outside the regional state building in the eastern Ukrainian city of Slavyansk",
+  "image_path": "visual_news/origin/guardian/images/0708/009.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1094860.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:world:2014:apr:18:ukraine-peacemakers-more-help-needed-200.json",
+  "caption_entities_spacy": [
+   [
+    "proRussian",
+    "NORP"
+   ],
+   [
+    "Slavyansk",
+    "GPE"
+   ],
+   [
+    "Ukrainian",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Ukraine",
+    "MISC",
+    "Ukrainian",
+    0.9991
+   ],
+   [
+    "Sloviansk",
+    "LOC",
+    "Slavyansk",
+    0.9885
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "world",
+  "source": "guardian",
+  "timestamp": "2014-04-18T18:03:01Z",
+  "title": "Ukraine peacemakers say they need more help",
+  "title_entities_spacy": [
+   [
+    "Ukraine",
+    "GPE"
+   ]
+  ]
+ },
+ "732282": {
+  "id": 732282,
+  "caption": "A treat Douglas Hodge as Willy Wonka in Charlie and the Chocolate Factory at Theatre Royal Drury Lane London",
+  "image_path": "visual_news/origin/guardian/images/0535/328.jpg",
+  "article_path": "visual_news/origin/guardian/articles/732282.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:stage:2013:jul:02:chocolatier-view-charlie-chocolate-factory-200.json",
+  "caption_entities_spacy": [
+   [
+    "Charlie",
+    "PERSON"
+   ],
+   [
+    "Willy Wonka",
+    "PERSON"
+   ],
+   [
+    "the Chocolate Factory",
+    "ORG"
+   ],
+   [
+    "Theatre Royal Drury Lane London",
+    "FAC"
+   ],
+   [
+    "Douglas Hodge",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Douglas_Hodge",
+    "PER",
+    "Douglas Hodge",
+    0.9751
+   ],
+   [
+    "Willy_Wonka",
+    "PER",
+    "Willy Wonka",
+    0.8115
+   ],
+   [
+    "Charlie_Pace",
+    "PER",
+    "Charlie",
+    0.5846
+   ],
+   [
+    "Chocolate_Factory",
+    "ORG",
+    "Chocolate Factory",
+    0.8358
+   ],
+   [
+    "Theatre_Royal,_Drury_Lane",
+    "LOC",
+    "Theatre Royal Drury Lane",
+    0.7807
+   ],
+   [
+    "London",
+    "LOC",
+    "London",
+    0.4888
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "stage",
+  "source": "guardian",
+  "timestamp": "2013-07-02T17:33:00Z",
+  "title": "A chocolatier's view on Charlie and the Chocolate Factory",
+  "title_entities_spacy": [
+   [
+    "Charlie",
+    "PERSON"
+   ],
+   [
+    "the Chocolate Factory",
+    "ORG"
+   ]
+  ]
+ },
+ "749920": {
+  "id": 749920,
+  "caption": "Nigel Farage and Nick Clegg during the first debate",
+  "image_path": "visual_news/origin/guardian/images/0552/334.jpg",
+  "article_path": "visual_news/origin/guardian/articles/749920.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:politics:2014:apr:01:nick-clegg-second-debate-nigel-farage-200.json",
+  "caption_entities_spacy": [
+   [
+    "Nick Clegg",
+    "PERSON"
+   ],
+   [
+    "Nigel Farage",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Nigel_Farage",
+    "PER",
+    "Nigel Farage",
+    0.994
+   ],
+   [
+    "Nick_Clegg",
+    "PER",
+    "Nick Clegg",
+    0.9852
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "politics",
+  "source": "guardian",
+  "timestamp": "2014-04-01T19:11:00Z",
+  "title": "Nick Clegg aims to show emotional side in second debate with Nigel Farage",
+  "title_entities_spacy": [
+   [
+    "Nigel Farage",
+    "PERSON"
+   ],
+   [
+    "Nick Clegg",
+    "PERSON"
+   ]
+  ]
+ },
+ "54452": {
+  "id": 54452,
+  "caption": "Here s what people in Beijing s Sanlitun district think of Donald Trump and Hillary Clinton",
+  "image_path": "visual_news/origin/washington_post/images/0531/858.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/54452.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:worldviews:wp:2016:06:20:heres-what-people-around-the-world-think-of-hillary-clinton-and-donald-trump:.json",
+  "caption_entities_spacy": [
+   [
+    "Sanlitun",
+    "GPE"
+   ],
+   [
+    "Donald Trump",
+    "PERSON"
+   ],
+   [
+    "Hillary Clinton",
+    "PERSON"
+   ],
+   [
+    "Beijing",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Beijing",
+    "LOC",
+    "Beijing",
+    0.9998
+   ],
+   [
+    "Sanlitun",
+    "LOC",
+    "Sanlitun",
+    0.9244
+   ],
+   [
+    "Donald_Trump",
+    "PER",
+    "Donald Trump",
+    0.9912
+   ],
+   [
+    "Hillary_Clinton",
+    "PER",
+    "Hillary Clinton",
+    0.9942
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "international_relations",
+  "source": "washington_post",
+  "timestamp": "2016-06-20T10:00:46Z",
+  "title": "Here\u2019s what people around the world think of Hillary Clinton and Donald Trump",
+  "title_entities_spacy": [
+   [
+    "Donald Trump",
+    "PERSON"
+   ],
+   [
+    "Hillary Clinton",
+    "PERSON"
+   ]
+  ]
+ },
+ "1019928": {
+  "id": 1019928,
+  "caption": "Best friends Victoria Froeyd 18 and Sofie Nilsen 17 hid together in the school building until the police rescued them",
+  "image_path": "visual_news/origin/guardian/images/0639/105.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1019928.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:artanddesign:gallery:2013:apr:28:sony-world-photography-awards-anders-behring-breivik-200.json",
+  "caption_entities_spacy": [
+   [
+    "Victoria Froeyd",
+    "PERSON"
+   ],
+   [
+    "Sofie Nilsen",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [],
+  "image_has_person": true,
+  "topic": "artanddesign",
+  "source": "guardian",
+  "timestamp": "2013-04-28T07:00:00Z",
+  "title": "Ut\u00f8ya massacre survivors: \u2018I bear my scars with dignity\u2019",
+  "title_entities_spacy": [
+   [
+    "Ut\u00f8ya",
+    "ORG"
+   ]
+  ]
+ },
+ "1598406": {
+  "id": 1598406,
+  "caption": "Stephen Crabb who became Welsh secretary in July criticised Ed Miliband s record with Wales",
+  "image_path": "visual_news/origin/bbc/images/0362/018.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1598406.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:uk-wales-politics-30556988-200.json",
+  "caption_entities_spacy": [
+   [
+    "Stephen Crabb",
+    "PERSON"
+   ],
+   [
+    "Wales",
+    "GPE"
+   ],
+   [
+    "Ed Miliband s",
+    "ORG"
+   ],
+   [
+    "Welsh",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Stephen_Crabb",
+    "PER",
+    "Stephen Crabb",
+    0.9922
+   ],
+   [
+    "Wales",
+    "MISC",
+    "Welsh",
+    0.976
+   ],
+   [
+    "Ed_Miliband",
+    "PER",
+    "Ed Miliband",
+    0.9458
+   ],
+   [
+    "Wales",
+    "LOC",
+    "Wales",
+    0.9992
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "bbc",
+  "timestamp": "2014-12-20T08:18:26Z",
+  "title": "Stephen Crabb says Ed Miliband does not care about Wales",
+  "title_entities_spacy": [
+   [
+    "Ed Miliband",
+    "PERSON"
+   ],
+   [
+    "Wales",
+    "GPE"
+   ],
+   [
+    "Stephen Crabb",
+    "PERSON"
+   ]
+  ]
+ },
+ "1650834": {
+  "id": 1650834,
+  "caption": "Katie Price and Peter Andre",
+  "image_path": "visual_news/origin/bbc/images/0493/972.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1650834.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:uk-16001446-200.json",
+  "caption_entities_spacy": [
+   [
+    "Katie Price",
+    "PERSON"
+   ],
+   [
+    "Peter Andre",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Katie_Price",
+    "PER",
+    "Katie Price",
+    0.9933
+   ],
+   [
+    "Peter_Andre",
+    "PER",
+    "Peter Andre",
+    0.9956
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "bbc",
+  "timestamp": "2011-12-02T11:39:54Z",
+  "title": "Katie Price to pay Peter Andre damages for libel",
+  "title_entities_spacy": [
+   [
+    "Katie Price",
+    "PERSON"
+   ],
+   [
+    "Peter Andre",
+    "PERSON"
+   ]
+  ]
+ },
+ "1215835": {
+  "id": 1215835,
+  "caption": "Nick Clegg right talks with defeated candidate Chris Huhne after being announced as the new leader of the Lib Dems in 2007",
+  "image_path": "visual_news/origin/guardian/images/0044/174.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1215835.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:commentisfree:2012:feb:05:andrew-rawnsley-chris-huhne-resignation-200.json",
+  "caption_entities_spacy": [
+   [
+    "Nick Clegg",
+    "PERSON"
+   ],
+   [
+    "Lib Dems",
+    "NORP"
+   ],
+   [
+    "Chris Huhne",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Nick_Clegg",
+    "PER",
+    "Nick Clegg",
+    0.9752
+   ],
+   [
+    "Chris_Huhne",
+    "PER",
+    "Chris Huhne",
+    0.9925
+   ],
+   [
+    "Liberal_Democrats_(UK)",
+    "ORG",
+    "Lib Dems",
+    0.6314
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "commentisfree",
+  "source": "guardian",
+  "timestamp": "2012-02-05T00:07:00Z",
+  "title": "Why more of the Lib Dems now want to be like Chris Huhne",
+  "title_entities_spacy": [
+   [
+    "Chris Huhne",
+    "PERSON"
+   ]
+  ]
+ },
+ "239355": {
+  "id": 239355,
+  "caption": "Britain s Queen Elizabeth II and her husband Prince Philip attend the Braemar Gathering in Scotland this month They are third cousins",
+  "image_path": "visual_news/origin/usa_today/images/0537/938.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/239355.txt",
+  "full_article_path": "visual_news/articles/usa_today/71876288.json",
+  "caption_entities_spacy": [
+   [
+    "Elizabeth II",
+    "PERSON"
+   ],
+   [
+    "Prince Philip",
+    "PERSON"
+   ],
+   [
+    "Scotland",
+    "GPE"
+   ],
+   [
+    "Britain",
+    "GPE"
+   ],
+   [
+    "the Braemar Gathering",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "United_Kingdom",
+    "LOC",
+    "Britain",
+    0.9999
+   ],
+   [
+    "Elizabeth_II",
+    "PER",
+    "Elizabeth II",
+    0.715
+   ],
+   [
+    "Prince_Philip,_Duke_of_Edinburgh",
+    "PER",
+    "Prince Philip",
+    0.9214
+   ],
+   [
+    "Braemar",
+    "LOC",
+    "Braemar Gathering",
+    0.3432
+   ],
+   [
+    "Scotland",
+    "LOC",
+    "Scotland",
+    0.9944
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2015-09-08T15:59:39Z",
+  "title": "Queen Victoria vs. Queen Elizabeth II: A tale of the tiaras",
+  "title_entities_spacy": [
+   [
+    "Victoria",
+    "PERSON"
+   ],
+   [
+    "Queen Elizabeth II",
+    "PERSON"
+   ]
+  ]
+ },
+ "302217": {
+  "id": 302217,
+  "caption": "May 17 2014 Baltimore MD USA Victor Espinoza aboard California Chrome celebrates winning the 139th Preakness Stakes at Pimlico Race Course Mandatory Credit Tommy GilliganUSA TODAY Sports",
+  "image_path": "visual_news/origin/usa_today/images/0674/135.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/302217.txt",
+  "full_article_path": "visual_news/articles/usa_today/9245559.json",
+  "caption_entities_spacy": [
+   [
+    "Pimlico Race Course Mandatory Credit Tommy GilliganUSA",
+    "FAC"
+   ],
+   [
+    "Baltimore MD USA",
+    "ORG"
+   ],
+   [
+    "Victor Espinoza",
+    "PERSON"
+   ],
+   [
+    "California Chrome",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Victor_Espinoza",
+    "PER",
+    "Victor Espinoza",
+    0.8402
+   ],
+   [
+    "California_Chrome",
+    "ORG",
+    "California Chrome",
+    0.6293
+   ],
+   [
+    "Preakness_Stakes",
+    "MISC",
+    "Preakness Stakes",
+    0.5403
+   ],
+   [
+    "Pimlico",
+    "LOC",
+    "Pimlico",
+    0.9481
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2014-05-18T13:01:29Z",
+  "title": "Could Chrome's Triple Crown bid be nixed by a nose?",
+  "title_entities_spacy": [
+   [
+    "Chrome",
+    "ORG"
+   ],
+   [
+    "Triple Crown",
+    "PRODUCT"
+   ]
+  ]
+ },
+ "1586589": {
+  "id": 1586589,
+  "caption": "A Russian air force helicopter is seen on the tarmac of Hmeimim air base near the Syrian port town of Latakia",
+  "image_path": "visual_news/origin/bbc/images/0341/805.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1586589.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:world-middle-east-34485827-200.json",
+  "caption_entities_spacy": [
+   [
+    "Latakia",
+    "GPE"
+   ],
+   [
+    "Russian",
+    "NORP"
+   ],
+   [
+    "Hmeimim",
+    "NORP"
+   ],
+   [
+    "Syrian",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Russia",
+    "MISC",
+    "Russian",
+    0.9993
+   ],
+   [
+    "Khmeimim_Air_Base",
+    "LOC",
+    "Hmeimim",
+    0.625
+   ],
+   [
+    "Syria",
+    "MISC",
+    "Syrian",
+    0.9978
+   ],
+   [
+    "Latakia",
+    "LOC",
+    "Latakia",
+    0.9973
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "international_relations",
+  "source": "bbc",
+  "timestamp": "2015-10-11T23:34:08Z",
+  "title": "Should there be a no-fly zone over Syria?",
+  "title_entities_spacy": [
+   [
+    "Syria",
+    "GPE"
+   ]
+  ]
+ },
+ "1585174": {
+  "id": 1585174,
+  "caption": "Hosni Mubarak was a key US ally in the Middle East",
+  "image_path": "visual_news/origin/bbc/images/0358/226.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1585174.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:world-middle-east-12301713-200.json",
+  "caption_entities_spacy": [
+   [
+    "the Middle East",
+    "LOC"
+   ],
+   [
+    "US",
+    "GPE"
+   ],
+   [
+    "Hosni Mubarak",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Hosni_Mubarak",
+    "PER",
+    "Hosni Mubarak",
+    0.9668
+   ],
+   [
+    "United_States",
+    "LOC",
+    "US",
+    0.9985
+   ],
+   [
+    "Middle_East",
+    "LOC",
+    "Middle East",
+    0.9887
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "law_crime",
+  "source": "bbc",
+  "timestamp": "2015-05-09T11:36:08Z",
+  "title": "Profile: Hosni Mubarak",
+  "title_entities_spacy": [
+   [
+    "Hosni Mubarak",
+    "PERSON"
+   ]
+  ]
+ },
+ "161132": {
+  "id": 161132,
+  "caption": "Credit Suisse 2014 Global Wealth report https publicationscreditsuissecomtasksrenderfile fileID60931FDEA2D2F568B041B58C5EA591A4",
+  "image_path": "visual_news/origin/washington_post/images/0348/359.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/161132.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:wonkblog:wp:2015:09:24:china-explained-simply-with-charts:.json",
+  "caption_entities_spacy": [
+   [
+    "Global Wealth",
+    "ORG"
+   ],
+   [
+    "Credit Suisse",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Credit_Suisse",
+    "ORG",
+    "Credit Suisse",
+    0.6987
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "international_relations",
+  "source": "washington_post",
+  "timestamp": "2015-09-24T15:26:56Z",
+  "title": "30 charts and maps that explain China today",
+  "title_entities_spacy": [
+   [
+    "China",
+    "GPE"
+   ]
+  ]
+ },
+ "747081": {
+  "id": 747081,
+  "caption": "Boundarypushing or abusive R Kelly and Lady Gaga performing last year",
+  "image_path": "visual_news/origin/guardian/images/0564/059.jpg",
+  "article_path": "visual_news/origin/guardian/articles/747081.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:music:womens-blog:2014:jun:24:lady-gaga-do-what-u-want-rape-generation-200.json",
+  "caption_entities_spacy": [
+   [
+    "Lady Gaga",
+    "PERSON"
+   ],
+   [
+    "Kelly",
+    "PERSON"
+   ],
+   [
+    "Boundarypushing",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "R._Kelly",
+    "PER",
+    "R Kelly",
+    0.9066
+   ],
+   [
+    "Lady_Gaga",
+    "PER",
+    "Lady Gaga",
+    0.8195
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "music",
+  "source": "guardian",
+  "timestamp": "2014-06-24T07:00:00Z",
+  "title": "Lady Gaga, Miley Cyrus and the rape generation",
+  "title_entities_spacy": [
+   [
+    "Lady Gaga",
+    "PERSON"
+   ],
+   [
+    "Miley Cyrus",
+    "PERSON"
+   ]
+  ]
+ },
+ "666834": {
+  "id": 666834,
+  "caption": "Fed boss Janet Yellen is expected to announce the increase in borrowing costs",
+  "image_path": "visual_news/origin/guardian/images/0375/150.jpg",
+  "article_path": "visual_news/origin/guardian/articles/666834.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:business:2015:dec:13:world-markets-in-fragile-mood-federal-reserve-us-interest-rate-janet-yellen-200.json",
+  "caption_entities_spacy": [
+   [
+    "Fed",
+    "ORG"
+   ],
+   [
+    "Janet Yellen",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Federal_Reserve",
+    "ORG",
+    "Fed",
+    0.9989
+   ],
+   [
+    "Janet_Yellen",
+    "PER",
+    "Janet Yellen",
+    0.9836
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "business",
+  "source": "guardian",
+  "timestamp": "2015-12-13T19:42:35Z",
+  "title": "Markets in fragile mood as Federal Reserve prepares to raise interest rates",
+  "title_entities_spacy": [
+   [
+    "Federal Reserve",
+    "ORG"
+   ]
+  ]
+ },
+ "655499": {
+  "id": 655499,
+  "caption": "Luis Suarez top and Patrice Evra are to come facetoface for the first time since their confrontation",
+  "image_path": "visual_news/origin/guardian/images/0353/550.jpg",
+  "article_path": "visual_news/origin/guardian/articles/655499.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:football:2012:feb:10:liverpool-luis-suarez-sir-alex-ferguson-200.json",
+  "caption_entities_spacy": [
+   [
+    "Patrice Evra",
+    "PERSON"
+   ],
+   [
+    "Luis Suarez",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Luis_Su\u00e1rez",
+    "PER",
+    "Luis Suarez",
+    0.8493
+   ],
+   [
+    "Patrice_Evra",
+    "PER",
+    "Patrice Evra",
+    0.9762
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "football",
+  "source": "guardian",
+  "timestamp": "2012-02-10T23:01:01Z",
+  "title": "Why didn't Liverpool appeal over Luis Su\u00e1rez ban, asks Alex Ferguson",
+  "title_entities_spacy": [
+   [
+    "Liverpool",
+    "GPE"
+   ],
+   [
+    "Luis Su\u00e1rez",
+    "PERSON"
+   ],
+   [
+    "Alex Ferguson",
+    "PERSON"
+   ]
+  ]
+ },
+ "1571794": {
+  "id": 1571794,
+  "caption": "Prof George Davey Smith and Prof Paul Burton share the running of the study",
+  "image_path": "visual_news/origin/bbc/images/0337/632.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1571794.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:uk-england-bristol-31872944-200.json",
+  "caption_entities_spacy": [
+   [
+    "George Davey Smith",
+    "PERSON"
+   ],
+   [
+    "Paul Burton",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "George_Davey_Smith",
+    "PER",
+    "George Davey Smith",
+    0.8831
+   ],
+   [
+    "Paul_Brunton",
+    "PER",
+    "Paul Burton",
+    0.9552
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "bbc",
+  "timestamp": "2015-06-19T03:16:09Z",
+  "title": "Bank of Life: How children of the 90s helped us all",
+  "title_entities_spacy": [
+   [
+    "Bank of Life",
+    "ORG"
+   ]
+  ]
+ },
+ "101840": {
+  "id": 101840,
+  "caption": "Iran s Supreme Leader Ayatollah Ali Khamenei seen here in a meeting with religious poets has said that he is neither for nor against the deal",
+  "image_path": "visual_news/origin/washington_post/images/0234/365.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/101840.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:world:iran-calls-for-end-of-saudi-led-airstrikes-on-yemen-after-sending-two-warships:2015:04:09:8a0ab446-de8d-11e4-be40-566e2653afe5_story.html.json",
+  "caption_entities_spacy": [
+   [
+    "Iran",
+    "GPE"
+   ],
+   [
+    "Ayatollah Ali Khamenei",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Iran",
+    "LOC",
+    "Iran",
+    0.9999
+   ],
+   [
+    "Ali_Khamenei",
+    "PER",
+    "Ayatollah Ali Khamenei",
+    0.8334
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "international_relations",
+  "source": "washington_post",
+  "timestamp": "2015-04-09T09:46:00Z",
+  "title": "Iran\u2019s supreme leader voices pessimism on nuclear deal",
+  "title_entities_spacy": [
+   [
+    "Iran",
+    "GPE"
+   ]
+  ]
+ },
+ "616258": {
+  "id": 616258,
+  "caption": "The dawn of a new era The Agony in the Garden by Giovanni Bellini",
+  "image_path": "visual_news/origin/guardian/images/0306/188.jpg",
+  "article_path": "visual_news/origin/guardian/articles/616258.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:artanddesign:2014:aug:07:top-10-suns-in-art-monet-turner-raphael-olafur-eliasson-200.json",
+  "caption_entities_spacy": [
+   [
+    "The Agony in the Garden",
+    "WORK_OF_ART"
+   ],
+   [
+    "Giovanni Bellini",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Giovanni_Bellini",
+    "PER",
+    "Giovanni Bellini",
+    0.9412
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "artanddesign",
+  "source": "guardian",
+  "timestamp": "2014-08-07T11:58:43Z",
+  "title": "The top 10 suns in art",
+  "title_entities_spacy": []
+ },
+ "356599": {
+  "id": 356599,
+  "caption": "New York City Council Speaker Christine Quinn and the man she wants to replace Mayor Michael Bloomberg",
+  "image_path": "visual_news/origin/usa_today/images/0442/218.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/356599.txt",
+  "full_article_path": "visual_news/articles/usa_today/2590833.json",
+  "caption_entities_spacy": [
+   [
+    "Michael Bloomberg",
+    "PERSON"
+   ],
+   [
+    "Christine Quinn",
+    "PERSON"
+   ],
+   [
+    "New York City Council",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "New_York_City_Council",
+    "ORG",
+    "New York City Council",
+    0.7077
+   ],
+   [
+    "Christine_Quinn",
+    "PER",
+    "Christine Quinn",
+    0.9936
+   ],
+   [
+    "Michael_Bloomberg",
+    "PER",
+    "Michael Bloomberg",
+    0.8501
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2013-07-26T21:15:14Z",
+  "title": "NYC mayoral hopeful chides Weiner's 'immaturity'",
+  "title_entities_spacy": [
+   [
+    "Weiner",
+    "PERSON"
+   ],
+   [
+    "NYC",
+    "GPE"
+   ]
+  ]
+ },
+ "1217508": {
+  "id": 1217508,
+  "caption": "Sri Lankan fishermen in the Ahangama sea",
+  "image_path": "visual_news/origin/guardian/images/0025/729.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1217508.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:travel:2015:jan:28:sri-lanka-holiday-highlights-send-us-your-tips-200.json",
+  "caption_entities_spacy": [
+   [
+    "Sri Lankan",
+    "NORP"
+   ],
+   [
+    "Ahangama",
+    "LOC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Sri_Lanka",
+    "MISC",
+    "Sri Lankan",
+    0.9754
+   ],
+   [
+    "Ahangama",
+    "LOC",
+    "Ahangama",
+    0.9751
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "travel",
+  "source": "guardian",
+  "timestamp": "2015-01-28T11:30:45Z",
+  "title": "Sri Lanka holiday highlights - send us your tips",
+  "title_entities_spacy": [
+   [
+    "Sri Lanka",
+    "GPE"
+   ]
+  ]
+ },
+ "1083764": {
+  "id": 1083764,
+  "caption": "US heptathlete Chantae McMillan shows off her ornate body art",
+  "image_path": "visual_news/origin/guardian/images/0686/468.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1083764.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:sport:gallery:2012:aug:13:london-2012-olympics-tattoos-pictures-200.json",
+  "caption_entities_spacy": [
+   [
+    "US",
+    "GPE"
+   ],
+   [
+    "Chantae McMillan",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "United_States",
+    "LOC",
+    "US",
+    0.9959
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sport",
+  "source": "guardian",
+  "timestamp": "2012-08-13T08:32:00Z",
+  "title": "London 2012 Olympics: the best body art",
+  "title_entities_spacy": [
+   [
+    "Olympics",
+    "EVENT"
+   ],
+   [
+    "London",
+    "GPE"
+   ]
+  ]
+ },
+ "954128": {
+  "id": 954128,
+  "caption": "Chelsea Edwards switched her account from Barclays to the Coop because of Barclays fossil fuel investments",
+  "image_path": "visual_news/origin/guardian/images/0172/516.jpg",
+  "article_path": "visual_news/origin/guardian/articles/954128.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:environment:2015:may:16:how-to-divest-your-bank-account-of-fossil-fuels-200.json",
+  "caption_entities_spacy": [
+   [
+    "Barclays",
+    "ORG"
+   ],
+   [
+    "Coop",
+    "ORG"
+   ],
+   [
+    "Chelsea Edwards",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Barclays_Investment_Bank",
+    "ORG",
+    "Barclays",
+    0.868
+   ],
+   [
+    "Cooperative",
+    "ORG",
+    "Coop",
+    0.527
+   ],
+   [
+    "Barclays_Investment_Bank",
+    "ORG",
+    "Barclays",
+    0.9317
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "environment",
+  "source": "guardian",
+  "timestamp": "2015-05-16T06:00:16Z",
+  "title": "How to divest your bank account of fossil fuels",
+  "title_entities_spacy": []
+ },
+ "628811": {
+  "id": 628811,
+  "caption": "Afghan Hazara asylum seekers English teacher Sayed Kamaluddin Mousani and Zahir in Puncak Indonesia",
+  "image_path": "visual_news/origin/guardian/images/0334/285.jpg",
+  "article_path": "visual_news/origin/guardian/articles/628811.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:world:2013:jul:22:hazaras-indonesia-boats-australia-rudd-200.json",
+  "caption_entities_spacy": [
+   [
+    "Sayed Kamaluddin Mousani",
+    "PERSON"
+   ],
+   [
+    "Afghan",
+    "NORP"
+   ],
+   [
+    "Hazara",
+    "NORP"
+   ],
+   [
+    "Zahir",
+    "PERSON"
+   ],
+   [
+    "English",
+    "LANGUAGE"
+   ],
+   [
+    "Indonesia",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "England",
+    "MISC",
+    "English",
+    0.9985
+   ],
+   [
+    "The_Zahir",
+    "PER",
+    "Zahir",
+    0.9198
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "world",
+  "source": "guardian",
+  "timestamp": "2013-07-22T05:17:00Z",
+  "title": "Hazaras in Indonesia say they would still board boats to Australia",
+  "title_entities_spacy": [
+   [
+    "Hazaras",
+    "NORP"
+   ],
+   [
+    "Indonesia",
+    "GPE"
+   ],
+   [
+    "Australia",
+    "GPE"
+   ]
+  ]
+ },
+ "1038447": {
+  "id": 1038447,
+  "caption": "South Sudanese refugee women carry weekly food rations at Ethiopia s Kule camp in Gambella",
+  "image_path": "visual_news/origin/guardian/images/0656/293.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1038447.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:global-development:2014:nov:12:south-sudan-child-soldiers-fighting-war-200.json",
+  "caption_entities_spacy": [
+   [
+    "Ethiopia",
+    "GPE"
+   ],
+   [
+    "Gambella",
+    "PERSON"
+   ],
+   [
+    "South Sudanese",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "South_Sudan",
+    "MISC",
+    "South Sudanese",
+    0.9895
+   ],
+   [
+    "Ethiopia",
+    "LOC",
+    "Ethiopia",
+    0.9946
+   ],
+   [
+    "Dhori_Kule",
+    "LOC",
+    "Kule",
+    0.8339
+   ],
+   [
+    "Gambela_Region",
+    "LOC",
+    "Gambella",
+    0.9934
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "global-development",
+  "source": "guardian",
+  "timestamp": "2014-11-12T12:13:22Z",
+  "title": "South Sudan\u2019s next generation in a hurry to fight",
+  "title_entities_spacy": [
+   [
+    "South Sudan\u2019s",
+    "GPE"
+   ]
+  ]
+ },
+ "843786": {
+  "id": 843786,
+  "caption": "Nicolas Sarkozy and Carla Bruni are met by the Prince of Wales and the Duchess of Cornwall as they arrive at Heathrow airport",
+  "image_path": "visual_news/origin/guardian/images/0457/207.jpg",
+  "article_path": "visual_news/origin/guardian/articles/843786.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:world:gallery:2008:mar:26:nicolassarkozy.france-200.json",
+  "caption_entities_spacy": [
+   [
+    "the Prince of",
+    "PERSON"
+   ],
+   [
+    "Wales",
+    "GPE"
+   ],
+   [
+    "Carla Bruni",
+    "PERSON"
+   ],
+   [
+    "Nicolas Sarkozy",
+    "PERSON"
+   ],
+   [
+    "Heathrow airport",
+    "FAC"
+   ],
+   [
+    "the Duchess of Cornwall",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Nicolas_Sarkozy",
+    "PER",
+    "Nicolas Sarkozy",
+    0.9681
+   ],
+   [
+    "Carla_Bruni",
+    "PER",
+    "Carla Bruni",
+    0.8364
+   ],
+   [
+    "Charles,_Prince_of_Wales",
+    "ORG",
+    "Prince of Wales",
+    0.7308
+   ],
+   [
+    "Camilla,_Duchess_of_Cornwall",
+    "ORG",
+    "Duchess of Cornwall",
+    0.6348
+   ],
+   [
+    "Heathrow_Airport",
+    "LOC",
+    "Heathrow",
+    0.9975
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "world",
+  "source": "guardian",
+  "timestamp": "2008-03-26T17:31:38Z",
+  "title": "Sarkozy embarks on UK visit",
+  "title_entities_spacy": [
+   [
+    "Sarkozy",
+    "PERSON"
+   ],
+   [
+    "UK",
+    "GPE"
+   ]
+  ]
+ },
+ "1596148": {
+  "id": 1596148,
+  "caption": "Hillshire which makes Jimmy Dean sausages was formerly known as Sara Lee",
+  "image_path": "visual_news/origin/bbc/images/0394/608.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1596148.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:business-27374461-200.json",
+  "caption_entities_spacy": [
+   [
+    "Jimmy Dean",
+    "PERSON"
+   ],
+   [
+    "Sara Lee",
+    "PERSON"
+   ],
+   [
+    "Hillshire",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Jimmy_Dean",
+    "PER",
+    "Jimmy Dean",
+    0.9123
+   ],
+   [
+    "Sara_Lee_Corporation",
+    "PER",
+    "Sara Lee",
+    0.9471
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "business_economy",
+  "source": "bbc",
+  "timestamp": "2014-05-12T13:32:04Z",
+  "title": "Hillshire acquires rival food firm Pinnacle for $6.6bn",
+  "title_entities_spacy": [
+   [
+    "Pinnacle",
+    "ORG"
+   ],
+   [
+    "Hillshire",
+    "ORG"
+   ]
+  ]
+ },
+ "379845": {
+  "id": 379845,
+  "caption": "Cleveland Cavaliers forward LeBron James dunks the ball during against the Atlanta Hawks in Game 4 of the Eastern Conference Finals",
+  "image_path": "visual_news/origin/usa_today/images/0106/896.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/379845.txt",
+  "full_article_path": "visual_news/articles/usa_today/27960947.json",
+  "caption_entities_spacy": [
+   [
+    "the Atlanta Hawks",
+    "ORG"
+   ],
+   [
+    "Game 4",
+    "EVENT"
+   ],
+   [
+    "LeBron James",
+    "PERSON"
+   ],
+   [
+    "Cleveland Cavaliers",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Cleveland_Cavaliers",
+    "ORG",
+    "Cleveland Cavaliers",
+    0.7994
+   ],
+   [
+    "LeBron_James",
+    "PER",
+    "LeBron James",
+    0.9874
+   ],
+   [
+    "Atlanta_Hawks",
+    "ORG",
+    "Atlanta Hawks",
+    0.9928
+   ],
+   [
+    "NBA_playoffs",
+    "MISC",
+    "Eastern Conference Finals",
+    0.9272
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "science_technology",
+  "source": "usa_today",
+  "timestamp": "2015-05-27T07:46:53Z",
+  "title": "5 things you need to know Wednesday",
+  "title_entities_spacy": []
+ },
+ "381457": {
+  "id": 381457,
+  "caption": "Game 3 in Chicago Indians relief pitcher Cody Allen delivers a pitch during the eighth inning",
+  "image_path": "visual_news/origin/usa_today/images/0704/418.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/381457.txt",
+  "full_article_path": "visual_news/articles/usa_today/92817566.json",
+  "caption_entities_spacy": [
+   [
+    "Cody Allen",
+    "PERSON"
+   ],
+   [
+    "Indians",
+    "NORP"
+   ],
+   [
+    "Chicago",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Cody_Allen",
+    "PER",
+    "Cody Allen",
+    0.9973
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sports",
+  "source": "usa_today",
+  "timestamp": "2016-10-27T05:27:58Z",
+  "title": "The Indians' path to winning the World Series",
+  "title_entities_spacy": [
+   [
+    "the World Series",
+    "EVENT"
+   ],
+   [
+    "Indians",
+    "NORP"
+   ]
+  ]
+ },
+ "909101": {
+  "id": 909101,
+  "caption": "Manny Pacquiao lands a right hand in his 12round stoppage win over Miguel Cotto in Las Vegas",
+  "image_path": "visual_news/origin/guardian/images/0104/960.jpg",
+  "article_path": "visual_news/origin/guardian/articles/909101.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:sport:2009:nov:15:boxing-manny-pacquiao-floyd-mayweather-200.json",
+  "caption_entities_spacy": [
+   [
+    "Manny Pacquiao",
+    "PERSON"
+   ],
+   [
+    "Las Vegas",
+    "GPE"
+   ],
+   [
+    "Miguel Cotto",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Manny_Pacquiao",
+    "PER",
+    "Manny Pacquiao",
+    0.9839
+   ],
+   [
+    "Miguel_Cotto",
+    "PER",
+    "Miguel Cotto",
+    0.957
+   ],
+   [
+    "Las_Vegas",
+    "LOC",
+    "Las Vegas",
+    0.9818
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sport",
+  "source": "guardian",
+  "timestamp": "2009-11-15T22:27:00Z",
+  "title": "Floyd Mayweather v Manny Pacquiao is new dream fight on the cards",
+  "title_entities_spacy": [
+   [
+    "Manny Pacquiao",
+    "PERSON"
+   ],
+   [
+    "Floyd Mayweather",
+    "PERSON"
+   ]
+  ]
+ },
+ "427407": {
+  "id": 427407,
+  "caption": "Christina Summers is offering a sweet deal on a house in Maryland",
+  "image_path": "visual_news/origin/usa_today/images/0595/906.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/427407.txt",
+  "full_article_path": "visual_news/articles/usa_today/29869587.json",
+  "caption_entities_spacy": [
+   [
+    "Maryland",
+    "GPE"
+   ],
+   [
+    "Christina Summers",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Maryland",
+    "LOC",
+    "Maryland",
+    0.9984
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2015-07-08T18:19:34Z",
+  "title": "Sweet deal! Woman selling home to chocolate recipe winner",
+  "title_entities_spacy": []
+ },
+ "402284": {
+  "id": 402284,
+  "caption": "American Pharoah wins the race on a sloppy day in Baltimore",
+  "image_path": "visual_news/origin/usa_today/images/0625/284.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/402284.txt",
+  "full_article_path": "visual_news/articles/usa_today/27310227.json",
+  "caption_entities_spacy": [
+   [
+    "Baltimore",
+    "GPE"
+   ],
+   [
+    "American",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "American_Pharoah",
+    "MISC",
+    "American Pharoah",
+    0.7338
+   ],
+   [
+    "Baltimore",
+    "LOC",
+    "Baltimore",
+    0.9989
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "science_technology",
+  "source": "usa_today",
+  "timestamp": "2015-05-16T12:14:02Z",
+  "title": "Preakness 2015: Race time, TV schedule",
+  "title_entities_spacy": [
+   [
+    "Preakness",
+    "ORG"
+   ]
+  ]
+ },
+ "1617403": {
+  "id": 1617403,
+  "caption": "The popularity of LG s G3 smartphone is helping boost earnings",
+  "image_path": "visual_news/origin/bbc/images/0333/601.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1617403.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:business-28460022-200.json",
+  "caption_entities_spacy": [
+   [
+    "LG",
+    "ORG"
+   ],
+   [
+    "s G3",
+    "PRODUCT"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "LG_Electronics",
+    "ORG",
+    "LG",
+    0.9938
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "science_technology",
+  "source": "bbc",
+  "timestamp": "2014-07-24T08:55:59Z",
+  "title": "LG Electronics sees big jump in second quarter profit",
+  "title_entities_spacy": [
+   [
+    "LG Electronics",
+    "ORG"
+   ]
+  ]
+ },
+ "376791": {
+  "id": 376791,
+  "caption": "NeNe did her best dance of the season on Disney night playing Cruella de Vil She scored all 9s from the judges",
+  "image_path": "visual_news/origin/usa_today/images/0581/252.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/376791.txt",
+  "full_article_path": "visual_news/articles/usa_today/5981855.json",
+  "caption_entities_spacy": [
+   [
+    "Disney",
+    "ORG"
+   ],
+   [
+    "Cruella de Vil",
+    "PERSON"
+   ],
+   [
+    "NeNe",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "The_Real_Housewives_of_Atlanta",
+    "PER",
+    "NeNe",
+    0.9944
+   ],
+   [
+    "The_Walt_Disney_Company",
+    "ORG",
+    "Disney",
+    0.3671
+   ],
+   [
+    "Cruella_de_Vil",
+    "PER",
+    "Cruella de Vil",
+    0.8018
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2014-03-04T13:26:46Z",
+  "title": "'Dancing With the Stars' unveils Season 18 cast",
+  "title_entities_spacy": [
+   [
+    "Dancing With the Stars",
+    "WORK_OF_ART"
+   ]
+  ]
+ },
+ "1132944": {
+  "id": 1132944,
+  "caption": "Pau Gasol drives past Kevin Love to score in the goldmedal game at London 2012",
+  "image_path": "visual_news/origin/guardian/images/0736/322.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1132944.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:sport:2014:aug:30:fiba-basketball-world-cup-team-usa-spain-200.json",
+  "caption_entities_spacy": [
+   [
+    "Kevin Love",
+    "PERSON"
+   ],
+   [
+    "London",
+    "GPE"
+   ],
+   [
+    "Pau Gasol",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Pau_Gasol",
+    "PER",
+    "Pau Gasol",
+    0.8733
+   ],
+   [
+    "Kevin_Love",
+    "PER",
+    "Kevin Love",
+    0.9854
+   ],
+   [
+    "London",
+    "LOC",
+    "London",
+    0.7952
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sport",
+  "source": "guardian",
+  "timestamp": "2014-08-30T12:00:13Z",
+  "title": "Fiba Basketball World Cup 2014: can anyone beat Team USA?",
+  "title_entities_spacy": [
+   [
+    "Fiba Basketball World Cup",
+    "ORG"
+   ],
+   [
+    "Team USA",
+    "GPE"
+   ]
+  ]
+ },
+ "124207": {
+  "id": 124207,
+  "caption": "Men watch a Triqui cultural celebration in Constancia Del Rosario",
+  "image_path": "visual_news/origin/washington_post/images/0464/482.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/124207.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:blogs:worldviews:wp:2013:12:04:barefoot-mexican-kids-take-on-san-antonio-spurs-and-win:.json",
+  "caption_entities_spacy": [
+   [
+    "Triqui",
+    "NORP"
+   ],
+   [
+    "Constancia Del Rosario",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Trique_language",
+    "MISC",
+    "Triqui",
+    0.5686
+   ],
+   [
+    "Constancia_del_Rosario",
+    "LOC",
+    "Constancia Del Rosario",
+    0.909
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sports",
+  "source": "washington_post",
+  "timestamp": "2013-12-04T17:30:15Z",
+  "title": "Barefoot Mexican kids take on San Antonio Spurs, and win",
+  "title_entities_spacy": [
+   [
+    "Mexican",
+    "NORP"
+   ],
+   [
+    "San Antonio Spurs",
+    "GPE"
+   ]
+  ]
+ },
+ "1143251": {
+  "id": 1143251,
+  "caption": "Vahid Vaziri left and his brother Abolfazl enjoy a moment of happiness in Denmark before their lives were turned upside down",
+  "image_path": "visual_news/origin/guardian/images/0770/128.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1143251.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:global-development:2015:oct:06:tragic-tale-afghan-brothers-sent-home-from-denmark-to-an-uncertain-fate-200.json",
+  "caption_entities_spacy": [
+   [
+    "Abolfazl",
+    "PERSON"
+   ],
+   [
+    "Vahid Vaziri",
+    "PERSON"
+   ],
+   [
+    "Denmark",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Abolfazl_Jalili",
+    "PER",
+    "Abolfazl",
+    0.9768
+   ],
+   [
+    "Denmark",
+    "LOC",
+    "Denmark",
+    0.9998
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "global-development",
+  "source": "guardian",
+  "timestamp": "2015-10-06T12:00:52Z",
+  "title": "Tragic tale of Afghan brothers sent home from Denmark to an uncertain fate",
+  "title_entities_spacy": [
+   [
+    "Afghan",
+    "NORP"
+   ],
+   [
+    "Denmark",
+    "GPE"
+   ]
+  ]
+ },
+ "531700": {
+  "id": 531700,
+  "caption": "Spicy Thai Peanut Butter toastie",
+  "image_path": "visual_news/origin/guardian/images/0241/021.jpg",
+  "article_path": "visual_news/origin/guardian/articles/531700.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:lifeandstyle:2015:feb:04:recipe-swap-toasties-200.json",
+  "caption_entities_spacy": [
+   [
+    "Peanut Butter",
+    "PERSON"
+   ],
+   [
+    "Thai",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Thailand",
+    "MISC",
+    "Thai",
+    0.78
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "lifeandstyle",
+  "source": "guardian",
+  "timestamp": "2015-02-04T15:37:04Z",
+  "title": "Recipe swap: toasties",
+  "title_entities_spacy": []
+ },
+ "295226": {
+  "id": 295226,
+  "caption": "Luke Donald and caddie John McLaren talk yardage",
+  "image_path": "visual_news/origin/usa_today/images/0093/403.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/295226.txt",
+  "full_article_path": "visual_news/articles/usa_today/2423339.json",
+  "caption_entities_spacy": [
+   [
+    "Luke Donald",
+    "PERSON"
+   ],
+   [
+    "John McLaren",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Luke_Donald",
+    "PER",
+    "Luke Donald",
+    0.9492
+   ],
+   [
+    "John_McLaren_(baseball)",
+    "PER",
+    "John McLaren",
+    0.968
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "science_technology",
+  "source": "usa_today",
+  "timestamp": "2013-06-14T14:57:26Z",
+  "title": "U.S. Open: Woods, McIlroy at 3 over; Scott fades",
+  "title_entities_spacy": [
+   [
+    "McIlroy",
+    "PERSON"
+   ],
+   [
+    "U.S.",
+    "GPE"
+   ],
+   [
+    "Woods",
+    "PERSON"
+   ],
+   [
+    "Scott",
+    "PERSON"
+   ]
+  ]
+ },
+ "230793": {
+  "id": 230793,
+  "caption": "Hillary Clinton leaves after speaking to supporters during a fundraiser in San Francisco on Oct 13 2016",
+  "image_path": "visual_news/origin/usa_today/images/0682/413.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/230793.txt",
+  "full_article_path": "visual_news/articles/usa_today/92018588.json",
+  "caption_entities_spacy": [
+   [
+    "San Francisco",
+    "GPE"
+   ],
+   [
+    "Hillary Clinton",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Hillary_Clinton",
+    "PER",
+    "Hillary Clinton",
+    0.9748
+   ],
+   [
+    "San_Francisco",
+    "LOC",
+    "San Francisco",
+    0.9989
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2016-10-13T22:12:09Z",
+  "title": "Clinton: Trump campaign makes her want to 'look at cat GIFs'",
+  "title_entities_spacy": [
+   [
+    "Clinton",
+    "PERSON"
+   ],
+   [
+    "Trump",
+    "PERSON"
+   ]
+  ]
+ },
+ "118677": {
+  "id": 118677,
+  "caption": "Antigovernment protesters hold the Ukrainian national flag as they drive a military vehicle in downtown Kiev",
+  "image_path": "visual_news/origin/washington_post/images/0395/106.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/118677.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:world:europe:in-ukraine-the-bitterness-behind-an-upheaval:2014:02:22:5f433a6a-9bfb-11e3-975d-107dfef7b668_story.html.json",
+  "caption_entities_spacy": [
+   [
+    "Kiev",
+    "GPE"
+   ],
+   [
+    "Ukrainian",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Ukraine",
+    "MISC",
+    "Ukrainian",
+    0.9976
+   ],
+   [
+    "Kiev",
+    "LOC",
+    "Kiev",
+    0.9961
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "law_crime",
+  "source": "washington_post",
+  "timestamp": "2014-02-22T23:35:56Z",
+  "title": "In Ukraine, the bitterness behind an upheaval",
+  "title_entities_spacy": [
+   [
+    "Ukraine",
+    "GPE"
+   ]
+  ]
+ },
+ "194216": {
+  "id": 194216,
+  "caption": "Joel McHale left and jockey Victor Espinoza onstage",
+  "image_path": "visual_news/origin/washington_post/images/0544/582.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/194216.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:the-fix:wp:2015:07:16:why-caitlyn-jenner-espy-appearance-was-a-bigger-transgender-moment-than-her-e-series:.json",
+  "caption_entities_spacy": [
+   [
+    "Joel McHale",
+    "PERSON"
+   ],
+   [
+    "Victor Espinoza",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Joel_McHale",
+    "PER",
+    "Joel McHale",
+    0.9831
+   ],
+   [
+    "Victor_Espinoza",
+    "PER",
+    "Victor Espinoza",
+    0.9864
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "washington_post",
+  "timestamp": "2015-07-16T17:57:43Z",
+  "title": "Why Caitlyn Jenner ESPY appearance was a bigger transgender moment than her E! series",
+  "title_entities_spacy": [
+   [
+    "Caitlyn Jenner",
+    "PERSON"
+   ]
+  ]
+ },
+ "1467140": {
+  "id": 1467140,
+  "caption": "Papers welcome Pope Francis interest in visiting China",
+  "image_path": "visual_news/origin/bbc/images/0107/053.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1377515.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:world-asia-china-28863357-200.json",
+  "caption_entities_spacy": [
+   [
+    "Pope Francis",
+    "PERSON"
+   ],
+   [
+    "China",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Pope_Francis",
+    "PER",
+    "Pope Francis",
+    0.7782
+   ],
+   [
+    "China",
+    "LOC",
+    "China",
+    0.9998
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "international_relations",
+  "source": "bbc",
+  "timestamp": "2014-08-20T06:35:08Z",
+  "title": "China media: Vatican ties",
+  "title_entities_spacy": [
+   [
+    "China",
+    "GPE"
+   ],
+   [
+    "Vatican",
+    "FAC"
+   ]
+  ]
+ },
+ "1596909": {
+  "id": 1596909,
+  "caption": "Abdullah Kurdi lost both his sons Alan and Ghalib in the waters off Turkey",
+  "image_path": "visual_news/origin/bbc/images/0311/257.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1596909.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:world-europe-34141716-200.json",
+  "caption_entities_spacy": [
+   [
+    "Alan and Ghalib",
+    "PERSON"
+   ],
+   [
+    "Turkey",
+    "GPE"
+   ],
+   [
+    "Abdullah Kurdi",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Alan,_Haute-Garonne",
+    "PER",
+    "Alan",
+    0.9681
+   ],
+   [
+    "Ghalib_Shiraz_Dhalla",
+    "PER",
+    "Ghalib",
+    0.9896
+   ],
+   [
+    "Turkey",
+    "LOC",
+    "Turkey",
+    0.9995
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "bbc",
+  "timestamp": "2015-09-04T09:09:38Z",
+  "title": "Alan Kurdi death: A Syrian Kurdish family forced to flee",
+  "title_entities_spacy": [
+   [
+    "Alan Kurdi",
+    "PERSON"
+   ],
+   [
+    "Kurdish",
+    "NORP"
+   ],
+   [
+    "Syrian",
+    "NORP"
+   ]
+  ]
+ },
+ "776960": {
+  "id": 776960,
+  "caption": "Niamh McCarthy 18 is standing in Liverpool Wavertree as an independent",
+  "image_path": "visual_news/origin/guardian/images/0584/155.jpg",
+  "article_path": "visual_news/origin/guardian/articles/776960.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:uk-news:the-northerner:2015:apr:03:meet-the-18-year-old-girl-standing-in-liverpool-against-labour-200.json",
+  "caption_entities_spacy": [
+   [
+    "Liverpool",
+    "GPE"
+   ],
+   [
+    "Niamh McCarthy",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Niamh_McCarthy",
+    "PER",
+    "Niamh McCarthy",
+    0.9395
+   ],
+   [
+    "Liverpool_Wavertree_(UK_Parliament_constituency)",
+    "LOC",
+    "Liverpool Wavertree",
+    0.7888
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "uk-news",
+  "source": "guardian",
+  "timestamp": "2015-04-03T07:00:00Z",
+  "title": "Meet the 18-year-old girl standing in Liverpool against Labour",
+  "title_entities_spacy": [
+   [
+    "Liverpool",
+    "GPE"
+   ]
+  ]
+ },
+ "303912": {
+  "id": 303912,
+  "caption": "Netflix CEO Reed Hastings on stage at CES Jan 6 2016",
+  "image_path": "visual_news/origin/usa_today/images/0478/490.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/303912.txt",
+  "full_article_path": "visual_news/articles/usa_today/92304088.json",
+  "caption_entities_spacy": [
+   [
+    "Reed Hastings",
+    "PERSON"
+   ],
+   [
+    "CES Jan 6",
+    "EVENT"
+   ],
+   [
+    "Netflix",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Netflix",
+    "ORG",
+    "Netflix",
+    0.8635
+   ],
+   [
+    "Reed_Hastings",
+    "PER",
+    "Reed Hastings",
+    0.9911
+   ],
+   [
+    "Consumer_Electronics_Show",
+    "ORG",
+    "CES",
+    0.4731
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "business_economy",
+  "source": "usa_today",
+  "timestamp": "2016-10-17T20:26:14Z",
+  "title": "Netflix subscribers surge as 'Stranger Things' fans overlook price hike",
+  "title_entities_spacy": [
+   [
+    "Netflix",
+    "ORG"
+   ]
+  ]
+ },
+ "1263636": {
+  "id": 1263636,
+  "caption": "Armed police officers go on foot patrol around the SaintGerman neighbourhood after the attacks on Paris",
+  "image_path": "visual_news/origin/guardian/images/0087/718.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1263636.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:commentisfree:2015:nov:14:paris-attacks-leave-france-in-trauma-fearing-for-the-future-200.json",
+  "caption_entities_spacy": [
+   [
+    "SaintGerman",
+    "ORG"
+   ],
+   [
+    "Paris",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Paris",
+    "LOC",
+    "Paris",
+    0.9932
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "commentisfree",
+  "source": "guardian",
+  "timestamp": "2015-11-14T01:24:38Z",
+  "title": "Paris attacks leave France in trauma, fearing for the future",
+  "title_entities_spacy": [
+   [
+    "France",
+    "GPE"
+   ],
+   [
+    "Paris",
+    "GPE"
+   ]
+  ]
+ },
+ "456109": {
+  "id": 456109,
+  "caption": "Damon Hill the 1996 F1 world champion along his son Joshua and wife Georgie arrive at the UK premier of the movie Senna",
+  "image_path": "visual_news/origin/guardian/images/0813/341.jpg",
+  "article_path": "visual_news/origin/guardian/articles/456109.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:sport:2011:jun:03:damon-hill-bahrain-grand-prix-200.json",
+  "caption_entities_spacy": [
+   [
+    "UK",
+    "GPE"
+   ],
+   [
+    "Senna",
+    "PERSON"
+   ],
+   [
+    "Damon Hill",
+    "PERSON"
+   ],
+   [
+    "Joshua",
+    "PERSON"
+   ],
+   [
+    "Georgie",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Damon_Hill",
+    "PER",
+    "Damon Hill",
+    0.976
+   ],
+   [
+    "Formula_One",
+    "MISC",
+    "F1",
+    0.5159
+   ],
+   [
+    "Joshua_(name)",
+    "PER",
+    "Joshua",
+    0.9905
+   ],
+   [
+    "Georgie_Jones",
+    "PER",
+    "Georgie",
+    0.9932
+   ],
+   [
+    "United_Kingdom",
+    "LOC",
+    "UK",
+    0.9879
+   ],
+   [
+    "Ayrton_Senna",
+    "PER",
+    "Senna",
+    0.3287
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sport",
+  "source": "guardian",
+  "timestamp": "2011-06-02T23:06:01Z",
+  "title": "Damon Hill urges Bernie Ecclestone not to reschedule Bahrain Grand Prix",
+  "title_entities_spacy": [
+   [
+    "Damon Hill",
+    "PERSON"
+   ],
+   [
+    "Bernie Ecclestone",
+    "PERSON"
+   ],
+   [
+    "Bahrain Grand Prix",
+    "EVENT"
+   ]
+  ]
+ },
+ "210173": {
+  "id": 210173,
+  "caption": "Barack Obama stands on stage with first lady Michelle Obama after his victory speech in Chicago",
+  "image_path": "visual_news/origin/usa_today/images/0363/101.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/210173.txt",
+  "full_article_path": "visual_news/articles/usa_today/1688737.json",
+  "caption_entities_spacy": [
+   [
+    "Michelle Obama",
+    "PERSON"
+   ],
+   [
+    "Chicago",
+    "GPE"
+   ],
+   [
+    "Barack Obama",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Barack_Obama",
+    "PER",
+    "Barack Obama",
+    0.9532
+   ],
+   [
+    "Michelle_Obama",
+    "PER",
+    "Michelle Obama",
+    0.9843
+   ],
+   [
+    "Chicago",
+    "LOC",
+    "Chicago",
+    0.9998
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "science_technology",
+  "source": "usa_today",
+  "timestamp": "2012-11-07T14:17:24Z",
+  "title": "Who was Michelle Obama wearing on election night?",
+  "title_entities_spacy": [
+   [
+    "Michelle Obama",
+    "PERSON"
+   ]
+  ]
+ },
+ "301931": {
+  "id": 301931,
+  "caption": "Federal Reserve Chairman Ben Bernanke on Wednesday",
+  "image_path": "visual_news/origin/usa_today/images/0168/347.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/301931.txt",
+  "full_article_path": "visual_news/articles/usa_today/2833963.json",
+  "caption_entities_spacy": [
+   [
+    "Ben Bernanke",
+    "PERSON"
+   ],
+   [
+    "Federal Reserve",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Federal_Reserve",
+    "ORG",
+    "Federal Reserve",
+    0.9522
+   ],
+   [
+    "Ben_Bernanke",
+    "PER",
+    "Ben Bernanke",
+    0.9898
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "business_economy",
+  "source": "usa_today",
+  "timestamp": "2013-09-18T21:42:06Z",
+  "title": "Callaway: Fed strikes back at bad politics",
+  "title_entities_spacy": [
+   [
+    "Callaway",
+    "ORG"
+   ],
+   [
+    "Fed",
+    "ORG"
+   ]
+  ]
+ },
+ "330488": {
+  "id": 330488,
+  "caption": "Microsoft founder and chairman Bill Gates attends Stanford s commencement ceremony in June in Stanford Calif",
+  "image_path": "visual_news/origin/usa_today/images/0395/043.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/330488.txt",
+  "full_article_path": "visual_news/articles/usa_today/13243305.json",
+  "caption_entities_spacy": [
+   [
+    "Bill Gates",
+    "PERSON"
+   ],
+   [
+    "Microsoft",
+    "ORG"
+   ],
+   [
+    "Stanford",
+    "ORG"
+   ],
+   [
+    "Stanford",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Microsoft",
+    "ORG",
+    "Microsoft",
+    0.9956
+   ],
+   [
+    "Bill_Gates",
+    "PER",
+    "Bill Gates",
+    0.9973
+   ],
+   [
+    "Stanford_University",
+    "ORG",
+    "Stanford",
+    0.8057
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "business_economy",
+  "source": "usa_today",
+  "timestamp": "2014-07-27T20:12:57Z",
+  "title": "Bill Gates' tech worker fantasy: Column",
+  "title_entities_spacy": [
+   [
+    "Bill Gates'",
+    "PERSON"
+   ]
+  ]
+ },
+ "64601": {
+  "id": 64601,
+  "caption": "Sen Brian Schatz and challenger Rep Colleen Hanabusa before their July 17 debate ahead of the Democratic Senate primary",
+  "image_path": "visual_news/origin/washington_post/images/0539/735.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/64601.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:blogs:the-fix:wp:2014:08:04:hawaii-where-polling-goes-to-die:.json",
+  "caption_entities_spacy": [
+   [
+    "Senate",
+    "ORG"
+   ],
+   [
+    "Democratic",
+    "NORP"
+   ],
+   [
+    "Colleen Hanabusa",
+    "PERSON"
+   ],
+   [
+    "Sen Brian Schatz",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Brian_Schatz",
+    "PER",
+    "Brian Schatz",
+    0.8068
+   ],
+   [
+    "Democratic_Party_(United_States)",
+    "MISC",
+    "Democratic",
+    0.9432
+   ],
+   [
+    "United_States_Senate",
+    "ORG",
+    "Senate",
+    0.9472
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "politics_elections",
+  "source": "washington_post",
+  "timestamp": "2014-08-04T16:36:28Z",
+  "title": "Hawaii: Where good polling goes to die",
+  "title_entities_spacy": [
+   [
+    "Hawaii",
+    "GPE"
+   ]
+  ]
+ },
+ "665482": {
+  "id": 665482,
+  "caption": "Party time Revellers dance to David Morales s set at NYC Downlow on Thursday night",
+  "image_path": "visual_news/origin/guardian/images/0368/490.jpg",
+  "article_path": "visual_news/origin/guardian/articles/665482.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:music:2014:jun:27:glastonbury-2014-david-morales-pays-tribute-to-frankie-knuckles-200.json",
+  "caption_entities_spacy": [
+   [
+    "NYC Downlow",
+    "PERSON"
+   ],
+   [
+    "David Morales s",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "David_Morales",
+    "PER",
+    "David Morales",
+    0.9895
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "music",
+  "source": "guardian",
+  "timestamp": "2014-06-27T13:29:41Z",
+  "title": "Glastonbury 2014: David Morales pays tribute to Frankie Knuckles",
+  "title_entities_spacy": [
+   [
+    "David Morales",
+    "PERSON"
+   ],
+   [
+    "Frankie Knuckles",
+    "PERSON"
+   ],
+   [
+    "Glastonbury",
+    "ORG"
+   ]
+  ]
+ },
+ "1140048": {
+  "id": 1140048,
+  "caption": "The San Francisco Giants Marco Scutaro celebrates with teammates Hunter Pence and Brandon Crawford after defeating the St Louis Cardinals to advance to the 2012 World Series",
+  "image_path": "visual_news/origin/guardian/images/0750/655.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1140048.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:sport:2015:jul:30:the-joy-of-six-the-best-major-league-baseball-rental-pickups-200.json",
+  "caption_entities_spacy": [
+   [
+    "the St Louis Cardinals",
+    "ORG"
+   ],
+   [
+    "Hunter Pence",
+    "PERSON"
+   ],
+   [
+    "Marco Scutaro",
+    "PERSON"
+   ],
+   [
+    "The San Francisco",
+    "ORG"
+   ],
+   [
+    "Brandon Crawford",
+    "PERSON"
+   ],
+   [
+    "the 2012 World Series",
+    "EVENT"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "San_Francisco_Giants",
+    "ORG",
+    "San Francisco Giants",
+    0.7474
+   ],
+   [
+    "Marco_Scutaro",
+    "PER",
+    "Marco Scutaro",
+    0.941
+   ],
+   [
+    "Hunter_Pence",
+    "PER",
+    "Hunter Pence",
+    0.9954
+   ],
+   [
+    "Brandon_Crawford",
+    "PER",
+    "Brandon Crawford",
+    0.9949
+   ],
+   [
+    "St._Louis_Cardinals",
+    "ORG",
+    "St Louis Cardinals",
+    0.9922
+   ],
+   [
+    "2012_World_Series",
+    "MISC",
+    "2012 World Series",
+    0.87
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sport",
+  "source": "guardian",
+  "timestamp": "2015-07-30T08:30:00Z",
+  "title": "The Joy of Six: the best Major League Baseball rental pickups",
+  "title_entities_spacy": [
+   [
+    "Major League Baseball",
+    "ORG"
+   ]
+  ]
+ },
+ "568735": {
+  "id": 568735,
+  "caption": "Democratic presidential hopeful Hillary Clinton at the Florida International University on Friday",
+  "image_path": "visual_news/origin/guardian/images/0287/870.jpg",
+  "article_path": "visual_news/origin/guardian/articles/568735.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:us-news:2015:jul:31:clinton-bush-national-urban-league-racial-inequality-200.json",
+  "caption_entities_spacy": [
+   [
+    "Democratic",
+    "NORP"
+   ],
+   [
+    "the Florida International University",
+    "ORG"
+   ],
+   [
+    "Hillary Clinton",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Democratic_Party_(United_States)",
+    "MISC",
+    "Democratic",
+    0.9934
+   ],
+   [
+    "Hillary_Clinton",
+    "PER",
+    "Hillary Clinton",
+    0.9986
+   ],
+   [
+    "Florida_International_University",
+    "ORG",
+    "Florida International University",
+    0.9403
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "us-news",
+  "source": "guardian",
+  "timestamp": "2015-07-31T17:18:51Z",
+  "title": "Clinton and Bush take competing views on race inequality to Florida conference",
+  "title_entities_spacy": [
+   [
+    "Clinton",
+    "PERSON"
+   ],
+   [
+    "Florida",
+    "GPE"
+   ],
+   [
+    "Bush",
+    "PERSON"
+   ]
+  ]
+ },
+ "936321": {
+  "id": 936321,
+  "caption": "David and Samantha Cameron disembark from their plane at Andrews air force base in Maryland",
+  "image_path": "visual_news/origin/guardian/images/0130/497.jpg",
+  "article_path": "visual_news/origin/guardian/articles/936321.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:world:gallery:2012:mar:13:michelle-obama-samantha-cameron-olympics-200.json",
+  "caption_entities_spacy": [
+   [
+    "Samantha Cameron",
+    "PERSON"
+   ],
+   [
+    "Andrews air force base",
+    "FAC"
+   ],
+   [
+    "David",
+    "PERSON"
+   ],
+   [
+    "Maryland",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "David",
+    "PER",
+    "David",
+    0.9909
+   ],
+   [
+    "Samantha_Cameron",
+    "PER",
+    "Samantha Cameron",
+    0.9787
+   ],
+   [
+    "Andrews_Air_Force_Base",
+    "LOC",
+    "Andrews",
+    0.9653
+   ],
+   [
+    "Maryland",
+    "LOC",
+    "Maryland",
+    0.9987
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "world",
+  "source": "guardian",
+  "timestamp": "2012-03-13T22:30:00Z",
+  "title": "The Obamas meet the Camerons",
+  "title_entities_spacy": [
+   [
+    "Obamas",
+    "PERSON"
+   ],
+   [
+    "Camerons",
+    "PERSON"
+   ]
+  ]
+ },
+ "694531": {
+  "id": 694531,
+  "caption": "The prime minister Tony Abbott welcomed Harry s trip to Australia and said he would be joining him while he is here",
+  "image_path": "visual_news/origin/guardian/images/0519/569.jpg",
+  "article_path": "visual_news/origin/guardian/articles/694531.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:uk-news:2013:sep:24:prince-harry-australia-visit-200.json",
+  "caption_entities_spacy": [
+   [
+    "Tony Abbott",
+    "PERSON"
+   ],
+   [
+    "Harry s",
+    "PERSON"
+   ],
+   [
+    "Australia",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Tony_Abbott",
+    "PER",
+    "Tony Abbott",
+    0.9952
+   ],
+   [
+    "Prince_Harry,_Duke_of_Sussex",
+    "PER",
+    "Harry",
+    0.9791
+   ],
+   [
+    "Australia",
+    "LOC",
+    "Australia",
+    0.9999
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "uk-news",
+  "source": "guardian",
+  "timestamp": "2013-09-23T23:48:26Z",
+  "title": "Prince Harry will visit Australia in October",
+  "title_entities_spacy": [
+   [
+    "Harry",
+    "PERSON"
+   ],
+   [
+    "Australia",
+    "GPE"
+   ]
+  ]
+ },
+ "1457546": {
+  "id": 1457546,
+  "caption": "Hammond May and Clarkson appeared for the last time on Top Gear",
+  "image_path": "visual_news/origin/bbc/images/0104/349.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1368837.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:entertainment-arts-33308968-200.json",
+  "caption_entities_spacy": [
+   [
+    "Hammond May",
+    "PERSON"
+   ],
+   [
+    "Top Gear",
+    "ORG"
+   ],
+   [
+    "Clarkson",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Clarkson,_Mississauga",
+    "PER",
+    "Clarkson",
+    0.9999
+   ],
+   [
+    "Top_Gear_(American_TV_series)",
+    "MISC",
+    "Top Gear",
+    0.636
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "bbc",
+  "timestamp": "2015-06-29T09:31:10Z",
+  "title": "Top Gear farewell episode leaves critics divided",
+  "title_entities_spacy": []
+ },
+ "915611": {
+  "id": 915611,
+  "caption": "Demonstrators march through the campus of the University of the Witwatersrand in Johannesburg on Wednesday",
+  "image_path": "visual_news/origin/guardian/images/0144/048.jpg",
+  "article_path": "visual_news/origin/guardian/articles/915611.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:world:2015:oct:21:riot-police-tear-gas-student-protest-south-africa-university-fees-cape-town-200.json",
+  "caption_entities_spacy": [
+   [
+    "the University of the Witwatersrand",
+    "ORG"
+   ],
+   [
+    "Johannesburg",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "University_of_the_Witwatersrand",
+    "ORG",
+    "University of the Witwatersrand",
+    0.7072
+   ],
+   [
+    "Johannesburg",
+    "LOC",
+    "Johannesburg",
+    0.9924
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "world",
+  "source": "guardian",
+  "timestamp": "2015-10-21T16:42:49Z",
+  "title": "South African police fire teargas at students in university fees protest",
+  "title_entities_spacy": [
+   [
+    "South African",
+    "NORP"
+   ]
+  ]
+ },
+ "1176836": {
+  "id": 1176836,
+  "caption": "Omar Suliman five from Hasakah I want to grow up",
+  "image_path": "visual_news/origin/guardian/images/0791/128.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1176836.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:world:gallery:2016:mar:17:portraits-of-syrian-child-refugees-in-pictures-200.json",
+  "caption_entities_spacy": [
+   [
+    "Omar Suliman",
+    "PERSON"
+   ],
+   [
+    "Hasakah",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Omar_Suleiman",
+    "PER",
+    "Omar Suliman",
+    0.99
+   ],
+   [
+    "Al-Hasakah",
+    "LOC",
+    "Hasakah",
+    0.9601
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "world",
+  "source": "guardian",
+  "timestamp": "2016-03-17T08:44:31Z",
+  "title": "Portraits of Syrian child refugees",
+  "title_entities_spacy": [
+   [
+    "Syrian",
+    "NORP"
+   ]
+  ]
+ },
+ "302768": {
+  "id": 302768,
+  "caption": "The popularity of American Sniper starring Bradley Cooper could boost ratings of the Oscars broadcast",
+  "image_path": "visual_news/origin/usa_today/images/0555/287.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/302768.txt",
+  "full_article_path": "visual_news/articles/usa_today/22684851.json",
+  "caption_entities_spacy": [
+   [
+    "Oscars",
+    "PRODUCT"
+   ],
+   [
+    "Bradley Cooper",
+    "PERSON"
+   ],
+   [
+    "American",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "American_Sniper",
+    "ORG",
+    "American Sniper",
+    0.6285
+   ],
+   [
+    "Bradley_Cooper",
+    "PER",
+    "Bradley Cooper",
+    0.9908
+   ],
+   [
+    "Academy_Awards",
+    "MISC",
+    "Oscars",
+    0.9385
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2015-02-01T16:29:24Z",
+  "title": "'American Sniper' sets Super Bowl record",
+  "title_entities_spacy": [
+   [
+    "Super Bowl",
+    "WORK_OF_ART"
+   ],
+   [
+    "American Sniper'",
+    "ORG"
+   ]
+  ]
+ },
+ "67690": {
+  "id": 67690,
+  "caption": "DC Public Schools Chancellor Kaya Henderson speaks before the DC Council and the public about her reasons for proposing to close 20 schools at the Wilson Building on Nov 15",
+  "image_path": "visual_news/origin/washington_post/images/0602/809.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/67690.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:local:education:dc-school-boundaries-fight-looms:2012:11:25:cfb4f216-3356-11e2-bfd5-e202b6d7b501_story.html.json",
+  "caption_entities_spacy": [
+   [
+    "Kaya Henderson",
+    "PERSON"
+   ],
+   [
+    "the DC Council",
+    "ORG"
+   ],
+   [
+    "the Wilson Building",
+    "FAC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "District_of_Columbia_Public_Schools",
+    "ORG",
+    "DC Public Schools",
+    0.7667
+   ],
+   [
+    "District_of_Columbia_Public_Schools",
+    "PER",
+    "Kaya Henderson",
+    0.9845
+   ],
+   [
+    "Council_of_the_District_of_Columbia",
+    "ORG",
+    "DC Council",
+    0.9079
+   ],
+   [
+    "John_A._Wilson_Building",
+    "LOC",
+    "Wilson Building",
+    0.7118
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "law_crime",
+  "source": "washington_post",
+  "timestamp": "2012-11-26T01:47:11Z",
+  "title": "D.C. school boundaries fight looms",
+  "title_entities_spacy": [
+   [
+    "D.C.",
+    "GPE"
+   ]
+  ]
+ },
+ "852501": {
+  "id": 852501,
+  "caption": "Liverpool v Brighton Hove Albion Probable starters in bold contenders in light",
+  "image_path": "visual_news/origin/guardian/images/0459/390.jpg",
+  "article_path": "visual_news/origin/guardian/articles/852501.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:football:2012:feb:17:squad-sheets-liverpool-brighton-200.json",
+  "caption_entities_spacy": [
+   [
+    "Liverpool",
+    "GPE"
+   ],
+   [
+    "Brighton Hove Albion",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Liverpool",
+    "ORG",
+    "Liverpool",
+    0.9992
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "football",
+  "source": "guardian",
+  "timestamp": "2012-02-17T19:05:53Z",
+  "title": "Squad sheets: Liverpool v Brighton & Hove Albion",
+  "title_entities_spacy": [
+   [
+    "Liverpool",
+    "GPE"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "ORG"
+   ]
+  ]
+ },
+ "249653": {
+  "id": 249653,
+  "caption": "An undated photograph made available on March 4 2016 by the North Korean news agency KCNA shows the testfiring of newtype largecaliber multiple launch rocket system",
+  "image_path": "visual_news/origin/usa_today/images/0605/653.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/249653.txt",
+  "full_article_path": "visual_news/articles/usa_today/81878074.json",
+  "caption_entities_spacy": [
+   [
+    "North Korean",
+    "NORP"
+   ],
+   [
+    "KCNA",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "North_Korea",
+    "MISC",
+    "North Korean",
+    0.9575
+   ],
+   [
+    "Korean_Central_News_Agency",
+    "ORG",
+    "KCNA",
+    0.9996
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "international_relations",
+  "source": "usa_today",
+  "timestamp": "2016-03-16T21:42:51Z",
+  "title": "Obama imposes more North Korea sanctions",
+  "title_entities_spacy": [
+   [
+    "Obama",
+    "ORG"
+   ],
+   [
+    "North Korea",
+    "GPE"
+   ]
+  ]
+ },
+ "1260107": {
+  "id": 1260107,
+  "caption": "Diego Garcia the largest island in the Chagos archipelago Conservationists have argued that people are an obstacle to the preservation of the purity of the islands and coral reefs",
+  "image_path": "visual_news/origin/guardian/images/0059/267.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1260107.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:commentisfree:2011:may:21:chagossians-chagos-archipelago-conservationists-200.json",
+  "caption_entities_spacy": [
+   [
+    "Diego Garcia",
+    "PERSON"
+   ],
+   [
+    "the Chagos archipelago Conservationists",
+    "LOC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Diego_Garcia",
+    "PER",
+    "Diego Garcia",
+    0.9354
+   ],
+   [
+    "Chagos_Archipelago",
+    "LOC",
+    "Chagos",
+    0.7925
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "commentisfree",
+  "source": "guardian",
+  "timestamp": "2011-05-20T23:53:48Z",
+  "title": "Chagossians would not damage their homeland",
+  "title_entities_spacy": [
+   [
+    "Chagossians",
+    "NORP"
+   ]
+  ]
+ },
+ "976251": {
+  "id": 976251,
+  "caption": "Michael Gove at a school in Edmonton northeast London",
+  "image_path": "visual_news/origin/guardian/images/0178/152.jpg",
+  "article_path": "visual_news/origin/guardian/articles/976251.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:politics:blog:2010:dec:20:school-sports-u-turn-michael-gove-david-cameron-200.json",
+  "caption_entities_spacy": [
+   [
+    "Edmonton",
+    "GPE"
+   ],
+   [
+    "London",
+    "GPE"
+   ],
+   [
+    "Michael Gove",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Michael_Gove",
+    "PER",
+    "Michael Gove",
+    0.9487
+   ],
+   [
+    "Edmonton",
+    "LOC",
+    "Edmonton",
+    0.9975
+   ],
+   [
+    "London",
+    "LOC",
+    "London",
+    0.9996
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "politics",
+  "source": "guardian",
+  "timestamp": "2010-12-20T15:19:03Z",
+  "title": "School sports U-turn reflects well on Cameron \u2013 and badly on Gove",
+  "title_entities_spacy": [
+   [
+    "Cameron",
+    "PERSON"
+   ],
+   [
+    "Gove",
+    "ORG"
+   ]
+  ]
+ },
+ "1279527": {
+  "id": 1279527,
+  "caption": "Kash Dolls Dan Murace Larisa Burgio and Casey Dummett holding their signed photographs of Kardashian",
+  "image_path": "visual_news/origin/guardian/images/0092/861.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1279527.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:lifeandstyle:australia-culture-blog:2014:sep:14:sass-meets-ass-kim-kardashian-goes-west-and-fans-turn-out-in-force-200.json",
+  "caption_entities_spacy": [
+   [
+    "Kash Dolls Dan Murace",
+    "PERSON"
+   ],
+   [
+    "Casey Dummett",
+    "PERSON"
+   ],
+   [
+    "Kardashian",
+    "PERSON"
+   ],
+   [
+    "Larisa Burgio",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Robert_Kardashian",
+    "PER",
+    "Kardashian",
+    0.9673
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "lifeandstyle",
+  "source": "guardian",
+  "timestamp": "2014-09-14T20:23:42Z",
+  "title": "Kim Kardashian and her fans defy polite society and the sneers of the elite",
+  "title_entities_spacy": [
+   [
+    "Kim Kardashian",
+    "PERSON"
+   ]
+  ]
+ },
+ "86768": {
+  "id": 86768,
+  "caption": "French North African soldier stationed in Aleppo Syria in 1940",
+  "image_path": "visual_news/origin/washington_post/images/0437/003.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/86768.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:worldviews:wp:2014:07:14:bastille-day-is-a-reminder-of-what-france-owes-its-colonial-soldiers:.json",
+  "caption_entities_spacy": [
+   [
+    "Aleppo Syria",
+    "GPE"
+   ],
+   [
+    "French",
+    "NORP"
+   ],
+   [
+    "North African",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "France",
+    "MISC",
+    "French",
+    0.9947
+   ],
+   [
+    "North_Africa",
+    "MISC",
+    "North African",
+    0.9613
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "washington_post",
+  "timestamp": "2014-07-14T19:24:27Z",
+  "title": "Bastille Day is a reminder of what France owes its colonial soldiers",
+  "title_entities_spacy": [
+   [
+    "France",
+    "GPE"
+   ]
+  ]
+ },
+ "363346": {
+  "id": 363346,
+  "caption": "Polo another legacy of British colonialism is played all over the island and you can even take lessons at a few different stables",
+  "image_path": "visual_news/origin/usa_today/images/0279/402.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/363346.txt",
+  "full_article_path": "visual_news/articles/usa_today/6839649.json",
+  "caption_entities_spacy": [
+   [
+    "British",
+    "NORP"
+   ],
+   [
+    "Polo",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "British_Empire",
+    "MISC",
+    "British",
+    0.9973
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "international_relations",
+  "source": "usa_today",
+  "timestamp": "2014-03-24T22:08:28Z",
+  "title": "Beautiful Martinique: Picture-postcard island images",
+  "title_entities_spacy": [
+   [
+    "Martinique",
+    "LOC"
+   ]
+  ]
+ },
+ "420908": {
+  "id": 420908,
+  "caption": "In this Nov 5 2013 file photo the Polar Satellite Launch Vehicle rocket lifts off carrying India s Mars spacecraft from the eastcoast island of Sriharikota India",
+  "image_path": "visual_news/origin/usa_today/images/0487/814.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/420908.txt",
+  "full_article_path": "visual_news/articles/usa_today/16138955.json",
+  "caption_entities_spacy": [
+   [
+    "India",
+    "GPE"
+   ],
+   [
+    "the Polar Satellite Launch Vehicle",
+    "WORK_OF_ART"
+   ],
+   [
+    "the eastcoast island",
+    "LOC"
+   ],
+   [
+    "Mars",
+    "LOC"
+   ],
+   [
+    "Sriharikota India",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Polar_Satellite_Launch_Vehicle",
+    "ORG",
+    "Polar Satellite Launch Vehicle",
+    0.5783
+   ],
+   [
+    "India",
+    "LOC",
+    "India",
+    0.9914
+   ],
+   [
+    "Mars",
+    "MISC",
+    "Mars",
+    0.6451
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "science_technology",
+  "source": "usa_today",
+  "timestamp": "2014-09-24T04:55:58Z",
+  "title": "India successfully sends 'MOM' to Mars",
+  "title_entities_spacy": [
+   [
+    "India",
+    "GPE"
+   ],
+   [
+    "Mars",
+    "LOC"
+   ]
+  ]
+ },
+ "593336": {
+  "id": 593336,
+  "caption": "Luke Donald makes a birdie putt on the 15th hole one of 10 in his final round of 64 to win the last PGA Tour event in Florida",
+  "image_path": "visual_news/origin/guardian/images/0306/625.jpg",
+  "article_path": "visual_news/origin/guardian/articles/593336.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:sport:2011:oct:24:luke-donald-tops-us-money-list-200.json",
+  "caption_entities_spacy": [
+   [
+    "Luke Donald",
+    "PERSON"
+   ],
+   [
+    "PGA Tour",
+    "ORG"
+   ],
+   [
+    "Florida",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Luke_Donald",
+    "PER",
+    "Luke Donald",
+    0.9663
+   ],
+   [
+    "PGA_Tour",
+    "MISC",
+    "PGA Tour",
+    0.9788
+   ],
+   [
+    "Florida",
+    "LOC",
+    "Florida",
+    0.9978
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sport",
+  "source": "guardian",
+  "timestamp": "2011-10-23T23:16:30Z",
+  "title": "Luke Donald tops PGA Tour money list with a final 64 to win in Florida",
+  "title_entities_spacy": [
+   [
+    "Florida",
+    "GPE"
+   ],
+   [
+    "Luke Donald",
+    "PERSON"
+   ],
+   [
+    "PGA Tour",
+    "ORG"
+   ]
+  ]
+ },
+ "1667051": {
+  "id": 1667051,
+  "caption": "Jane Garvey Adrian Chiles and Marcus Buckland were the first voices on 5 live on its launch day",
+  "image_path": "visual_news/origin/bbc/images/0414/840.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1667051.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:entertainment-arts-26768473-200.json",
+  "caption_entities_spacy": [
+   [
+    "Marcus Buckland",
+    "PERSON"
+   ],
+   [
+    "Jane Garvey Adrian Chiles",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Jane_Garvey_(broadcaster)",
+    "PER",
+    "Jane Garvey",
+    0.755
+   ],
+   [
+    "Adrian_Chiles",
+    "PER",
+    "Adrian Chiles",
+    0.946
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "science_technology",
+  "source": "bbc",
+  "timestamp": "2014-03-28T03:11:08Z",
+  "title": "Peter Allen: BBC 5 live should speak for the 'have-nots'",
+  "title_entities_spacy": [
+   [
+    "BBC 5",
+    "ORG"
+   ],
+   [
+    "Peter Allen",
+    "PERSON"
+   ]
+  ]
+ },
+ "425092": {
+  "id": 425092,
+  "caption": "Judges Carrie Ann Inaba Len Goodman Julianne Hough and Bruno Tonioli",
+  "image_path": "visual_news/origin/usa_today/images/0721/170.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/425092.txt",
+  "full_article_path": "visual_news/articles/usa_today/70122648.json",
+  "caption_entities_spacy": [
+   [
+    "Bruno Tonioli",
+    "PERSON"
+   ],
+   [
+    "Carrie Ann Inaba Len Goodman Julianne Hough",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Bruno_Tonioli",
+    "PER",
+    "Bruno Tonioli",
+    0.9771
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2014-11-26T03:59:18Z",
+  "title": "'Dancing With the Stars' crowns Season 19 champ",
+  "title_entities_spacy": [
+   [
+    "Dancing With the Stars' crowns Season 19",
+    "WORK_OF_ART"
+   ]
+  ]
+ },
+ "105098": {
+  "id": 105098,
+  "caption": "Residents come and go at a polling place in the Michigan primary in Detroit",
+  "image_path": "visual_news/origin/washington_post/images/0599/226.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/105098.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:the-fix:wp:2016:03:09:marco-rubios-campaign-is-basically-over:?wprss=rss_the-fix&tid=sm_tw_pp.json",
+  "caption_entities_spacy": [
+   [
+    "Michigan",
+    "GPE"
+   ],
+   [
+    "Detroit",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Michigan",
+    "LOC",
+    "Michigan",
+    0.999
+   ],
+   [
+    "Detroit",
+    "LOC",
+    "Detroit",
+    0.9998
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sports",
+  "source": "washington_post",
+  "timestamp": "2016-03-09T14:49:20Z",
+  "title": "Marco Rubio\u2019s campaign is basically over",
+  "title_entities_spacy": [
+   [
+    "Marco Rubio",
+    "PERSON"
+   ]
+  ]
+ },
+ "396114": {
+  "id": 396114,
+  "caption": "Cubs fans hold up flags after Chicago defeated the Dodgers 84 in Game 5 at Dodger Stadium",
+  "image_path": "visual_news/origin/usa_today/images/0680/897.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/396114.txt",
+  "full_article_path": "visual_news/articles/usa_today/92502220.json",
+  "caption_entities_spacy": [
+   [
+    "Cubs",
+    "ORG"
+   ],
+   [
+    "Chicago",
+    "GPE"
+   ],
+   [
+    "Dodger Stadium",
+    "FAC"
+   ],
+   [
+    "Game 5",
+    "EVENT"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Chicago_Cubs",
+    "ORG",
+    "Cubs",
+    0.9968
+   ],
+   [
+    "Chicago",
+    "ORG",
+    "Chicago",
+    0.9072
+   ],
+   [
+    "Los_Angeles_Dodgers",
+    "ORG",
+    "Dodgers",
+    0.9999
+   ],
+   [
+    "Dodger_Stadium",
+    "LOC",
+    "Dodger Stadium",
+    0.8979
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sports",
+  "source": "usa_today",
+  "timestamp": "2016-10-21T04:32:59Z",
+  "title": "Nightengale: Cubs, one win from World Series, set to finish job this time",
+  "title_entities_spacy": [
+   [
+    "World Series",
+    "EVENT"
+   ],
+   [
+    "Nightengale",
+    "ORG"
+   ],
+   [
+    "Cubs",
+    "ORG"
+   ]
+  ]
+ },
+ "58779": {
+  "id": 58779,
+  "caption": "In this file photo Jackie Jeter president of ATU Local 689 which represents most frontline Metro workers listens to testimony during an NTSB hearing",
+  "image_path": "visual_news/origin/washington_post/images/0470/455.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/58779.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:blogs:dr-gridlock:wp:2016:06:14:u-s-labor-secretary-alleges-metro-union-elections-were-a-fraud-demands-new-vote:?wprss=rss_story-local-traffic-stream&tid=sm_tw_pl.json",
+  "caption_entities_spacy": [
+   [
+    "ATU Local 689",
+    "ORG"
+   ],
+   [
+    "NTSB",
+    "ORG"
+   ],
+   [
+    "Jackie Jeter",
+    "PERSON"
+   ],
+   [
+    "Metro",
+    "FAC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Metropolitan_area",
+    "LOC",
+    "Metro",
+    0.5351
+   ],
+   [
+    "National_Transportation_Safety_Board",
+    "ORG",
+    "NTSB",
+    0.9962
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "politics_elections",
+  "source": "washington_post",
+  "timestamp": "2016-06-14T19:12:07Z",
+  "title": "U.S. Labor Secretary alleges Metro union elections were a fraud, demands new vote",
+  "title_entities_spacy": [
+   [
+    "U.S. Labor",
+    "ORG"
+   ],
+   [
+    "Metro",
+    "ORG"
+   ]
+  ]
+ },
+ "480361": {
+  "id": 480361,
+  "caption": "Homes and apartments in Cuba are now available on Airbnb many for less than 50 a night",
+  "image_path": "visual_news/origin/guardian/images/0848/484.jpg",
+  "article_path": "visual_news/origin/guardian/articles/480361.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:technology:2015:apr:02:airbnb-cuba-apartments-houses-american-tourists-200.json",
+  "caption_entities_spacy": [
+   [
+    "Cuba",
+    "GPE"
+   ],
+   [
+    "Airbnb",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Cuba",
+    "LOC",
+    "Cuba",
+    0.9999
+   ],
+   [
+    "Airbnb",
+    "ORG",
+    "Airbnb",
+    0.5885
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "technology",
+  "source": "guardian",
+  "timestamp": "2015-04-02T16:52:20Z",
+  "title": "Airbnb and Cuba: a match made in capitalist heaven",
+  "title_entities_spacy": [
+   [
+    "Cuba",
+    "GPE"
+   ]
+  ]
+ },
+ "1481660": {
+  "id": 1481660,
+  "caption": "Mr Whittle denied that deputy chair of UKIP Suzanne Evans would have made a stronger candidate",
+  "image_path": "visual_news/origin/bbc/images/0026/989.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1481660.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:uk-england-london-34369150-200.json",
+  "caption_entities_spacy": [
+   [
+    "Suzanne Evans",
+    "PERSON"
+   ],
+   [
+    "UKIP",
+    "ORG"
+   ],
+   [
+    "Whittle",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Brian_Whittle",
+    "PER",
+    "Whittle",
+    0.9868
+   ],
+   [
+    "UK_Independence_Party",
+    "ORG",
+    "UKIP",
+    0.9559
+   ],
+   [
+    "Suzanne_Evans",
+    "PER",
+    "Suzanne Evans",
+    0.9409
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "politics_elections",
+  "source": "bbc",
+  "timestamp": "2015-09-26T12:52:50Z",
+  "title": "UKIP selects Peter Whittle as London mayoral candidate",
+  "title_entities_spacy": [
+   [
+    "Peter Whittle",
+    "PERSON"
+   ],
+   [
+    "UKIP",
+    "ORG"
+   ],
+   [
+    "London",
+    "GPE"
+   ]
+  ]
+ },
+ "214752": {
+  "id": 214752,
+  "caption": "Aug 15 Twins pinchhitter Chris Hermann singled in pinchrunner Doug Bernier in the bottom of the ninth against the White Sox to close a 43 win",
+  "image_path": "visual_news/origin/usa_today/images/0042/854.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/214752.txt",
+  "full_article_path": "visual_news/articles/usa_today/2359851.json",
+  "caption_entities_spacy": [
+   [
+    "Chris Hermann",
+    "PERSON"
+   ],
+   [
+    "Doug Bernier",
+    "PERSON"
+   ],
+   [
+    "the White Sox",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Minnesota_Twins",
+    "ORG",
+    "Twins",
+    0.9486
+   ],
+   [
+    "Doug_Bernier",
+    "PER",
+    "Doug Bernier",
+    0.9984
+   ],
+   [
+    "Chicago_White_Sox",
+    "ORG",
+    "White Sox",
+    0.9571
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2013-05-25T01:56:27Z",
+  "title": "Anibal Sanchez blanks Twins, falls two outs shy of no-hitter",
+  "title_entities_spacy": [
+   [
+    "Anibal Sanchez",
+    "PERSON"
+   ]
+  ]
+ },
+ "888088": {
+  "id": 888088,
+  "caption": "French riot police officers respond to striking employees from a ferry company in Calais yesterday",
+  "image_path": "visual_news/origin/guardian/images/0499/596.jpg",
+  "article_path": "visual_news/origin/guardian/articles/888088.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:world:2015:jun:24:french-police-clash-migrants-ferry-strike-calais-lorries-200.json",
+  "caption_entities_spacy": [
+   [
+    "French",
+    "NORP"
+   ],
+   [
+    "Calais",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "France",
+    "MISC",
+    "French",
+    0.9996
+   ],
+   [
+    "Calais",
+    "LOC",
+    "Calais",
+    0.9964
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "world",
+  "source": "guardian",
+  "timestamp": "2015-06-24T16:17:02Z",
+  "title": "French police clash with migrants as ferry strike causes chaos in Calais",
+  "title_entities_spacy": [
+   [
+    "French",
+    "NORP"
+   ],
+   [
+    "Calais",
+    "GPE"
+   ]
+  ]
+ },
+ "1514602": {
+  "id": 1514602,
+  "caption": "Oslo is visible in 2D on Apple s map but Danish capital Copenhagen is in 3D",
+  "image_path": "visual_news/origin/bbc/images/0170/640.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1415066.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:technology-23675327-200.json",
+  "caption_entities_spacy": [
+   [
+    "Apple",
+    "ORG"
+   ],
+   [
+    "Danish",
+    "NORP"
+   ],
+   [
+    "Copenhagen",
+    "GPE"
+   ],
+   [
+    "Oslo",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Oslo",
+    "LOC",
+    "Oslo",
+    0.9957
+   ],
+   [
+    "Apple_Inc.",
+    "ORG",
+    "Apple",
+    0.8058
+   ],
+   [
+    "Denmark",
+    "MISC",
+    "Danish",
+    0.9994
+   ],
+   [
+    "Copenhagen",
+    "LOC",
+    "Copenhagen",
+    0.9993
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "bbc",
+  "timestamp": "2013-08-13T14:17:51Z",
+  "title": "Apple aerial map photos blocked over Oslo in Norway",
+  "title_entities_spacy": [
+   [
+    "Apple",
+    "ORG"
+   ],
+   [
+    "Norway",
+    "GPE"
+   ],
+   [
+    "Oslo",
+    "GPE"
+   ]
+  ]
+ },
+ "196007": {
+  "id": 196007,
+  "caption": "Trump left talks with the hosts of Fox and Friends",
+  "image_path": "visual_news/origin/washington_post/images/0208/650.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/196007.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:the-fix:wp:2016:09:15:where-ivanka-trumps-cosmo-interview-went-off-the-rails:?wprss=rss_the-fix&tid=sm_tw_pp.json",
+  "caption_entities_spacy": [
+   [
+    "Trump",
+    "ORG"
+   ],
+   [
+    "Fox",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Donald_Trump",
+    "PER",
+    "Trump",
+    0.9857
+   ],
+   [
+    "Fox_&amp;_Friends",
+    "ORG",
+    "Fox and Friends",
+    0.544
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "washington_post",
+  "timestamp": "2016-09-15T14:23:42Z",
+  "title": "Where Ivanka Trump\u2019s Cosmo interview went off the rails",
+  "title_entities_spacy": [
+   [
+    "Ivanka Trump",
+    "PERSON"
+   ],
+   [
+    "Cosmo",
+    "ORG"
+   ]
+  ]
+ },
+ "769336": {
+  "id": 769336,
+  "caption": "Jury member Sophie Marceau with presidents of the feature film jury Joel and Ethan Coen",
+  "image_path": "visual_news/origin/guardian/images/0594/600.jpg",
+  "article_path": "visual_news/origin/guardian/articles/769336.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:film:filmblog:2015:may:13:cannes-uncovered-day-1-200.json",
+  "caption_entities_spacy": [
+   [
+    "Ethan Coen",
+    "PERSON"
+   ],
+   [
+    "Sophie Marceau",
+    "PERSON"
+   ],
+   [
+    "Joel",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Sophie_Marceau",
+    "PER",
+    "Sophie Marceau",
+    0.9945
+   ],
+   [
+    "Coen_brothers",
+    "PER",
+    "Joel",
+    0.8811
+   ],
+   [
+    "Coen_brothers",
+    "PER",
+    "Ethan Coen",
+    0.9749
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "film",
+  "source": "guardian",
+  "timestamp": "2015-05-13T12:00:08Z",
+  "title": "Cannes uncovered: day 1 \u2013 the festival begins, the stars arrive, the opening film whelms!",
+  "title_entities_spacy": [
+   [
+    "Cannes",
+    "GPE"
+   ]
+  ]
+ },
+ "1131445": {
+  "id": 1131445,
+  "caption": "A US coast guard fire boat battles the blazing remnants of the BP operated offshore oil rig Deepwater Horizon in the Gulf of Mexico",
+  "image_path": "visual_news/origin/guardian/images/0742/189.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1131445.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:environment:2015:may:20:revealed-bps-close-ties-with-the-uk-government-200.json",
+  "caption_entities_spacy": [
+   [
+    "Deepwater Horizon",
+    "LOC"
+   ],
+   [
+    "US",
+    "GPE"
+   ],
+   [
+    "the Gulf of Mexico",
+    "LOC"
+   ],
+   [
+    "BP",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "United_States",
+    "LOC",
+    "US",
+    0.99
+   ],
+   [
+    "BP",
+    "ORG",
+    "BP",
+    0.9889
+   ],
+   [
+    "Deepwater_Horizon_oil_spill",
+    "LOC",
+    "Deepwater Horizon",
+    0.6183
+   ],
+   [
+    "Deepwater_Horizon_oil_spill",
+    "LOC",
+    "Gulf of Mexico",
+    0.8502
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "environment",
+  "source": "guardian",
+  "timestamp": "2015-05-21T13:03:38Z",
+  "title": "Revealed: BP's close ties with the UK government",
+  "title_entities_spacy": [
+   [
+    "BP",
+    "ORG"
+   ],
+   [
+    "UK",
+    "GPE"
+   ]
+  ]
+ },
+ "614402": {
+  "id": 614402,
+  "caption": "Avocado toast so ubiquitous you can get it in McDonald s",
+  "image_path": "visual_news/origin/guardian/images/0311/898.jpg",
+  "article_path": "visual_news/origin/guardian/articles/614402.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:lifeandstyle:2015:nov:02:avocados-ripe-ready-evil-geniuses-hooked-200.json",
+  "caption_entities_spacy": [
+   [
+    "Avocado",
+    "ORG"
+   ],
+   [
+    "McDonald s",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Macdonald",
+    "PER",
+    "McDonald",
+    0.3366
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "lifeandstyle",
+  "source": "guardian",
+  "timestamp": "2015-11-02T18:47:14Z",
+  "title": "Ripe and ready: how \u2018evil geniuses\u2019 got us hooked on avocados",
+  "title_entities_spacy": []
+ },
+ "1595986": {
+  "id": 1595986,
+  "caption": "Israeli police say they were fired on outside Jerusalem s Old City",
+  "image_path": "visual_news/origin/bbc/images/0394/568.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1595986.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:world-middle-east-35574604-200.json",
+  "caption_entities_spacy": [
+   [
+    "Old City",
+    "GPE"
+   ],
+   [
+    "Jerusalem",
+    "GPE"
+   ],
+   [
+    "Israeli",
+    "NORP"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Israel",
+    "MISC",
+    "Israeli",
+    0.9951
+   ],
+   [
+    "Jerusalem",
+    "LOC",
+    "Jerusalem",
+    0.998
+   ],
+   [
+    "Gaza_City",
+    "LOC",
+    "Old City",
+    0.8414
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "conflict_attack",
+  "source": "bbc",
+  "timestamp": "2016-02-14T22:45:44Z",
+  "title": "Five Palestinians killed 'after attacking Israelis'",
+  "title_entities_spacy": [
+   [
+    "Palestinians",
+    "NORP"
+   ],
+   [
+    "Israelis",
+    "NORP"
+   ]
+  ]
+ },
+ "321571": {
+  "id": 321571,
+  "caption": "Sen Bernie Sanders and his wife Jane acknowledge the crowd as he arrives for his caucus night rally in Des Moines on Feb 1 2016",
+  "image_path": "visual_news/origin/usa_today/images/0470/004.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/321571.txt",
+  "full_article_path": "visual_news/articles/usa_today/79664210.json",
+  "caption_entities_spacy": [
+   [
+    "Des Moines",
+    "GPE"
+   ],
+   [
+    "Bernie Sanders",
+    "PERSON"
+   ],
+   [
+    "Jane",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Bernie_Sanders",
+    "PER",
+    "Bernie Sanders",
+    0.9642
+   ],
+   [
+    "Jane_(magazine)",
+    "PER",
+    "Jane",
+    0.9992
+   ],
+   [
+    "Des_Moines,_Iowa",
+    "LOC",
+    "Des Moines",
+    0.9944
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "politics_elections",
+  "source": "usa_today",
+  "timestamp": "2016-02-01T23:57:42Z",
+  "title": "Clinton camp claims narrow victory over Sanders",
+  "title_entities_spacy": [
+   [
+    "Clinton",
+    "PERSON"
+   ],
+   [
+    "Sanders",
+    "PERSON"
+   ]
+  ]
+ },
+ "1616322": {
+  "id": 1616322,
+  "caption": "Raul Castro and Barack Obama met at a summit in Panama City in April 2015",
+  "image_path": "visual_news/origin/bbc/images/0400/263.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1616322.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:world-latin-america-35664499-200.json",
+  "caption_entities_spacy": [
+   [
+    "Panama City",
+    "GPE"
+   ],
+   [
+    "Barack Obama",
+    "PERSON"
+   ],
+   [
+    "Raul Castro",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Ra\u00fal_Castro",
+    "PER",
+    "Raul Castro",
+    0.9791
+   ],
+   [
+    "Barack_Obama",
+    "PER",
+    "Barack Obama",
+    0.9531
+   ],
+   [
+    "Panama_City",
+    "LOC",
+    "Panama City",
+    0.989
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "international_relations",
+  "source": "bbc",
+  "timestamp": "2016-03-27T23:16:52Z",
+  "title": "From confrontation to cautious co-operation",
+  "title_entities_spacy": []
+ },
+ "1188934": {
+  "id": 1188934,
+  "caption": "Excess gas is burned off at the Rumala oil field south of Basra Increased oil production in Iraq will help drive down prices the IEA says",
+  "image_path": "visual_news/origin/guardian/images/0012/731.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1188934.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:business:2012:oct:12:oil-prices-set-fall-iea-200.json",
+  "caption_entities_spacy": [
+   [
+    "Basra",
+    "GPE"
+   ],
+   [
+    "IEA",
+    "ORG"
+   ],
+   [
+    "Rumala",
+    "LOC"
+   ],
+   [
+    "Iraq",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Basra",
+    "LOC",
+    "Basra",
+    0.9779
+   ],
+   [
+    "Iraq",
+    "LOC",
+    "Iraq",
+    1.0
+   ],
+   [
+    "International_Energy_Agency",
+    "ORG",
+    "IEA",
+    0.9994
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "business",
+  "source": "guardian",
+  "timestamp": "2012-10-12T09:21:28Z",
+  "title": "Oil prices set to fall, forecasts IEA",
+  "title_entities_spacy": []
+ },
+ "55629": {
+  "id": 55629,
+  "caption": "A farm with a lawn and a swimming pool is seen in the Central Valley near Fresno",
+  "image_path": "visual_news/origin/washington_post/images/0417/940.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/55629.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:national:health-science:as-water-runs-dry-californians-brace-for-a-new-way-of-life:2015:04:04:f1ebb4ba-daba-11e4-b3f2-607bd612aeac_story.html.json",
+  "caption_entities_spacy": [
+   [
+    "Fresno",
+    "GPE"
+   ],
+   [
+    "the Central Valley",
+    "LOC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Central_Valley_(California)",
+    "LOC",
+    "Central Valley",
+    0.898
+   ],
+   [
+    "Fresno,_California",
+    "LOC",
+    "Fresno",
+    0.9966
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "law_crime",
+  "source": "washington_post",
+  "timestamp": "2015-04-04T22:35:38Z",
+  "title": "As water runs dry, Californians brace for a new way of life",
+  "title_entities_spacy": [
+   [
+    "Californians",
+    "NORP"
+   ]
+  ]
+ },
+ "759128": {
+  "id": 759128,
+  "caption": "Boris in bicycle clip at Walthamstow Assembly Hall",
+  "image_path": "visual_news/origin/guardian/images/0567/128.jpg",
+  "article_path": "visual_news/origin/guardian/articles/759128.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:uk:davehillblog:2009:jul:02:boris-johnson-lost-bicycle-tottenham-200.json",
+  "caption_entities_spacy": [
+   [
+    "Walthamstow Assembly Hall",
+    "ORG"
+   ],
+   [
+    "Boris",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Boris_Johnson",
+    "PER",
+    "Boris",
+    0.9936
+   ],
+   [
+    "Waltham_Forest_Town_Hall",
+    "LOC",
+    "Walthamstow Assembly Hall",
+    0.6423
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "uk",
+  "source": "guardian",
+  "timestamp": "2009-07-02T12:37:45Z",
+  "title": "Boris Johnson tale of A10 confirmed",
+  "title_entities_spacy": [
+   [
+    "Boris Johnson",
+    "PERSON"
+   ],
+   [
+    "A10",
+    "FAC"
+   ]
+  ]
+ },
+ "234986": {
+  "id": 234986,
+  "caption": "Daredevil performer Nik Wallenda waves at a press conference after he walked untethered along the rim of the Orlando Eye on April 29 201",
+  "image_path": "visual_news/origin/usa_today/images/0388/255.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/234986.txt",
+  "full_article_path": "visual_news/articles/usa_today/26523155.json",
+  "caption_entities_spacy": [
+   [
+    "Nik Wallenda",
+    "PERSON"
+   ],
+   [
+    "the Orlando Eye",
+    "FAC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Stunt_performer",
+    "ORG",
+    "Daredevil",
+    0.4072
+   ],
+   [
+    "Nik_Wallenda",
+    "PER",
+    "Nik Wallenda",
+    0.9802
+   ],
+   [
+    "The_Wheel_at_ICON_Park_Orlando",
+    "LOC",
+    "Orlando Eye",
+    0.8215
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "science_technology",
+  "source": "usa_today",
+  "timestamp": "2015-04-29T12:21:06Z",
+  "title": "Nik Wallenda walks atop towering Orlando observation wheel",
+  "title_entities_spacy": [
+   [
+    "Orlando",
+    "GPE"
+   ],
+   [
+    "Nik Wallenda",
+    "PERSON"
+   ]
+  ]
+ },
+ "1232241": {
+  "id": 1232241,
+  "caption": "Protesters attend a rally for Trayvon Martin in Sanford which was organised by the civil rights activist Reverend Al Sharpton",
+  "image_path": "visual_news/origin/guardian/images/0046/236.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1232241.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:world:gallery:2012:mar:24:trayvon-martin-death-rally-pictures-200.json",
+  "caption_entities_spacy": [
+   [
+    "Al Sharpton",
+    "PERSON"
+   ],
+   [
+    "Trayvon Martin",
+    "PERSON"
+   ],
+   [
+    "Sanford",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Trayvon_Martin",
+    "PER",
+    "Trayvon Martin",
+    0.9256
+   ],
+   [
+    "Sanford,_Florida",
+    "LOC",
+    "Sanford",
+    0.9212
+   ],
+   [
+    "Al_Sharpton",
+    "PER",
+    "Al Sharpton",
+    0.7692
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "world",
+  "source": "guardian",
+  "timestamp": "2012-03-24T00:05:41Z",
+  "title": "Trayvon Martin's death: thousands attend rally",
+  "title_entities_spacy": [
+   [
+    "Trayvon Martin's",
+    "PERSON"
+   ]
+  ]
+ },
+ "74545": {
+  "id": 74545,
+  "caption": "A supporters cries as Senator Bernie Sanders addresses the Democratic National Convention in Philadelphia on Monday July 25 2016",
+  "image_path": "visual_news/origin/washington_post/images/0129/248.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/74545.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:the-fix:wp:2016:07:26:did-the-dnc-email-leaks-affect-how-bernie-sanders-supporters-plan-to-vote-in-november:?wprss=rss_the-fix&tid=sm_tw_pp.json",
+  "caption_entities_spacy": [
+   [
+    "Philadelphia",
+    "GPE"
+   ],
+   [
+    "Bernie Sanders",
+    "PERSON"
+   ],
+   [
+    "the Democratic National Convention",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Bernie_Sanders",
+    "PER",
+    "Bernie Sanders",
+    0.9927
+   ],
+   [
+    "Democratic_National_Convention",
+    "MISC",
+    "Democratic National Convention",
+    0.8918
+   ],
+   [
+    "Philadelphia",
+    "LOC",
+    "Philadelphia",
+    0.9987
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "politics_elections",
+  "source": "washington_post",
+  "timestamp": "2016-07-26T20:03:06Z",
+  "title": "Did the DNC email leaks affect how Bernie Sanders supporters plan to vote in November?",
+  "title_entities_spacy": [
+   [
+    "Bernie Sanders",
+    "PERSON"
+   ],
+   [
+    "DNC",
+    "ORG"
+   ]
+  ]
+ },
+ "95311": {
+  "id": 95311,
+  "caption": "Greenhouses or plasticulture in Almeria Spain June 30 2015",
+  "image_path": "visual_news/origin/washington_post/images/0091/217.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/95311.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:news:in-sight:wp:2015:09:01:17-mesmerizing-photos-of-abstract-aerial-views-of-our-world:.json",
+  "caption_entities_spacy": [
+   [
+    "Spain",
+    "GPE"
+   ],
+   [
+    "Almeria",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [],
+  "image_has_person": false,
+  "topic": "science_technology",
+  "source": "washington_post",
+  "timestamp": "2015-09-01T04:00:05Z",
+  "title": "17 mesmerizing photos of abstract aerial views of our world",
+  "title_entities_spacy": []
+ },
+ "123466": {
+  "id": 123466,
+  "caption": "John Podesta on the campaign trail with Hillary Clinton in Iowa in January",
+  "image_path": "visual_news/origin/washington_post/images/0051/940.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/123466.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:lifestyle:style:a-portrait-of-john-podesta-based-entirely-on-his-hacked-emails:2016:10:20:63655b26-96cd-11e6-bb29-bf2701dbe0a3_story.html.json",
+  "caption_entities_spacy": [
+   [
+    "Iowa",
+    "GPE"
+   ],
+   [
+    "John Podesta",
+    "PERSON"
+   ],
+   [
+    "Hillary Clinton",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "John_Podesta",
+    "PER",
+    "John Podesta",
+    0.9929
+   ],
+   [
+    "Hillary_Clinton",
+    "PER",
+    "Hillary Clinton",
+    0.9931
+   ],
+   [
+    "Iowa",
+    "LOC",
+    "Iowa",
+    0.9995
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "washington_post",
+  "timestamp": "2016-10-20T21:51:22Z",
+  "title": "A portrait of John Podesta, based entirely on his hacked emails",
+  "title_entities_spacy": [
+   [
+    "John Podesta",
+    "PERSON"
+   ]
+  ]
+ },
+ "1239137": {
+  "id": 1239137,
+  "caption": "Sam Ricketts wears the nickname of Gary Speed on his boot",
+  "image_path": "visual_news/origin/guardian/images/0053/487.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1239137.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:football:gallery:2012:feb:29:friendlies-gary-speed-200.json",
+  "caption_entities_spacy": [
+   [
+    "Gary Speed",
+    "PERSON"
+   ],
+   [
+    "Sam Ricketts",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Sam_Ricketts",
+    "PER",
+    "Sam Ricketts",
+    0.9857
+   ],
+   [
+    "Gary_Speed",
+    "PER",
+    "Gary Speed",
+    0.9718
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "football",
+  "source": "guardian",
+  "timestamp": "2012-02-29T22:28:00Z",
+  "title": "Gary Speed Memorial Match",
+  "title_entities_spacy": [
+   [
+    "Gary Speed Memorial Match",
+    "PERSON"
+   ]
+  ]
+ },
+ "281987": {
+  "id": 281987,
+  "caption": "An unidentified gunman and others block the road toward the military airport at the Black Sea port of Sevastopol in Crimea Ukraine Friday Feb 28 2014",
+  "image_path": "visual_news/origin/usa_today/images/0460/760.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/281987.txt",
+  "full_article_path": "visual_news/articles/usa_today/5899531.json",
+  "caption_entities_spacy": [
+   [
+    "Ukraine",
+    "GPE"
+   ],
+   [
+    "Black Sea",
+    "LOC"
+   ],
+   [
+    "Crimea",
+    "GPE"
+   ],
+   [
+    "Sevastopol",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Black_Sea",
+    "LOC",
+    "Black Sea",
+    0.9861
+   ],
+   [
+    "Sevastopol",
+    "LOC",
+    "Sevastopol",
+    0.9633
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "international_relations",
+  "source": "usa_today",
+  "timestamp": "2014-02-28T20:06:37Z",
+  "title": "Russian moves in Ukraine's Crimea a familiar pattern",
+  "title_entities_spacy": [
+   [
+    "Ukraine",
+    "GPE"
+   ],
+   [
+    "Crimea",
+    "GPE"
+   ],
+   [
+    "Russian",
+    "NORP"
+   ]
+  ]
+ },
+ "1458058": {
+  "id": 1458058,
+  "caption": "John Milne presenting Reporting Scotland in 1988",
+  "image_path": "visual_news/origin/bbc/images/0087/762.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1458058.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:uk-scotland-28303483-200.json",
+  "caption_entities_spacy": [
+   [
+    "John Milne",
+    "PERSON"
+   ],
+   [
+    "Scotland",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "John_Milne_(journalist)",
+    "PER",
+    "John Milne",
+    0.9814
+   ],
+   [
+    "Reporting_Scotland",
+    "ORG",
+    "Reporting Scotland",
+    0.8338
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "bbc",
+  "timestamp": "2014-07-15T05:14:36Z",
+  "title": "Former BBC presenter John Milne dies",
+  "title_entities_spacy": [
+   [
+    "BBC",
+    "ORG"
+   ],
+   [
+    "John Milne",
+    "PERSON"
+   ]
+  ]
+ },
+ "290058": {
+  "id": 290058,
+  "caption": "ProRussia supporters attack a police bus near the regional government building in Kharkiv Ukraine on April 7",
+  "image_path": "visual_news/origin/usa_today/images/0652/128.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/290058.txt",
+  "full_article_path": "visual_news/articles/usa_today/7459031.json",
+  "caption_entities_spacy": [
+   [
+    "Ukraine",
+    "GPE"
+   ],
+   [
+    "ProRussia",
+    "ORG"
+   ],
+   [
+    "Kharkiv",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [],
+  "image_has_person": true,
+  "topic": "international_relations",
+  "source": "usa_today",
+  "timestamp": "2014-04-08T14:44:31Z",
+  "title": "Kerry says Russia creating pretext for Ukraine invasion",
+  "title_entities_spacy": [
+   [
+    "Kerry",
+    "PERSON"
+   ],
+   [
+    "Russia",
+    "GPE"
+   ],
+   [
+    "Ukraine",
+    "GPE"
+   ]
+  ]
+ },
+ "189750": {
+  "id": 189750,
+  "caption": "President Obama speaking Thursday about the church shooting in Charleston SC",
+  "image_path": "visual_news/origin/washington_post/images/0219/271.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/189750.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:politics:obamas-hard-lessons:2015:06:21:56c07130-181b-11e5-ab92-c75ae6ab94b5_story.html.json",
+  "caption_entities_spacy": [
+   [
+    "Charleston",
+    "GPE"
+   ],
+   [
+    "Obama",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Barack_Obama",
+    "PER",
+    "Obama",
+    0.9997
+   ],
+   [
+    "Charleston,_South_Carolina",
+    "LOC",
+    "Charleston",
+    0.8448
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "politics_elections",
+  "source": "washington_post",
+  "timestamp": "2015-06-21T14:47:11Z",
+  "title": "Obama\u2019s hard lessons",
+  "title_entities_spacy": [
+   [
+    "Obama",
+    "PERSON"
+   ]
+  ]
+ },
+ "1271252": {
+  "id": 1271252,
+  "caption": "Kamala Harris with Kevin de Leon a member of the California state senate",
+  "image_path": "visual_news/origin/guardian/images/0098/030.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1271252.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:us-news:2015:jan:13:kamala-harris-tipped-for-senate-run-200.json",
+  "caption_entities_spacy": [
+   [
+    "Kevin de Leon",
+    "PERSON"
+   ],
+   [
+    "Kamala Harris",
+    "PERSON"
+   ],
+   [
+    "California",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Kamala_Harris",
+    "PER",
+    "Kamala Harris",
+    0.9806
+   ],
+   [
+    "Kevin_de_Le\u00f3n",
+    "PER",
+    "Kevin de Leon",
+    0.9944
+   ],
+   [
+    "California",
+    "LOC",
+    "California",
+    0.987
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "us-news",
+  "source": "guardian",
+  "timestamp": "2015-01-13T05:07:34Z",
+  "title": "Kamala Harris tipped for Senate run",
+  "title_entities_spacy": [
+   [
+    "Senate",
+    "ORG"
+   ],
+   [
+    "Kamala Harris",
+    "PERSON"
+   ]
+  ]
+ },
+ "1233861": {
+  "id": 1233861,
+  "caption": "David James at the 2010 World Cup where he played three times for England",
+  "image_path": "visual_news/origin/guardian/images/0043/388.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1233861.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:football:2010:jul:30:david-james-bristol-city-contract-200.json",
+  "caption_entities_spacy": [
+   [
+    "David James",
+    "PERSON"
+   ],
+   [
+    "World Cup",
+    "EVENT"
+   ],
+   [
+    "England",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "David_James_(footballer,_born_1970)",
+    "PER",
+    "David James",
+    0.9914
+   ],
+   [
+    "2010_FIFA_World_Cup",
+    "MISC",
+    "2010 World Cup",
+    0.8312
+   ],
+   [
+    "England",
+    "LOC",
+    "England",
+    0.9994
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "football",
+  "source": "guardian",
+  "timestamp": "2010-07-30T13:44:11Z",
+  "title": "David James joins Bristol City on one-year contract",
+  "title_entities_spacy": [
+   [
+    "David James",
+    "PERSON"
+   ],
+   [
+    "Bristol City",
+    "GPE"
+   ]
+  ]
+ },
+ "743340": {
+  "id": 743340,
+  "caption": "Millennium Square in Bristol a harbourside space set to become one of the UK s first major smokefree outdoor zones",
+  "image_path": "visual_news/origin/guardian/images/0550/685.jpg",
+  "article_path": "visual_news/origin/guardian/articles/743340.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:society:2015:feb:02:bristol-millennium-square-anchor-square-outdoor-smoking-ban-200.json",
+  "caption_entities_spacy": [
+   [
+    "UK",
+    "GPE"
+   ],
+   [
+    "Bristol",
+    "GPE"
+   ],
+   [
+    "Millennium Square",
+    "FAC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Millennium_Square,_Leeds",
+    "LOC",
+    "Millennium Square",
+    0.8073
+   ],
+   [
+    "Bristol",
+    "LOC",
+    "Bristol",
+    0.9995
+   ],
+   [
+    "United_Kingdom",
+    "LOC",
+    "UK",
+    0.99
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "society",
+  "source": "guardian",
+  "timestamp": "2015-02-02T00:01:03Z",
+  "title": "Bristol squares aim to stub out cigarettes with voluntary outdoor smoking ban",
+  "title_entities_spacy": [
+   [
+    "Bristol",
+    "ORG"
+   ]
+  ]
+ },
+ "173448": {
+  "id": 173448,
+  "caption": "Nationals left fielder Bryce Harper celebrates with teammates ather the win",
+  "image_path": "visual_news/origin/washington_post/images/0468/332.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/173448.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:local:whats-a-faithful-jew-to-do-the-yom-kippur-baseball-dilemma:2014:09:18:c3319b7a-3f5c-11e4-b03f-de718edeb92f_story.html.json",
+  "caption_entities_spacy": [
+   [
+    "Bryce Harper",
+    "PERSON"
+   ],
+   [
+    "ather",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Bryce_Harper",
+    "PER",
+    "Bryce Harper",
+    0.9907
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sports",
+  "source": "washington_post",
+  "timestamp": "2014-09-18T19:00:00Z",
+  "title": "What\u2019s a faithful Jew to do? The Yom Kippur baseball dilemma",
+  "title_entities_spacy": [
+   [
+    "Jew",
+    "NORP"
+   ]
+  ]
+ },
+ "372440": {
+  "id": 372440,
+  "caption": "Like a cosmic bullseye Enceladus and Tethys line up almost perfectly for Cassini s cameras",
+  "image_path": "visual_news/origin/usa_today/images/0129/570.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/372440.txt",
+  "full_article_path": "visual_news/articles/usa_today/77797594.json",
+  "caption_entities_spacy": [
+   [
+    "Enceladus",
+    "PRODUCT"
+   ],
+   [
+    "Tethys",
+    "PRODUCT"
+   ],
+   [
+    "Cassini s",
+    "PRODUCT"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Enceladus",
+    "MISC",
+    "Enceladus",
+    0.5643
+   ],
+   [
+    "Tethys_(moon)",
+    "LOC",
+    "Tethys",
+    0.4319
+   ],
+   [
+    "Cassini\u2013Huygens",
+    "ORG",
+    "Cassini",
+    0.4424
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "science_technology",
+  "source": "usa_today",
+  "timestamp": "2015-12-23T13:21:27Z",
+  "title": "NASA releases amazing images of Saturn's icy moon Enceladus",
+  "title_entities_spacy": [
+   [
+    "Saturn",
+    "PRODUCT"
+   ],
+   [
+    "NASA",
+    "ORG"
+   ]
+  ]
+ },
+ "1585143": {
+  "id": 1585143,
+  "caption": "Severn Trent supplies water to 77 million people in the UK",
+  "image_path": "visual_news/origin/bbc/images/0358/213.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1585143.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:uk-england-29564357-200.json",
+  "caption_entities_spacy": [
+   [
+    "UK",
+    "GPE"
+   ],
+   [
+    "Severn Trent",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Severn_Trent",
+    "LOC",
+    "Severn Trent",
+    0.6678
+   ],
+   [
+    "United_Kingdom",
+    "LOC",
+    "UK",
+    0.9975
+   ]
+  ],
+  "image_has_person": false,
+  "topic": "business_economy",
+  "source": "bbc",
+  "timestamp": "2014-10-10T08:30:26Z",
+  "title": "Severn Trent Water to axe 500 jobs",
+  "title_entities_spacy": [
+   [
+    "Severn Trent Water",
+    "PERSON"
+   ]
+  ]
+ },
+ "1115136": {
+  "id": 1115136,
+  "caption": "Abdul Ahad Momand aboard the Mir space station in 1988 The Spaceman of Afghanistan",
+  "image_path": "visual_news/origin/guardian/images/0731/862.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1115136.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:tv-and-radio:2014:oct:14:spaceman-of-afghanistan-gotham-tv-review-200.json",
+  "caption_entities_spacy": [
+   [
+    "Abdul Ahad Momand",
+    "PERSON"
+   ],
+   [
+    "Mir",
+    "FAC"
+   ],
+   [
+    "The Spaceman",
+    "WORK_OF_ART"
+   ],
+   [
+    "Afghanistan",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Abdul_Ahad_Mohmand",
+    "PER",
+    "Abdul Ahad Momand",
+    0.9827
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "tv-and-radio",
+  "source": "guardian",
+  "timestamp": "2014-10-14T05:00:18Z",
+  "title": "The\u00a0Spaceman of Afghanistan; Gotham review \u2013 origins of a spaceman, and of Batman",
+  "title_entities_spacy": [
+   [
+    "Afghanistan",
+    "GPE"
+   ],
+   [
+    "Gotham",
+    "ORG"
+   ]
+  ]
+ },
+ "259650": {
+  "id": 259650,
+  "caption": "Sen Bernie Sanders DVT speaks during the 2016 Democratic National Convention",
+  "image_path": "visual_news/origin/usa_today/images/0703/705.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/259650.txt",
+  "full_article_path": "visual_news/articles/usa_today/87541580.json",
+  "caption_entities_spacy": [
+   [
+    "Bernie Sanders DVT",
+    "PERSON"
+   ],
+   [
+    "Democratic National Convention",
+    "LAW"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Bernie_Sanders",
+    "PER",
+    "Bernie Sanders",
+    0.7319
+   ],
+   [
+    "2004_Democratic_National_Convention",
+    "MISC",
+    "Democratic National Convention",
+    0.8102
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2016-07-25T21:38:48Z",
+  "title": "The 7 biggest celeb moments of Democratic convention's opening night",
+  "title_entities_spacy": [
+   [
+    "Democratic",
+    "NORP"
+   ]
+  ]
+ },
+ "567347": {
+  "id": 567347,
+  "caption": "Civilians arrive in Tyre after fleeing their villages in southern Lebanon",
+  "image_path": "visual_news/origin/guardian/images/0293/750.jpg",
+  "article_path": "visual_news/origin/guardian/articles/567347.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:artanddesign:2009:sep:02:photography-paolo-pellegrin-best-shot-200.json",
+  "caption_entities_spacy": [
+   [
+    "Tyre",
+    "FAC"
+   ],
+   [
+    "Lebanon",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Tyre,_Lebanon",
+    "LOC",
+    "Tyre",
+    0.9992
+   ],
+   [
+    "Lebanon",
+    "LOC",
+    "Lebanon",
+    0.9992
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "artanddesign",
+  "source": "guardian",
+  "timestamp": "2009-09-02T21:30:00Z",
+  "title": "Photographer Paolo Pellegrin's best shot",
+  "title_entities_spacy": [
+   [
+    "Paolo Pellegrin",
+    "PERSON"
+   ]
+  ]
+ },
+ "413049": {
+  "id": 413049,
+  "caption": "20 Redskins WR DeSean Jackson vows return Sunday Washington s sagging ground game sure could use him to open up the field",
+  "image_path": "visual_news/origin/usa_today/images/0102/880.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/413049.txt",
+  "full_article_path": "visual_news/articles/usa_today/75105722.json",
+  "caption_entities_spacy": [
+   [
+    "DeSean Jackson",
+    "PERSON"
+   ],
+   [
+    "Redskins",
+    "ORG"
+   ],
+   [
+    "Washington",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Washington_Redskins",
+    "ORG",
+    "Redskins",
+    0.9992
+   ],
+   [
+    "DeSean_Jackson",
+    "PER",
+    "DeSean Jackson",
+    0.7872
+   ],
+   [
+    "Washington,_D.C.",
+    "LOC",
+    "Washington",
+    0.6554
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sports",
+  "source": "usa_today",
+  "timestamp": "2015-11-03T20:34:08Z",
+  "title": "Tony Dungy: Colin Kaepernick benching 'won't end well' for 49ers",
+  "title_entities_spacy": [
+   [
+    "Tony Dungy",
+    "PERSON"
+   ],
+   [
+    "Colin Kaepernick",
+    "PERSON"
+   ]
+  ]
+ },
+ "641326": {
+  "id": 641326,
+  "caption": "Rob Brydon and the support crew following Walliams into Windsor",
+  "image_path": "visual_news/origin/guardian/images/0337/451.jpg",
+  "article_path": "visual_news/origin/guardian/articles/641326.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:tv-and-radio:gallery:2011:sep:12:david-walliams-television-200.json",
+  "caption_entities_spacy": [
+   [
+    "Rob Brydon",
+    "PERSON"
+   ],
+   [
+    "Walliams",
+    "ORG"
+   ],
+   [
+    "Windsor",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Rob_Brydon",
+    "PER",
+    "Rob Brydon",
+    0.9845
+   ],
+   [
+    "David_Walliams",
+    "PER",
+    "Walliams",
+    0.8905
+   ],
+   [
+    "Windsor,_Ontario",
+    "LOC",
+    "Windsor",
+    0.9163
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "tv-and-radio",
+  "source": "guardian",
+  "timestamp": "2011-09-12T13:36:00Z",
+  "title": "David Walliams swims the Thames",
+  "title_entities_spacy": [
+   [
+    "David Walliams",
+    "PERSON"
+   ]
+  ]
+ },
+ "365770": {
+  "id": 365770,
+  "caption": "Krewella s Yasmine and Jahan Yousaf are one of the more prolific female acts at this year s EDM festivals",
+  "image_path": "visual_news/origin/usa_today/images/0622/539.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/365770.txt",
+  "full_article_path": "visual_news/articles/usa_today/6864149.json",
+  "caption_entities_spacy": [
+   [
+    "EDM",
+    "NORP"
+   ],
+   [
+    "Krewella s Yasmine",
+    "PERSON"
+   ],
+   [
+    "Jahan Yousaf",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Krewella",
+    "ORG",
+    "Krewella",
+    0.4192
+   ],
+   [
+    "Yasmin",
+    "PER",
+    "Yasmine",
+    0.9924
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "usa_today",
+  "timestamp": "2014-03-25T22:53:46Z",
+  "title": "For female DJs, EDM can be a no-spin zone",
+  "title_entities_spacy": [
+   [
+    "EDM",
+    "ORG"
+   ]
+  ]
+ },
+ "1202102": {
+  "id": 1202102,
+  "caption": "Afghan President Hamid Karzai and US Secretary of State Hillary Clinton talk while walking in a private Georgetown garden in Washington DC May 2010",
+  "image_path": "visual_news/origin/guardian/images/0011/284.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1202102.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:commentisfree:cifamerica:2011:feb:05:afghanistan-hillaryclinton-200.json",
+  "caption_entities_spacy": [
+   [
+    "Washington DC",
+    "GPE"
+   ],
+   [
+    "US",
+    "GPE"
+   ],
+   [
+    "State",
+    "ORG"
+   ],
+   [
+    "Afghan",
+    "NORP"
+   ],
+   [
+    "Georgetown",
+    "GPE"
+   ],
+   [
+    "Hamid Karzai",
+    "PERSON"
+   ],
+   [
+    "Hillary Clinton",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Afghanistan",
+    "MISC",
+    "Afghan",
+    0.9953
+   ],
+   [
+    "Hamid_Karzai",
+    "PER",
+    "Hamid Karzai",
+    0.9976
+   ],
+   [
+    "United_States",
+    "LOC",
+    "US",
+    0.9345
+   ],
+   [
+    "Hillary_Clinton",
+    "PER",
+    "Hillary Clinton",
+    0.9946
+   ],
+   [
+    "Georgetown_(Washington,_D.C.)",
+    "LOC",
+    "Georgetown",
+    0.9977
+   ],
+   [
+    "Washington,_D.C.",
+    "LOC",
+    "Washington DC",
+    0.9106
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "commentisfree",
+  "source": "guardian",
+  "timestamp": "2011-02-05T14:00:00Z",
+  "title": "What's your advice for Afghan women, Hillary Clinton?",
+  "title_entities_spacy": [
+   [
+    "Afghan",
+    "NORP"
+   ],
+   [
+    "Hillary Clinton",
+    "PERSON"
+   ]
+  ]
+ },
+ "1146438": {
+  "id": 1146438,
+  "caption": "Jungle fever Katie Price returns to I m a Celebrity Photo ITVRex Features",
+  "image_path": "visual_news/origin/guardian/images/0758/495.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1146438.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:tv-and-radio:2009:nov:14:charlie-brooker-screen-burn-200.json",
+  "caption_entities_spacy": [
+   [
+    "Katie Price",
+    "PERSON"
+   ],
+   [
+    "Jungle",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Katie_Price",
+    "PER",
+    "Katie Price",
+    0.87
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "tv-and-radio",
+  "source": "guardian",
+  "timestamp": "2009-11-21T00:05:00Z",
+  "title": "Charlie Brooker's Screen burn",
+  "title_entities_spacy": [
+   [
+    "Charlie Brooker",
+    "PERSON"
+   ]
+  ]
+ },
+ "1026040": {
+  "id": 1026040,
+  "caption": "The Tories are in need of a boost following a poll that suggests Labour are four points ahead in the general election race",
+  "image_path": "visual_news/origin/guardian/images/0628/151.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1026040.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:uk-news:2015:apr:09:david-cameron-pledges-freeze-regulated-rail-fares-five-years-200.json",
+  "caption_entities_spacy": [
+   [
+    "Tories",
+    "NORP"
+   ],
+   [
+    "Labour",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Conservative_Party_(UK)",
+    "MISC",
+    "Tories",
+    0.4893
+   ],
+   [
+    "Labour_Party_(UK)",
+    "ORG",
+    "Labour",
+    0.8629
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "uk-news",
+  "source": "guardian",
+  "timestamp": "2015-04-09T21:30:07Z",
+  "title": "David Cameron pledges to freeze regulated rail fares for five years",
+  "title_entities_spacy": [
+   [
+    "David Cameron",
+    "PERSON"
+   ]
+  ]
+ },
+ "528726": {
+  "id": 528726,
+  "caption": "Kei Miller Kamila Shamsie and Christos Tsiolkas at the festival",
+  "image_path": "visual_news/origin/guardian/images/0234/022.jpg",
+  "article_path": "visual_news/origin/guardian/articles/528726.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:books:2014:aug:14:eimear-mcbride-alasdair-grey-and-a-spy-opera-edinburgh-book-festival-200.json",
+  "caption_entities_spacy": [
+   [
+    "Christos Tsiolkas",
+    "PERSON"
+   ],
+   [
+    "Kei Miller Kamila Shamsie",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Christos_Tsiolkas",
+    "PER",
+    "Christos Tsiolkas",
+    0.981
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "books",
+  "source": "guardian",
+  "timestamp": "2014-08-14T19:39:42Z",
+  "title": "Eimear McBride, Alasdair Gray and a spy opera: day six at the Edinburgh book festival",
+  "title_entities_spacy": [
+   [
+    "Eimear McBride",
+    "PERSON"
+   ],
+   [
+    "Alasdair Gray",
+    "PERSON"
+   ],
+   [
+    "Edinburgh",
+    "GPE"
+   ]
+  ]
+ },
+ "1591049": {
+  "id": 1591049,
+  "caption": "Prince Harry made an unannounced visit to the headquarters of the Australian SAS where he saw the families of members killed on operations or in training",
+  "image_path": "visual_news/origin/bbc/images/0326/286.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1591049.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:uk-24421567-200.json",
+  "caption_entities_spacy": [
+   [
+    "Australian",
+    "NORP"
+   ],
+   [
+    "Harry",
+    "PERSON"
+   ],
+   [
+    "SAS",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Prince_Harry,_Duke_of_Sussex",
+    "PER",
+    "Harry",
+    0.9051
+   ],
+   [
+    "Special_Air_Service_Regiment",
+    "ORG",
+    "Australian SAS",
+    0.6901
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "bbc",
+  "timestamp": "2013-10-06T17:20:39Z",
+  "title": "Prince Harry visits HQ of Australian SAS in Perth",
+  "title_entities_spacy": [
+   [
+    "Harry",
+    "PERSON"
+   ],
+   [
+    "Perth",
+    "GPE"
+   ],
+   [
+    "SAS",
+    "ORG"
+   ],
+   [
+    "HQ",
+    "ORG"
+   ],
+   [
+    "Australian",
+    "NORP"
+   ]
+  ]
+ },
+ "1520407": {
+  "id": 1520407,
+  "caption": "Many former slaves settled in Pedra do Sal also known as Little Africa",
+  "image_path": "visual_news/origin/bbc/images/0189/117.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1520407.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:world-latin-america-30413525-200.json",
+  "caption_entities_spacy": [
+   [
+    "Little Africa",
+    "GPE"
+   ],
+   [
+    "Pedra",
+    "ORG"
+   ],
+   [
+    "Sal",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Pedra_do_Sal",
+    "LOC",
+    "Pedra do Sal",
+    0.5065
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "bbc",
+  "timestamp": "2014-12-25T01:13:11Z",
+  "title": "Brazil's hidden slavery past uncovered at Valongo Wharf",
+  "title_entities_spacy": [
+   [
+    "Valongo Wharf",
+    "FAC"
+   ],
+   [
+    "Brazil",
+    "GPE"
+   ]
+  ]
+ },
+ "1173898": {
+  "id": 1173898,
+  "caption": "An interest rate cut in China has boosted European stock markets",
+  "image_path": "visual_news/origin/guardian/images/0784/191.jpg",
+  "article_path": "visual_news/origin/guardian/articles/1173898.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:business:2015:oct:23:china-interest-rate-cut-fuels-fears-chinese-economy-200.json",
+  "caption_entities_spacy": [
+   [
+    "European",
+    "NORP"
+   ],
+   [
+    "China",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "China",
+    "LOC",
+    "China",
+    1.0
+   ],
+   [
+    "Europe",
+    "MISC",
+    "European",
+    0.993
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "business",
+  "source": "guardian",
+  "timestamp": "2015-10-23T13:24:54Z",
+  "title": "China interest rate cut fuels fears over ailing economy",
+  "title_entities_spacy": [
+   [
+    "China",
+    "GPE"
+   ]
+  ]
+ },
+ "145401": {
+  "id": 145401,
+  "caption": "Walt Disney Co Chairman Bob Iger shown in Shanghai in June 2016 told the Hollywood Reporter that ESPN is facing challenges they have nt faced before",
+  "image_path": "visual_news/origin/washington_post/images/0232/490.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/145401.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:sports:john-skipper-is-steering-espn-through-turbulent-times:2016:08:29:6a4c95c8-64a3-11e6-8b27-bb8ba39497a2_story.html.json",
+  "caption_entities_spacy": [
+   [
+    "Hollywood",
+    "GPE"
+   ],
+   [
+    "Walt Disney Co",
+    "ORG"
+   ],
+   [
+    "Shanghai",
+    "GPE"
+   ],
+   [
+    "Bob Iger",
+    "PERSON"
+   ],
+   [
+    "ESPN",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "The_Walt_Disney_Company",
+    "ORG",
+    "Walt Disney Co",
+    0.9848
+   ],
+   [
+    "Bob_Iger",
+    "PER",
+    "Bob Iger",
+    0.9953
+   ],
+   [
+    "Shanghai",
+    "LOC",
+    "Shanghai",
+    0.9998
+   ],
+   [
+    "The_Hollywood_Reporter",
+    "ORG",
+    "Hollywood Reporter",
+    0.9504
+   ],
+   [
+    "ESPN",
+    "ORG",
+    "ESPN",
+    0.9983
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sports",
+  "source": "washington_post",
+  "timestamp": "2016-08-29T12:59:14Z",
+  "title": "John Skipper is steering ESPN through turbulent times",
+  "title_entities_spacy": [
+   [
+    "John Skipper",
+    "PERSON"
+   ],
+   [
+    "ESPN",
+    "ORG"
+   ]
+  ]
+ },
+ "914147": {
+  "id": 914147,
+  "caption": "Nick Clegg the guest on tomorrow s Desert Island Discs with his wife Miriam Gonzalez Durantez",
+  "image_path": "visual_news/origin/guardian/images/0118/718.jpg",
+  "article_path": "visual_news/origin/guardian/articles/914147.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:politics:2010:oct:23:nick-clegg-desert-island-discs-200.json",
+  "caption_entities_spacy": [
+   [
+    "Nick Clegg",
+    "PERSON"
+   ],
+   [
+    "Miriam Gonzalez Durantez",
+    "PERSON"
+   ],
+   [
+    "Desert Island Discs",
+    "LOC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Nick_Clegg",
+    "PER",
+    "Nick Clegg",
+    0.9944
+   ],
+   [
+    "Desert_Island_Discs",
+    "ORG",
+    "Desert Island Discs",
+    0.44
+   ],
+   [
+    "Miriam_Gonz\u00e1lez_Dur\u00e1ntez",
+    "PER",
+    "Miriam Gonzalez Durantez",
+    0.9559
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "politics",
+  "source": "guardian",
+  "timestamp": "2010-10-23T19:55:22Z",
+  "title": "Nick Clegg: I've struggled with my conscience over cuts",
+  "title_entities_spacy": [
+   [
+    "Nick Clegg",
+    "PERSON"
+   ]
+  ]
+ },
+ "700861": {
+  "id": 700861,
+  "caption": "Bhagat 66 poses with his wives Sakhri Tuki and Bhaagi inside their house",
+  "image_path": "visual_news/origin/guardian/images/0508/674.jpg",
+  "article_path": "visual_news/origin/guardian/articles/700861.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:artanddesign:gallery:2015:jun:05:water-wives-maharashtra-india-in-pictures-200.json",
+  "caption_entities_spacy": [
+   [
+    "Sakhri Tuki",
+    "PERSON"
+   ],
+   [
+    "Bhaagi",
+    "PRODUCT"
+   ],
+   [
+    "Bhagat 66",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Bhagat",
+    "PER",
+    "Bhagat",
+    0.9726
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "artanddesign",
+  "source": "guardian",
+  "timestamp": "2015-06-05T15:54:28Z",
+  "title": "The water wives of Maharashtra",
+  "title_entities_spacy": [
+   [
+    "Maharashtra",
+    "ORG"
+   ]
+  ]
+ },
+ "554976": {
+  "id": 554976,
+  "caption": "Roger Federer returns the ball to Mikhail Youzhny during the final of the Gerry Weber Open in Halle",
+  "image_path": "visual_news/origin/guardian/images/0271/877.jpg",
+  "article_path": "visual_news/origin/guardian/articles/554976.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:sport:2013:jun:16:roger-federer-mikhail-louzhny-halle-200.json",
+  "caption_entities_spacy": [
+   [
+    "Roger Federer",
+    "PERSON"
+   ],
+   [
+    "the Gerry Weber Open",
+    "WORK_OF_ART"
+   ],
+   [
+    "Mikhail Youzhny",
+    "PERSON"
+   ],
+   [
+    "Halle",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Roger_Federer",
+    "PER",
+    "Roger Federer",
+    0.9918
+   ],
+   [
+    "Mikhail_Youzhny",
+    "PER",
+    "Mikhail Youzhny",
+    0.9948
+   ],
+   [
+    "Halle_Open",
+    "MISC",
+    "Gerry Weber Open",
+    0.9718
+   ],
+   [
+    "Halle_(Saale)",
+    "LOC",
+    "Halle",
+    0.9916
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sport",
+  "source": "guardian",
+  "timestamp": "2013-06-16T17:25:00Z",
+  "title": "Roger Federer comes back against Mikhail Youzhny to win in Halle",
+  "title_entities_spacy": [
+   [
+    "Halle",
+    "GPE"
+   ],
+   [
+    "Mikhail Youzhny",
+    "PERSON"
+   ],
+   [
+    "Roger Federer",
+    "PERSON"
+   ]
+  ]
+ },
+ "568061": {
+  "id": 568061,
+  "caption": "Apple CEO Tim Cook at the All Things Digital conference in Los Angeles California 29 May 2012",
+  "image_path": "visual_news/origin/guardian/images/0287/699.jpg",
+  "article_path": "visual_news/origin/guardian/articles/568061.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:commentisfree:2012:jun:01:tim-cook-apple-ceo-no-new-jobs-200.json",
+  "caption_entities_spacy": [
+   [
+    "Apple",
+    "ORG"
+   ],
+   [
+    "Los Angeles",
+    "GPE"
+   ],
+   [
+    "California",
+    "GPE"
+   ],
+   [
+    "Tim Cook",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Apple_Inc.",
+    "ORG",
+    "Apple",
+    0.95
+   ],
+   [
+    "Tim_Cook",
+    "PER",
+    "Tim Cook",
+    0.998
+   ],
+   [
+    "All_Things_Digital",
+    "ORG",
+    "All Things Digital",
+    0.8538
+   ],
+   [
+    "Los_Angeles",
+    "ORG",
+    "Los Angeles California",
+    0.6956
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "commentisfree",
+  "source": "guardian",
+  "timestamp": "2012-06-01T14:30:00Z",
+  "title": "Tim Cook: Apple's CEO is no new Jobs",
+  "title_entities_spacy": [
+   [
+    "Apple",
+    "ORG"
+   ],
+   [
+    "Tim Cook",
+    "PERSON"
+   ]
+  ]
+ },
+ "1464888": {
+  "id": 1464888,
+  "caption": "Andrew RT Davies could transform Wales public services and its economy said the chancellor",
+  "image_path": "visual_news/origin/bbc/images/0089/666.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1464888.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:uk-wales-politics-35251037-200.json",
+  "caption_entities_spacy": [
+   [
+    "Andrew RT Davies",
+    "PERSON"
+   ],
+   [
+    "Wales",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Andrew_R._T._Davies",
+    "PER",
+    "Andrew RT Davies",
+    0.963
+   ],
+   [
+    "Wales",
+    "LOC",
+    "Wales",
+    0.9992
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "arts_culture",
+  "source": "bbc",
+  "timestamp": "2016-01-07T20:18:57Z",
+  "title": "Tories to offer Wales 'magic combination', says Osborne",
+  "title_entities_spacy": [
+   [
+    "Osborne",
+    "PERSON"
+   ],
+   [
+    "Wales",
+    "GPE"
+   ],
+   [
+    "Tories",
+    "NORP"
+   ]
+  ]
+ },
+ "293703": {
+  "id": 293703,
+  "caption": "A Bangladeshi Muslim man sprays holy water before burying the bodies of some of the victims of Saturday s fire in a garment factory in Dhaka Bangladesh",
+  "image_path": "visual_news/origin/usa_today/images/0147/691.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/293703.txt",
+  "full_article_path": "visual_news/articles/usa_today/1731225.json",
+  "caption_entities_spacy": [
+   [
+    "Bangladeshi Muslim",
+    "NORP"
+   ],
+   [
+    "Dhaka Bangladesh",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [],
+  "image_has_person": true,
+  "topic": "law_crime",
+  "source": "usa_today",
+  "timestamp": "2012-11-28T07:21:34Z",
+  "title": "Wal-Mart, Disney, Sears used Bangladesh factory in fire",
+  "title_entities_spacy": [
+   [
+    "Bangladesh",
+    "GPE"
+   ],
+   [
+    "Disney",
+    "ORG"
+   ],
+   [
+    "Wal-Mart",
+    "ORG"
+   ],
+   [
+    "Sears",
+    "ORG"
+   ]
+  ]
+ },
+ "482486": {
+  "id": 482486,
+  "caption": "Manny Pacquiao and his trainer Freddie Roach right arriving at the Venetian Macao resort hotel in Macau",
+  "image_path": "visual_news/origin/guardian/images/0839/410.jpg",
+  "article_path": "visual_news/origin/guardian/articles/482486.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:sport:2013:nov:22:manny-pacquiao-macau-brandon-rios-200.json",
+  "caption_entities_spacy": [
+   [
+    "Freddie Roach",
+    "PERSON"
+   ],
+   [
+    "Manny Pacquiao",
+    "PERSON"
+   ],
+   [
+    "Macau",
+    "GPE"
+   ],
+   [
+    "Venetian Macao",
+    "FAC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Manny_Pacquiao",
+    "PER",
+    "Manny Pacquiao",
+    0.9905
+   ],
+   [
+    "Freddie_Roach_(boxing)",
+    "PER",
+    "Freddie Roach",
+    0.9895
+   ],
+   [
+    "The_Venetian_Macao",
+    "MISC",
+    "Venetian",
+    0.953
+   ],
+   [
+    "The_Venetian_Macao",
+    "LOC",
+    "Macao",
+    0.6807
+   ],
+   [
+    "Macau",
+    "LOC",
+    "Macau",
+    0.9948
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sport",
+  "source": "guardian",
+  "timestamp": "2013-11-22T16:00:00Z",
+  "title": "Manny Pacquiao's mission is to be the victor \u2013 but look great doing it",
+  "title_entities_spacy": [
+   [
+    "Manny Pacquiao's",
+    "PERSON"
+   ]
+  ]
+ },
+ "1602636": {
+  "id": 1602636,
+  "caption": "Comet C2013 A1 alongside Mars by Sebastian Voltmer",
+  "image_path": "visual_news/origin/bbc/images/0379/622.jpg",
+  "article_path": "visual_news/origin/bbc/articles/1602636.txt",
+  "full_article_path": "visual_news/articles/bbc_1/http:::walter-producer-cdn.api.bbci.co.uk:content:cps:news:science-environment-34256496-200.json",
+  "caption_entities_spacy": [
+   [
+    "Comet C2013 A1",
+    "PRODUCT"
+   ],
+   [
+    "Mars",
+    "LOC"
+   ],
+   [
+    "Sebastian Voltmer",
+    "PERSON"
+   ]
+  ],
+  "caption_entities_rel": [],
+  "image_has_person": false,
+  "topic": "arts_culture",
+  "source": "bbc",
+  "timestamp": "2015-09-17T23:21:10Z",
+  "title": "Beauty beyond - winning astronomy photography",
+  "title_entities_spacy": []
+ },
+ "69786": {
+  "id": 69786,
+  "caption": "Pau Gasol left of Spain in action against Paul George of the United States during the men s basketball semifinal game",
+  "image_path": "visual_news/origin/washington_post/images/0159/741.jpg",
+  "article_path": "visual_news/origin/washington_post/articles/69786.txt",
+  "full_article_path": "visual_news/articles/washingtonpost/washingtonpost/www.washingtonpost.com:sports:olympics:us-womens-water-polo-wins-gold-with-dominant-emotional-win-over-italy:2016:08:19:50952b4c-6613-11e6-8b27-bb8ba39497a2_story.html.json",
+  "caption_entities_spacy": [
+   [
+    "Spain",
+    "GPE"
+   ],
+   [
+    "Paul George",
+    "PERSON"
+   ],
+   [
+    "Pau Gasol",
+    "PERSON"
+   ],
+   [
+    "the United States",
+    "GPE"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Pau_Gasol",
+    "PER",
+    "Pau Gasol",
+    0.9122
+   ],
+   [
+    "Spain",
+    "LOC",
+    "Spain",
+    0.9999
+   ],
+   [
+    "Paul_George",
+    "PER",
+    "Paul George",
+    0.9939
+   ],
+   [
+    "United_States",
+    "LOC",
+    "United States",
+    0.9977
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "sports",
+  "source": "washington_post",
+  "timestamp": "2016-08-20T00:04:10Z",
+  "title": "U.S. women\u2019s water polo wins gold with dominant, emotional win over Italy",
+  "title_entities_spacy": [
+   [
+    "U.S.",
+    "GPE"
+   ],
+   [
+    "Italy",
+    "GPE"
+   ]
+  ]
+ },
+ "213589": {
+  "id": 213589,
+  "caption": "President Obama announces that he will begin normalizing relations with Cuba during an address to the nation in the Cabinet Room of the White House on Dec 17 2014",
+  "image_path": "visual_news/origin/usa_today/images/0309/614.jpg",
+  "article_path": "visual_news/origin/usa_today/articles/213589.txt",
+  "full_article_path": "visual_news/articles/usa_today/81528308.json",
+  "caption_entities_spacy": [
+   [
+    "Cuba",
+    "GPE"
+   ],
+   [
+    "Obama",
+    "PERSON"
+   ],
+   [
+    "the Cabinet Room of the White House",
+    "FAC"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "Barack_Obama",
+    "PER",
+    "Obama",
+    0.9999
+   ],
+   [
+    "Cuba",
+    "LOC",
+    "Cuba",
+    0.9998
+   ],
+   [
+    "White_House",
+    "LOC",
+    "White House",
+    0.914
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "business_economy",
+  "source": "usa_today",
+  "timestamp": "2016-03-14T20:35:14Z",
+  "title": "Obama plans to kick-start U.S. business with Cuba on Havana trip next week",
+  "title_entities_spacy": [
+   [
+    "Cuba",
+    "GPE"
+   ],
+   [
+    "Obama",
+    "ORG"
+   ],
+   [
+    "Havana",
+    "GPE"
+   ],
+   [
+    "U.S.",
+    "GPE"
+   ]
+  ]
+ },
+ "811685": {
+  "id": 811685,
+  "caption": "This could be a huge possibly scary deal for them How to Dance in Ohio",
+  "image_path": "visual_news/origin/guardian/images/0424/124.jpg",
+  "article_path": "visual_news/origin/guardian/articles/811685.txt",
+  "full_article_path": "visual_news/articles/guardian/http:::mobile-apps.guardianapis.com:items:film:2015:apr:27:the-wolfpack-documentaries-at-sundance-film-festival-200.json",
+  "caption_entities_spacy": [
+   [
+    "Ohio",
+    "GPE"
+   ],
+   [
+    "How to Dance",
+    "ORG"
+   ]
+  ],
+  "caption_entities_rel": [
+   [
+    "How_to_Dance",
+    "MISC",
+    "How to Dance",
+    0.8272
+   ],
+   [
+    "Ohio",
+    "LOC",
+    "Ohio",
+    0.9985
+   ]
+  ],
+  "image_has_person": true,
+  "topic": "film",
+  "source": "guardian",
+  "timestamp": "2015-04-27T17:21:55Z",
+  "title": "Party with the Wolfpack brothers: the new breed of documentary film stars",
+  "title_entities_spacy": [
+   [
+    "Wolfpack",
+    "ORG"
+   ]
+  ]
+ }
+}

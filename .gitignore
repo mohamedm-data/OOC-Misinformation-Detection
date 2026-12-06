@@ -1,5 +1,7 @@
-# Data (large, downloaded by scripts; see README)
-data/
+# Data (large, downloaded by scripts; see data/README.md). Only the README and the small sample are committed.
+data/*
+!data/README.md
+!data/sample/
 # Generated embedding arrays (tens of MB)
 outputs/embeddings/
 # Model weights / caches
@@ -39,3 +41,6 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 app/tests/shots/
+
+# Keep the small data sample (its embeddings are .pkl files)
+!data/sample/**

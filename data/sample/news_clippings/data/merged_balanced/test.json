@@ -1,0 +1,738 @@
+{
+ "source_datasets": {
+  "0": "semantics_clip_text_image",
+  "1": "semantics_clip_text_text",
+  "2": "scene_resnet_place",
+  "3": "person_sbert_text_text"
+ },
+ "annotations": [
+  {
+   "id": 1586589,
+   "image_id": 1586589,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 95311,
+   "image_id": 55629,
+   "similarity_score": 0.553965151309967,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 1083764,
+   "image_id": 1083764,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 1532723,
+   "image_id": 1532723,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 1026040,
+   "image_id": 1026040,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 1217508,
+   "image_id": 1217508,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 525612,
+   "image_id": 293703,
+   "similarity_score": 0.752022385597229,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 915611,
+   "image_id": 915611,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 480361,
+   "image_id": 1520407,
+   "similarity_score": 0.5723422765731812,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 568083,
+   "image_id": 223946,
+   "similarity_score": 0.5401254892349243,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 1094860,
+   "image_id": 281987,
+   "similarity_score": 0.6973922848701477,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 402284,
+   "image_id": 402284,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 811685,
+   "image_id": 811685,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 567347,
+   "image_id": 1595986,
+   "similarity_score": 0.6636810898780823,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 888088,
+   "image_id": 1263636,
+   "similarity_score": 0.634879469871521,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 939606,
+   "image_id": 852501,
+   "similarity_score": 0.8153131008148193,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 161132,
+   "image_id": 161132,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 420908,
+   "image_id": 420908,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 420908,
+   "image_id": 249653,
+   "similarity_score": 0.8160949945449829,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 118677,
+   "image_id": 290058,
+   "similarity_score": 0.8590502738952637,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 1617403,
+   "image_id": 1514602,
+   "similarity_score": 0.7904362082481384,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 363346,
+   "image_id": 86768,
+   "similarity_score": 0.6660628914833069,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 1262204,
+   "image_id": 1262204,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 105098,
+   "image_id": 105098,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 743340,
+   "image_id": 743340,
+   "similarity_score": 1,
+   "source_dataset": 2,
+   "falsified": false
+  },
+  {
+   "id": 1131445,
+   "image_id": 1188934,
+   "similarity_score": 0.7430626749992371,
+   "source_dataset": 2,
+   "falsified": true
+  },
+  {
+   "id": 976251,
+   "image_id": 976251,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 230863,
+   "image_id": 230863,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 156562,
+   "image_id": 156562,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 259650,
+   "image_id": 136253,
+   "similarity_score": 0.7376064105173986,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 1656007,
+   "image_id": 759128,
+   "similarity_score": 0.8568964251920326,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 1215835,
+   "image_id": 914147,
+   "similarity_score": 0.7761940527756472,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 301931,
+   "image_id": 301931,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 749920,
+   "image_id": 749920,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 568735,
+   "image_id": 414109,
+   "similarity_score": 0.8751427202220888,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 694531,
+   "image_id": 694531,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 997455,
+   "image_id": 997455,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 210173,
+   "image_id": 210173,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 180188,
+   "image_id": 321571,
+   "similarity_score": 0.845543760137212,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 379845,
+   "image_id": 379845,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 641326,
+   "image_id": 641326,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 1132944,
+   "image_id": 1132944,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 1132944,
+   "image_id": 69786,
+   "similarity_score": 0.8988807708665522,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 230793,
+   "image_id": 1202102,
+   "similarity_score": 0.8407894765312637,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 1650834,
+   "image_id": 1146438,
+   "similarity_score": 0.8655528410565304,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 159966,
+   "image_id": 747081,
+   "similarity_score": 0.6941704605124868,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 482486,
+   "image_id": 909101,
+   "similarity_score": 0.8528352999833219,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 295226,
+   "image_id": 593336,
+   "similarity_score": 0.743411712975682,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 554976,
+   "image_id": 554976,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 213589,
+   "image_id": 189750,
+   "similarity_score": 0.8864289588642943,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 747081,
+   "image_id": 747081,
+   "similarity_score": 1,
+   "source_dataset": 3,
+   "falsified": false
+  },
+  {
+   "id": 302217,
+   "image_id": 194216,
+   "similarity_score": 0.7743127506096279,
+   "source_dataset": 3,
+   "falsified": true
+  },
+  {
+   "id": 427407,
+   "image_id": 427407,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 296352,
+   "image_id": 296352,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 633243,
+   "image_id": 655499,
+   "similarity_score": 0.28557252883911133,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 1176836,
+   "image_id": 1596909,
+   "similarity_score": 0.28977417945861816,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 1467140,
+   "image_id": 1467140,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 214752,
+   "image_id": 381457,
+   "similarity_score": 0.2900206744670868,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 67690,
+   "image_id": 58779,
+   "similarity_score": 0.25303560495376587,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 376791,
+   "image_id": 425092,
+   "similarity_score": 0.29901033639907837,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 628811,
+   "image_id": 1143251,
+   "similarity_score": 0.2868923544883728,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 1464888,
+   "image_id": 1464888,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 1585143,
+   "image_id": 1585143,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 246613,
+   "image_id": 246613,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 1260107,
+   "image_id": 1260107,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 1019928,
+   "image_id": 1019928,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 1590452,
+   "image_id": 1585174,
+   "similarity_score": 0.28430110216140747,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 1667051,
+   "image_id": 1571794,
+   "similarity_score": 0.30037975311279297,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 201726,
+   "image_id": 1115136,
+   "similarity_score": 0.31449419260025024,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 1457546,
+   "image_id": 1457546,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 954128,
+   "image_id": 776960,
+   "similarity_score": 0.2989666163921356,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 456109,
+   "image_id": 456109,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 239355,
+   "image_id": 239355,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 173448,
+   "image_id": 1140048,
+   "similarity_score": 0.2932996153831482,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 1481660,
+   "image_id": 356599,
+   "similarity_score": 0.31481921672821045,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 665482,
+   "image_id": 665482,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 1596148,
+   "image_id": 1458058,
+   "similarity_score": 0.28482216596603394,
+   "source_dataset": 0,
+   "falsified": true
+  },
+  {
+   "id": 101840,
+   "image_id": 101840,
+   "similarity_score": 1,
+   "source_dataset": 0,
+   "falsified": false
+  },
+  {
+   "id": 1591049,
+   "image_id": 302768,
+   "similarity_score": 0.5431103110313416,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 1233861,
+   "image_id": 959907,
+   "similarity_score": 0.5912182331085205,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 614402,
+   "image_id": 531700,
+   "similarity_score": 0.668860137462616,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 145401,
+   "image_id": 303912,
+   "similarity_score": 0.5475866794586182,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 568061,
+   "image_id": 330488,
+   "similarity_score": 0.5330938696861267,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 54452,
+   "image_id": 54452,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 234986,
+   "image_id": 234986,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 1239137,
+   "image_id": 1239137,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 666834,
+   "image_id": 1173898,
+   "similarity_score": 0.8220376968383789,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 700861,
+   "image_id": 1279527,
+   "similarity_score": 0.5119506120681763,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 396114,
+   "image_id": 396114,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 1602636,
+   "image_id": 1602636,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 74545,
+   "image_id": 74545,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 1598406,
+   "image_id": 1598406,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 843786,
+   "image_id": 936321,
+   "similarity_score": 0.6235870122909546,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 732282,
+   "image_id": 732282,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 528726,
+   "image_id": 769336,
+   "similarity_score": 0.5894846320152283,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 123466,
+   "image_id": 1616322,
+   "similarity_score": 0.5836313366889954,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 64601,
+   "image_id": 1271252,
+   "similarity_score": 0.5151330828666687,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 124207,
+   "image_id": 1232241,
+   "similarity_score": 0.5427203178405762,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 1038447,
+   "image_id": 1038447,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 429465,
+   "image_id": 413049,
+   "similarity_score": 0.6182720065116882,
+   "source_dataset": 1,
+   "falsified": true
+  },
+  {
+   "id": 616258,
+   "image_id": 616258,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 372440,
+   "image_id": 372440,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 365770,
+   "image_id": 365770,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  },
+  {
+   "id": 196007,
+   "image_id": 196007,
+   "similarity_score": 1,
+   "source_dataset": 1,
+   "falsified": false
+  }
+ ]
+}
