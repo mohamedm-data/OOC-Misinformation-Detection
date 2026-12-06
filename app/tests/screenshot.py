@@ -1,6 +1,6 @@
 """Screenshot the demo app with the stub CLIP (no Hugging Face download needed).
 
-Usage: python app/tests/screenshot.py [out_dir]     (default /tmp/rebuild/shots)
+Usage: python app/tests/screenshot.py [out_dir]     (default app/tests/shots)
 Needs: pip install playwright; a Chrome/Chromium at /usr/bin/google-chrome (or set CHROME=...).
 Streamlit scrolls an inner container, so the viewports are tall (3000 px) to capture the whole page.
 """
@@ -18,7 +18,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from conftest import APP_FILE, ROOT, scene  # noqa: E402
 
-OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "/tmp/rebuild/shots")
+OUT = Path(sys.argv[1] if len(sys.argv) > 1 else HERE / "shots")
 CHROME = os.environ.get("CHROME", "/usr/bin/google-chrome")
 CAPS = ["Firefighters battle a wildfire near homes outside Los Angeles on Tuesday",
         "The prime minister speaks to reporters outside parliament in London",
