@@ -3,8 +3,8 @@
 Re-embeds the VisualNews images from the step-4 experiment (those with a provided image embedding) under
 preprocessing / model / device / precision variants and reports cosine agreement with the provided embeddings.
 
-Usage: python src/06_embedding_preprocessing.py   (needs data/visualnews_partial/extracted from step 4)
-Outputs: results.json key "embedding_preprocessing", outputs/figures/fig_embedding_variants.png
+Usage: python codes/06_embedding_preprocessing.py   (needs data/visualnews_partial/extracted from step 4)
+Outputs: results.json key "embedding_preprocessing", picture/fig_embedding_variants.png
 """
 import json
 import pickle

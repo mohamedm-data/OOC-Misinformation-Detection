@@ -1,7 +1,7 @@
 """Step 3 (+ week 6): CLIP cosine-similarity threshold baseline on the curated subset.
 
 Uses the provided NewsCLIPpings CLIP ViT-B/32 embeddings (text keyed by caption id, image keyed by image_id).
-Outputs figures to outputs/figures/ and numbers to outputs/metrics/results.json (key "baseline_similarity").
+Outputs figures to picture/ and numbers to outputs/metrics/results.json (key "baseline_similarity").
 """
 import json
 import pickle
@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 NC = ROOT / "data" / "news_clippings"
 CUR = ROOT / "data" / "curated"
 OUT = ROOT / "outputs"
-FIG = OUT / "figures"
+FIG = ROOT / "picture"
 METRICS = OUT / "metrics"
 SPLITS = ["train", "val", "test"]
 SEED = 5500

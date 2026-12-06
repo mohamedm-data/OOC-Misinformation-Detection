@@ -5,7 +5,7 @@ Same test evaluation as step 5 (overall + per method, 95% bootstrap CIs, paired 
 and vs. logistic regression).
 
 Outputs: outputs/models/mlp.pt, results.json key "mlp_draft",
-         outputs/figures/fig_roc_models_by_method.png, fig_auc_models_by_method.png, fig_mlp_training.png
+         picture/fig_roc_models_by_method.png, fig_auc_models_by_method.png, fig_mlp_training.png
 """
 import time
 

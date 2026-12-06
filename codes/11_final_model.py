@@ -11,7 +11,7 @@ Following the instructor's feedback, about 0.7 on the CLIP text-image swaps is t
 Outputs:
   - results.json key "final_model_lock": selection reasons, test metrics, and decision thresholds fixed on
     validation genuine pairs at 5% and 10% false alarms (the app's operating points), with bootstrap CIs.
-  - outputs/figures/fig_progression.png: test ROC-AUC at every modelling stage, overall and on the CLIP
+  - picture/fig_progression.png: test ROC-AUC at every modelling stage, overall and on the CLIP
     text-image swaps.
 """
 import json

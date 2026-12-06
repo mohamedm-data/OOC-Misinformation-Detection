@@ -6,7 +6,7 @@ Test metrics overall and per mismatch method with 95% bootstrap CIs (1000 resamp
 paired bootstrap of the AUC difference vs. the cosine-similarity baseline on the same test rows.
 
 Outputs: outputs/models/logreg.joblib, results.json key "logistic_regression",
-         outputs/figures/fig_roc_logreg_by_method.png, fig_auc_logreg_vs_baseline.png
+         picture/fig_roc_logreg_by_method.png, fig_auc_logreg_vs_baseline.png
 """
 import time
 

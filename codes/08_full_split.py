@@ -10,7 +10,7 @@ Embeddings: the provided pickles hold every split's embeddings; build_export() c
 merged_balanced into data/full_export/*.npy (float16, L2-normalised) once, so this step runs in about 3 GB of RAM.
 
 Outputs: results.json key "full_split", outputs/models/logreg_full.joblib, outputs/models/mlp_full.pt,
-         outputs/figures/fig_learning_curve.png, fig_auc_full_vs_subset.png, fig_calibration.png
+         picture/fig_learning_curve.png, fig_auc_full_vs_subset.png, fig_calibration.png
 """
 import json
 import pickle
