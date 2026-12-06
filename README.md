@@ -9,6 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 [**Live demo**](https://ooc-misinfo-detector.streamlit.app) ·
+[**Final report**](DATA5500_FinalReport_Mohamed.pdf) ·
 [**Poster**](docs/reports/DATA5500_Poster_Mohamed.pdf) ·
 [**Final presentation**](docs/reports/DATA5500_FinalPresentation_Mohamed.pdf) ·
 [**All results**](outputs/metrics/results.json)
@@ -21,6 +22,7 @@ DATA5500 Senior Design Capstone, Fall 2026 · **Mohamed Mohamed** · Advisor: **
 
 ## Table of contents
 
+- [Abstract](#abstract)
 - [Overview](#overview)
 - [Key results](#key-results)
 - [Live demo](#live-demo)
@@ -35,6 +37,10 @@ DATA5500 Senior Design Capstone, Fall 2026 · **Mohamed Mohamed** · Advisor: **
 - [References](#references)
 - [License](#license)
 
+## Abstract
+
+Out-of-context (OOC) misinformation pairs a real, unedited news photo with a caption taken from a different story. Because no pixel is changed, image forensics finds nothing wrong, and text-only fact-checking never looks at the photo. This project builds, evaluates and deploys a system that reads the photo and the caption together and returns a mismatch score. Using the NewsCLIPpings benchmark with frozen CLIP ViT-B/32 embeddings, models were developed in stages: a cosine-similarity baseline, logistic regression, a multilayer perceptron, nonlinear classical models, and finally a swap-aware LightGBM classifier whose 15 extra features measure how unusual a pair's similarity is compared with reference banks of training photos and captions. On a fixed held-out test set of 2,400 pairs, the final model reaches a ROC-AUC of **0.819** (95% CI 0.803 to 0.833), up from 0.716 for raw CLIP similarity, and it lifts the adversarial CLIP-matched swaps from below chance (0.458) to **0.725**. The result is stable across five seeds (0.818 ± 0.002) and grouped cross-validation (0.806 ± 0.003). The model is deployed as **Caption Check**, a public Streamlit app that presents the score as a triage signal for a human fact-checker, not a verdict.
+
 ## Overview
 
 Out-of-context (OOC) misinformation pairs a **real, unedited photo** with a caption that misrepresents it. Pixel forensics and reverse image search find nothing wrong, because the image itself is authentic. This project instead asks whether the photo and the caption **mean the same thing**.
@@ -44,7 +50,7 @@ The approach uses frozen [CLIP](https://github.com/openai/CLIP) ViT-B/32 embeddi
 Every result is reported **per mismatch type**. NewsCLIPpings builds its fake pairs in four different ways, and one of them is designed to fool CLIP itself, so a single aggregate number hides very different behaviour.
 
 <p align="center">
-  <img src="outputs/figures/fig_progression.png" alt="Test ROC-AUC at each modelling stage, overall and on the adversarial CLIP text-image swaps" width="820">
+  <img src="picture/fig_progression.png" alt="Test ROC-AUC at each modelling stage, overall and on the adversarial CLIP text-image swaps" width="820">
 </p>
 
 ## Key results
@@ -128,7 +134,7 @@ flowchart LR
 | **Full training split** | All 71,072 `merged_balanced` training pairs and the 7,024-pair validation split (from stage 4 on). |
 | **[VisualNews](https://www.cs.rice.edu/~vo9/visualnews/)** (Liu et al., EMNLP 2021) | Source images. Only the first 1.5 GiB of the 91 GB archive is streamed (HTTP range request), to check that the app can recompute the training embeddings. |
 
-Data is **not** committed. The scripts download it into `data/`.
+The full data is **not** committed. The scripts download it into `data/`. The [`data/`](data/README.md) folder holds the source links, the layout the code expects, and a 104-pair sample in the same file formats.
 
 ## Getting started
 
@@ -155,15 +161,15 @@ The CLIP weights (about 600 MB) download on first start. Tests run offline with 
 ### Reproduce the results
 
 ```bash
-./src/01_download_newsclippings.sh        # NewsCLIPpings annotations + CLIP embeddings (~2.6 GB)
-python src/02_prep_data.py                 # curated 24k subset -> data/curated/
-python src/03_baseline_similarity.py       # cosine baseline, PCA / t-SNE figures
-python src/05_logistic_regression.py       # logistic regression (~25 s)
-python src/07_mlp.py                       # MLP on the subset (~40 s, CPU)
-python src/08_full_split.py                # full 71k split, learning curve, calibration (~6 min, CPU)
-python src/09_nonlinear_and_swaps.py       # nonlinear models + swap-aware features (~62 min, 4 cores)
-python src/10_stability_roc.py             # seeds, grouped CV, ROC curves, operating points (~68 min)
-python src/11_final_model.py               # final model lock (seconds, committed outputs only)
+./codes/01_download_newsclippings.sh        # NewsCLIPpings annotations + CLIP embeddings (~2.6 GB)
+python codes/02_prep_data.py                 # curated 24k subset -> data/curated/
+python codes/03_baseline_similarity.py       # cosine baseline, PCA / t-SNE figures
+python codes/05_logistic_regression.py       # logistic regression (~25 s)
+python codes/07_mlp.py                       # MLP on the subset (~40 s, CPU)
+python codes/08_full_split.py                # full 71k split, learning curve, calibration (~6 min, CPU)
+python codes/09_nonlinear_and_swaps.py       # nonlinear models + swap-aware features (~62 min, 4 cores)
+python codes/10_stability_roc.py             # seeds, grouped CV, ROC curves, operating points (~68 min)
+python codes/11_final_model.py               # final model lock (seconds, committed outputs only)
 ```
 
 <details>
@@ -173,8 +179,8 @@ python src/11_final_model.py               # final model lock (seconds, committe
 pip install ftfy "git+https://github.com/openai/CLIP.git"   # step 6 only
 mkdir -p data/visualnews_partial
 curl -r 0-1610612735 -o data/visualnews_partial/origin_head.tar https://www.cs.rice.edu/~vo9/visualnews/origin.tar
-python -I src/04_own_embeddings.py data/visualnews_partial/origin_head.tar
-python src/06_embedding_preprocessing.py   # ~3.5 min
+python -I codes/04_own_embeddings.py data/visualnews_partial/origin_head.tar
+python codes/06_embedding_preprocessing.py   # ~3.5 min
 ```
 </details>
 
@@ -184,13 +190,10 @@ Every reported number is written to [`outputs/metrics/results.json`](outputs/met
 
 ```
 .
-├── app/                               Streamlit demo app (see app/README.md)
-│   ├── streamlit_app.py               page layout and inputs
-│   ├── ooc_model.py                   CLIP encoder, features and Detector used at inference
-│   ├── ui/                            result cards and styling
-│   ├── assets/                        reference banks and recorded test scores
-│   └── tests/                         offline test suite and screenshot script
-├── src/
+├── README.md                          this file: abstract, results, structure, setup
+├── DATA5500_FinalReport_Mohamed.docx  final report (Word)
+├── DATA5500_FinalReport_Mohamed.pdf   final report (PDF)
+├── codes/                             all code for the research pipeline, run in order
 │   ├── 01_download_newsclippings.sh   download NewsCLIPpings annotations and CLIP embeddings
 │   ├── 02_prep_data.py                validate data, build the curated 24k subset
 │   ├── 03_baseline_similarity.py      cosine baseline, bootstrap CIs, PCA / t-SNE
@@ -203,8 +206,15 @@ Every reported number is written to [`outputs/metrics/results.json`](outputs/met
 │   ├── 10_stability_roc.py            5 seeds, grouped 5-fold CV, ROC curves, operating points
 │   ├── 11_final_model.py              final model lock and progression figure
 │   └── common.py                      shared loading, features, evaluation and plotting
+├── data/                              source links, expected layout and a 104-pair sample (see data/README.md)
+├── picture/                           all visualizations (charts made by the code; report figures in picture/report/)
+├── app/                               Streamlit demo app (see app/README.md)
+│   ├── streamlit_app.py               page layout and inputs
+│   ├── ooc_model.py                   CLIP encoder, features and Detector used at inference
+│   ├── ui/                            result cards and styling
+│   ├── assets/                        reference banks and recorded test scores
+│   └── tests/                         offline test suite and screenshot script
 ├── outputs/
-│   ├── figures/                       all charts used in the report, poster and README
 │   ├── metrics/                       results.json (every reported number), data_summary.json
 │   └── models/                        trained models; final: lgbm_swapaware.txt, swap_adapters.pt, swap_feature_banks.npz
 ├── docs/
@@ -247,8 +257,8 @@ Accuracy / F1 (threshold chosen on validation):
 - Baseline threshold 0.2811 (cosine); logistic regression best C = 0.0003; MLP 2049 → 512 → 128 → 1, dropout 0.3.
 
 <p align="center">
-  <img src="outputs/figures/fig_auc_models_by_method.png" alt="Test ROC-AUC per mismatch type" width="48%">
-  <img src="outputs/figures/fig_roc_models_by_method.png" alt="ROC curves per mismatch type" width="48%">
+  <img src="picture/fig_auc_models_by_method.png" alt="Test ROC-AUC per mismatch type" width="48%">
+  <img src="picture/fig_roc_models_by_method.png" alt="ROC curves per mismatch type" width="48%">
 </p>
 </details>
 
@@ -270,8 +280,8 @@ Accuracy / F1 (threshold chosen on validation):
 - **Error analysis:** 87 of 2,400 test pairs (3.6%) are confident mistakes (P > 0.8 and wrong). The most confident missed fakes name a specific person or place that fits the kind of scene shown.
 
 <p align="center">
-  <img src="outputs/figures/fig_learning_curve.png" alt="Learning curve" width="48%">
-  <img src="outputs/figures/fig_calibration.png" alt="Calibration" width="48%">
+  <img src="picture/fig_learning_curve.png" alt="Learning curve" width="48%">
+  <img src="picture/fig_calibration.png" alt="Calibration" width="48%">
 </p>
 </details>
 
@@ -300,8 +310,8 @@ Accuracy / F1 (threshold chosen on validation):
 | 10% | 0.650 | 52.0% [49.0, 54.7] | 10.0% | 83.9% | 39.0% |
 
 <p align="center">
-  <img src="outputs/figures/fig_roc_all_models.png" alt="ROC curves for all models" width="48%">
-  <img src="outputs/figures/fig_stability.png" alt="Stability over seeds and folds" width="48%">
+  <img src="picture/fig_roc_all_models.png" alt="ROC curves for all models" width="48%">
+  <img src="picture/fig_stability.png" alt="Stability over seeds and folds" width="48%">
 </p>
 </details>
 
@@ -325,7 +335,7 @@ Own CLIP ViT-B/32 embeddings (`openai/clip-vit-base-patch32`, Hugging Face Trans
 Ten preprocessing variants (HF vs. OpenAI package, fp32 vs. fp16, CPU vs. MPS, resizing methods, EXIF handling) all land at a mean of 0.9935 to 0.9937 and differ from each other by at most 0.0005. The remaining gap tracks image size instead (0.986 for images under 300 px on the short side, 0.998 at 600 px and above), which points to different image bytes behind the provided embeddings, not a different pipeline. The default HF `CLIPProcessor` is as faithful as any alternative, so the app uses it.
 
 <p align="center">
-  <img src="outputs/figures/fig_embedding_variants.png" alt="Embedding agreement by preprocessing variant" width="60%">
+  <img src="picture/fig_embedding_variants.png" alt="Embedding agreement by preprocessing variant" width="60%">
 </p>
 </details>
 
@@ -347,6 +357,7 @@ PCA and t-SNE of 2,000 test pairs show **no** genuine/falsified separation in 2-
 
 | Document | Link |
 |---|---|
+| **Final report** | [PDF](DATA5500_FinalReport_Mohamed.pdf), [Word](DATA5500_FinalReport_Mohamed.docx) |
 | Final presentation slides | [PDF](docs/reports/DATA5500_FinalPresentation_Mohamed.pdf) |
 | Research poster | [PDF](docs/reports/DATA5500_Poster_Mohamed.pdf) |
 | Project proposal | [PDF](docs/reports/DATA5500_Proposal_Mohamed.pdf) |
